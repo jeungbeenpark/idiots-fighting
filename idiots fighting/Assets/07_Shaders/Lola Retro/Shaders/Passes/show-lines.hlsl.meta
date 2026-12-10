@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d3cb96f341442b57bb86f37a6ed63c63
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 420804
+  packageName: Lola Retro - CRT Shader
+  packageVersion: 1.12.0
+  assetPath: Assets/Lola Retro/Shaders/Passes/show-lines.hlsl
+  uploadId: 1052034

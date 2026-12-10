@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 1ba1ce9a929b8d802641e3357c5abb65
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 420804
+  packageName: Lola Retro - CRT Shader
+  packageVersion: 1.12.0
+  assetPath: Assets/Lola Retro/Shaders/Passes/beam.hlsl
+  uploadId: 1052034

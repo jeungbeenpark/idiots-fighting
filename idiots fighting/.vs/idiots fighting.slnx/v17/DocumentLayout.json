@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\UI\\Buttons\\ButtonRegister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\02_Scripts\\UI\\Buttons\\ButtonRegister.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\Camera\\CameraController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\02_Scripts\\Camera\\CameraController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\Camera\\CameraPanWithMouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\02_Scripts\\Camera\\CameraPanWithMouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\UI\\Buttons\\ButtonLoadScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\02_Scripts\\UI\\Buttons\\ButtonLoadScene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Jeungbeen\\Desktop\\\uD835\uDE50\uD835\uDE63\uD835\uDE5E\uD835\uDE69\uD835\uDE6E\\Retrograde\\Assets\\Scripts\\03_Camera Control\\CameraShake.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CameraShake.cs",
+              "DocumentMoniker": "C:\\Users\\Jeungbeen\\Desktop\\\uD835\uDE50\uD835\uDE63\uD835\uDE5E\uD835\uDE69\uD835\uDE6E\\Retrograde\\Assets\\Scripts\\03_Camera Control\\CameraShake.cs",
+              "RelativeDocumentMoniker": "..\\\uD835\uDE50\uD835\uDE63\uD835\uDE5E\uD835\uDE69\uD835\uDE6E\\Retrograde\\Assets\\Scripts\\03_Camera Control\\CameraShake.cs",
+              "ToolTip": "C:\\Users\\Jeungbeen\\Desktop\\\uD835\uDE50\uD835\uDE63\uD835\uDE5E\uD835\uDE69\uD835\uDE6E\\Retrograde\\Assets\\Scripts\\03_Camera Control\\CameraShake.cs",
+              "RelativeToolTip": "..\\\uD835\uDE50\uD835\uDE63\uD835\uDE5E\uD835\uDE69\uD835\uDE6E\\Retrograde\\Assets\\Scripts\\03_Camera Control\\CameraShake.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAAAHgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T14:08:44.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ButtonLoadScene.cs",
+              "DocumentMoniker": "C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\UI\\Buttons\\ButtonLoadScene.cs",
+              "RelativeDocumentMoniker": "Assets\\02_Scripts\\UI\\Buttons\\ButtonLoadScene.cs",
+              "ToolTip": "C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\UI\\Buttons\\ButtonLoadScene.cs",
+              "RelativeToolTip": "Assets\\02_Scripts\\UI\\Buttons\\ButtonLoadScene.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T14:01:56.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ButtonRegister.cs",
+              "DocumentMoniker": "C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\UI\\Buttons\\ButtonRegister.cs",
+              "RelativeDocumentMoniker": "Assets\\02_Scripts\\UI\\Buttons\\ButtonRegister.cs",
+              "ToolTip": "C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\UI\\Buttons\\ButtonRegister.cs",
+              "RelativeToolTip": "Assets\\02_Scripts\\UI\\Buttons\\ButtonRegister.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:59:31.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CameraController.cs",
+              "DocumentMoniker": "C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\Camera\\CameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\02_Scripts\\Camera\\CameraController.cs",
+              "ToolTip": "C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\Camera\\CameraController.cs",
+              "RelativeToolTip": "Assets\\02_Scripts\\Camera\\CameraController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:57:00.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CameraPanWithMouse.cs",
+              "DocumentMoniker": "C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\Camera\\CameraPanWithMouse.cs",
+              "RelativeDocumentMoniker": "Assets\\02_Scripts\\Camera\\CameraPanWithMouse.cs",
+              "ToolTip": "C:\\Users\\Jeungbeen\\Desktop\\idiots fighting\\Assets\\02_Scripts\\Camera\\CameraPanWithMouse.cs",
+              "RelativeToolTip": "Assets\\02_Scripts\\Camera\\CameraPanWithMouse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAACkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:29:50.794Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

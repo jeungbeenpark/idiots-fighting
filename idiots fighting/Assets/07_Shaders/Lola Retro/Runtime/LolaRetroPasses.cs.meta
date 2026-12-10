@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 899da2e48df3a8bec60255483ae06995
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 420804
+  packageName: Lola Retro - CRT Shader
+  packageVersion: 1.12.0
+  assetPath: Assets/Lola Retro/Runtime/LolaRetroPasses.cs
+  uploadId: 1052034

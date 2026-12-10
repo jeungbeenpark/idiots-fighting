@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 418d2f7806e366896054f82746c461eb
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 420804
+  packageName: Lola Retro - CRT Shader
+  packageVersion: 1.12.0
+  assetPath: Assets/Lola Retro/Shaders/lola-retro-params.hlsl
+  uploadId: 1052034

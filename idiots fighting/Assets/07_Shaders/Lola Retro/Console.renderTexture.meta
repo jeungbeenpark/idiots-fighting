@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 971a9b138be14456181405017f178111
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 8400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 420804
+  packageName: Lola Retro - CRT Shader
+  packageVersion: 1.12.0
+  assetPath: Assets/Lola Retro/Demo/Console.renderTexture
+  uploadId: 1052034

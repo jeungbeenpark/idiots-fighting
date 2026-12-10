@@ -1,0 +1,47 @@
+<!-- Auto generated from 'C:/Users/Jeungbeen/Desktop/idiots fighting/Assets/07_Shaders/Lola Retro/Runtime/LolaRetro.asmdef' -->
+<Project Sdk="Unity.Sdk">
+  <PropertyGroup>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <EnableUnityEngineReferences>true</EnableUnityEngineReferences>
+    <AssemblyName>LolaRetro</AssemblyName>
+    <RootNamespace>LolaRetro</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="**/*.cs" Exclude="URP/**;HDRP/**;**/.*" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(DesignTimeBuild)' == 'true'">
+    <None Include="**/*.uxml" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.uss" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.shader" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.compute" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.cginc" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.hlsl" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.glslinc" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.template" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.raytrace" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.urtshader" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.asmdef" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.txt" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.xml" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.fnt" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.cd" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.asmref" Exclude="URP/**;HDRP/**" />
+    <None Include="**/*.rsp" Exclude="URP/**;HDRP/**" />
+  </ItemGroup>
+  <ItemGroup>
+    <UpmProjectReference Include="UnityEngine.UI.gen.csproj" />
+    <UpmProjectReference Include="UnityEditor.UI.gen.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="TextMateSharpPlastic.dll" />
+    <Reference Include="TextMateSharpPlastic.Grammars.dll" />
+    <Reference Include="Unity.Collections.LowLevel.ILSupport.dll" />
+    <Reference Include="Unity.Plastic.Antlr3.Runtime.dll" />
+    <Reference Include="unityplastic.dll" />
+    <Reference Include="OnigwrapPlastic.dll" />
+    <Reference Include="Unity.Plastic.Newtonsoft.Json.dll" />
+    <Reference Include="log4netPlastic.dll" />
+  </ItemGroup>
+</Project>

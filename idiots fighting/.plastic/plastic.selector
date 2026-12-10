@@ -1,0 +1,4 @@
+repository "idiots fighting/idiots fighting@9072493691550@cloud"
+  path "/"
+    br "/main"
+    co "/main"

@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a2058a161847584d551b95669198f7b5
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 420804
+  packageName: Lola Retro - CRT Shader
+  packageVersion: 1.12.0
+  assetPath: Assets/Lola Retro/Shaders/Passes/glow-v.hlsl
+  uploadId: 1052034

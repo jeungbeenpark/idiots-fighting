@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: a491312a4e1a3784d84a023b2a8a6562
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 420804
+  packageName: Lola Retro - CRT Shader
+  packageVersion: 1.12.0
+  assetPath: Assets/Lola Retro/Shaders/lola-retro-unity.hlsl
+  uploadId: 1052034
