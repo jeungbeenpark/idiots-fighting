@@ -1401,3 +1401,4 @@ RunExternalCompiler: end
 compilerComputeKernel complete
  ok=1 outsize=1435
 
+Cmd: shutdown

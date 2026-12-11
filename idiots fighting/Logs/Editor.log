@@ -26555,3 +26555,244 @@ Asset Pipeline Refresh (id=0e65477eb9bfa1546bf23795bd51fa08): Total: 0.246 secon
 [Worker8] Imported GUID: e23a1a81aa45485a90af802e6a1db07e - Path: Packages/com.unity.2d.tilemap.extras/Editor/Tiles/AutoTile/UI/AutoTileTextureSource.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ed8c18723bc1c3477f3507e27019a5c7') in 0.2050577 seconds
 [Worker4] Imported GUID: 17f1a00b909e67841a374987edad1917 - Path: Packages/com.unity.2d.tilemap.extras/Runtime/Physics/GeometryBuilding/TilemapSegmentShapes.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '623fae51c652fce19c8efc1274d31979') in 0.1969635 seconds
 [Worker7] Imported GUID: 6f9cfa61f09d4dd28bf756b82079a9b4 - Path: Packages/com.unity.2d.tilemap.extras/Editor/Tiles/AutoTile/UI/AutoTileEditor.uss - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'cca36507063c47a3d597c1eb9a5ea682') in 0.2783843 seconds
+Asset Pipeline Refresh (id=64ee20b61f7213140a836b4c55287634): Total: 0.066 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker4] Imported GUID: 164a424694791734e8ddad6c19b5825b - Path: Assets/02_Scripts - Importer: PreviewImporter -> (Import Result ID: '1b3a144cd6c75581a07f8f408a82cece') in 0.0888 seconds
+Opening scene 'Assets/01_Scenes/Init.unity'
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/01_Scenes/Init.unity'
+	Deserialize:            46.826 ms
+	Integration:            27.720 ms
+	Integration of assets:  0.027 ms
+	Thread Wait Time:       -0.003 ms
+	Total Operation Time:   74.571 ms
+Unloading 12 unused Assets / (1.0 KB). Loaded Objects now: 8424.
+Memory consumption went from 0.67 GB to 0.67 GB.
+Total: 292.475300 ms (FindLiveObjects: 3.095200 ms CreateObjectMapping: 3.561300 ms MarkObjects: 284.264700 ms  DeleteObjects: 1.002300 ms)
+
+SpriteAtlasPacking completed in 0.206023 sec
+Entering Playmode with code reload disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.342 ms
+	Integration:            26.168 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.027 ms
+	Total Operation Time:   27.539 ms
+Unloading 10 Unused Serialized files (Serialized files now loaded: 0)
+Serialization during EnterPlayMode: 60.45 ms / 1243.5 KB (read 41.32 ms / 1137.9 KB, write 19.13 ms / 105.6 KB)
+UnloadTime: 0.705100 ms
+Loaded scene 'Assets/01_Scenes/Menu.unity'
+	Deserialize:            56.922 ms
+	Integration:            560.752 ms
+	Integration of assets:  8.941 ms
+	Thread Wait Time:       332.792 ms
+	Total Operation Time:   959.406 ms
+Unloading 4 unused Assets / (6.4 KB). Loaded Objects now: 8570.
+Memory consumption went from 0.68 GB to 0.68 GB.
+Total: 56.955900 ms (FindLiveObjects: 2.566300 ms CreateObjectMapping: 0.706800 ms MarkObjects: 51.251100 ms  DeleteObjects: 1.747800 ms)
+
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.956900 ms
+Loaded scene 'Assets/01_Scenes/Settings.unity'
+	Deserialize:            25.351 ms
+	Integration:            12.323 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       108.481 ms
+	Total Operation Time:   146.160 ms
+Unloading 3 unused Assets / (0.5 MB). Loaded Objects now: 8569.
+Memory consumption went from 0.68 GB to 0.68 GB.
+Total: 63.063300 ms (FindLiveObjects: 1.895400 ms CreateObjectMapping: 0.565700 ms MarkObjects: 59.880600 ms  DeleteObjects: 0.083300 ms)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.337 ms
+	Integration:            1.274 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.047 ms
+	Total Operation Time:   2.662 ms
+Unloading 23 unused Assets / (5.2 MB). Loaded Objects now: 8311.
+Memory consumption went from 0.68 GB to 0.67 GB.
+Total: 87.796600 ms (FindLiveObjects: 1.718300 ms CreateObjectMapping: 0.551900 ms MarkObjects: 55.627300 ms  DeleteObjects: 29.217600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Serialization during ExitPlayMode: 10.90 ms / 574.3 KB (read 9.80 ms / 574.3 KB, write 1.10 ms / 0.0 KB)
+[Worker4] Imported GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: PreviewImporter -> (Import Result ID: '1be406834cd02299b91cdac55537688f') in 0.0458648 seconds
+Opening scene 'Assets/01_Scenes/Stage.unity'
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/01_Scenes/Stage.unity'
+	Deserialize:            123.054 ms
+	Integration:            13.083 ms
+	Integration of assets:  3.417 ms
+	Thread Wait Time:       0.007 ms
+	Total Operation Time:   139.561 ms
+Unloading 20 unused Assets / (22.0 KB). Loaded Objects now: 8522.
+Memory consumption went from 0.68 GB to 0.68 GB.
+Total: 47.194200 ms (FindLiveObjects: 1.196000 ms CreateObjectMapping: 0.283000 ms MarkObjects: 43.095500 ms  DeleteObjects: 2.097000 ms)
+
+SpriteAtlasPacking completed in 0.010216 sec
+Entering Playmode with code reload disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.946 ms
+	Integration:            7.995 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.026 ms
+	Total Operation Time:   8.969 ms
+Serialization during EnterPlayMode: 5.20 ms / 113.2 KB (read 0.57 ms / 8.4 KB, write 4.63 ms / 104.8 KB)
+Unloading 12 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            49.081 ms
+	Integration:            2.505 ms
+	Integration of assets:  0.067 ms
+	Thread Wait Time:       13.921 ms
+	Total Operation Time:   65.575 ms
+Unloading 27 unused Assets / (6.4 MB). Loaded Objects now: 8339.
+Memory consumption went from 0.67 GB to 0.67 GB.
+Total: 69.698900 ms (FindLiveObjects: 1.777800 ms CreateObjectMapping: 0.548900 ms MarkObjects: 59.167700 ms  DeleteObjects: 7.602900 ms)
+
+Serialization during ExitPlayMode: 20.57 ms / 571.0 KB (read 19.05 ms / 571.0 KB, write 1.52 ms / 0.0 KB)
+Opening scene 'Assets/01_Scenes/Init.unity'
+Unloading 11 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/01_Scenes/Init.unity'
+	Deserialize:            24.657 ms
+	Integration:            0.805 ms
+	Integration of assets:  0.074 ms
+	Thread Wait Time:       0.027 ms
+	Total Operation Time:   25.563 ms
+Unloading 10 unused Assets / (20.7 KB). Loaded Objects now: 8466.
+Memory consumption went from 0.68 GB to 0.68 GB.
+Total: 48.027100 ms (FindLiveObjects: 2.055200 ms CreateObjectMapping: 0.276400 ms MarkObjects: 44.815000 ms  DeleteObjects: 0.185500 ms)
+
+Opening scene 'Assets/01_Scenes/Stage.unity'
+Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/01_Scenes/Stage.unity'
+	Deserialize:            64.714 ms
+	Integration:            121.244 ms
+	Integration of assets:  2.597 ms
+	Thread Wait Time:       0.062 ms
+	Total Operation Time:   188.617 ms
+Unloading 19 unused Assets / (20.3 KB). Loaded Objects now: 8570.
+Memory consumption went from 0.70 GB to 0.70 GB.
+Total: 42.875400 ms (FindLiveObjects: 1.329700 ms CreateObjectMapping: 0.418000 ms MarkObjects: 40.434100 ms  DeleteObjects: 0.147200 ms)
+
+[Worker4] Imported GUID: f1281bfd09b29f44e9e5d294ec4401a8 - Path: Assets/01_Scenes/Settings.unity - Importer: PreviewImporter -> (Import Result ID: '9693ff46400ca5e455ea6e334dd29339') in 0.0893477 seconds
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'a3cac8f5df9ede0c7cca54b9a2a5d369') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f35723dab111f72b1c7e3d0722ab7af8 DependenciesID=76b0bbeae2c8bbfd4790822ec57f51b2 StaticDependenciesID=ce35400bbe344686e1687af111b2b072 
+Importing 'GUID: 971a9b138be14456181405017f178111 - Path: Assets/07_Shaders/Lola Retro/Console.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 971a9b138be14456181405017f178111' -> (Import Result ID: '243e7d554a571e511fe2d799b484cd35') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef7d0832d403f0e134da50eb984dcf35 DependenciesID=da60ddf84ba7aee606f254e86001d486 StaticDependenciesID=6a7966155b5cae6a4b7031a2cc2ebfb7 
+Refreshing native plugins compatible for Editor in 2.03 ms, found 3 plugins.
+Asset Pipeline Refresh (id=8c968911c9cab7b49870e098533847a6): Total: 0.152 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity' with importer (DefaultImporter)
+Imported 'GUID: a9c676dd2a0cc064dac2273c0d15ca33' -> (Import Result ID: '8c8c10394cf3a6bf49a63619fbc487cf') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=264ad089627415f445acc7b4161dd2d3 DependenciesID=9b211c2e7787c220930857418bf4cd74 StaticDependenciesID=4b04efa59bdf87617671e4ff3f154279 
+Refreshing native plugins compatible for Editor in 2.67 ms, found 3 plugins.
+Asset Pipeline Refresh (id=e9de2cbd6f79a684b8209e5b7a2037ff): Total: 0.154 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker7] Imported GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '01d9f75ff893888fb2424ca7777b178d') in 0.0631569 seconds
+[Worker4] Imported GUID: 971a9b138be14456181405017f178111 - Path: Assets/07_Shaders/Lola Retro/Console.renderTexture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '246c2f20dc9e0edc8859db1af6e5aaca') in 0.125257 seconds
+Asset Pipeline Refresh (id=983263cff89a5b444b4a965f5823d85b): Total: 0.023 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+SpriteAtlasPacking completed in 0.011785 sec
+Entering Playmode with code reload disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.102 ms
+	Integration:            6.204 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.033 ms
+	Total Operation Time:   8.341 ms
+Serialization during EnterPlayMode: 7.51 ms / 106.5 KB (read 1.16 ms / 4.2 KB, write 6.35 ms / 102.2 KB)
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.719 ms
+	Integration:            2.998 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.720 ms
+	Total Operation Time:   5.440 ms
+Unloading 215 unused Assets / (5.0 MB). Loaded Objects now: 8588.
+Memory consumption went from 0.67 GB to 0.67 GB.
+Total: 58.141000 ms (FindLiveObjects: 1.496600 ms CreateObjectMapping: 0.489300 ms MarkObjects: 49.604700 ms  DeleteObjects: 5.994500 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Serialization during ExitPlayMode: 6.43 ms / 568.4 KB (read 4.92 ms / 568.4 KB, write 1.51 ms / 0.0 KB)
+Asset Pipeline Refresh (id=21beee2ba6bc49e4492e1c9b9cbf1119): Total: 0.066 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'a3cac8f5df9ede0c7cca54b9a2a5d369') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f35723dab111f72b1c7e3d0722ab7af8 DependenciesID=76b0bbeae2c8bbfd4790822ec57f51b2 StaticDependenciesID=ce35400bbe344686e1687af111b2b072 
+Importing 'GUID: 971a9b138be14456181405017f178111 - Path: Assets/07_Shaders/Lola Retro/Console.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 971a9b138be14456181405017f178111' -> (Import Result ID: '243e7d554a571e511fe2d799b484cd35') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef7d0832d403f0e134da50eb984dcf35 DependenciesID=da60ddf84ba7aee606f254e86001d486 StaticDependenciesID=6a7966155b5cae6a4b7031a2cc2ebfb7 
+Refreshing native plugins compatible for Editor in 3.03 ms, found 3 plugins.
+Asset Pipeline Refresh (id=9528cbd7e868c6740ba2c20b9e5892a0): Total: 0.053 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=56887e5c4b225034d8dc36fc25e59948): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 971a9b138be14456181405017f178111 - Path: Assets/07_Shaders/Lola Retro/Console.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 971a9b138be14456181405017f178111' -> (Import Result ID: '243e7d554a571e511fe2d799b484cd35') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef7d0832d403f0e134da50eb984dcf35 DependenciesID=da60ddf84ba7aee606f254e86001d486 StaticDependenciesID=6a7966155b5cae6a4b7031a2cc2ebfb7 
+Refreshing native plugins compatible for Editor in 5.07 ms, found 3 plugins.
+Asset Pipeline Refresh (id=b740f79cc0aba874ca0f9239761581f6): Total: 0.046 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+MonoPathRemapper: Attempts to remap: 218507; Successful remaps: 57044
+Serialized file version minimum: 0, current 28
+[LAYOUT] About to save layout C:\Users\LukaZimmermannBilić\Documents\Programming\unity_games\idiots_fighting_repository\idiots fighting\UserSettings\Layouts\default-7000.dwlt
+[LAYOUT] About to save layout C:/Users/LukaZimmermannBilić/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-7000.dwlt
+Clearing [Brigends Expanded SDF] dynamic font asset data.
+UnityEngine.DebugLogHandler.Internal_Log_Injected(LogType, LogOption, ManagedSpanWrapper&, EntityId)
+UnityEngine.DebugLogHandler.Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler.LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger.Log(LogType, Object)
+TMPro.<>c.<InitializeFontAssetResourceChangeCallBacks>b__0_0() in .\Library\PackageCache\com.unity.ugui@e6c9168920d4\Editor\TMP\TMP_EditorResourceManager.cs:line 37
+UnityEditor.EditorApplication.Internal_EditorApplicationQuit()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@e6c9168920d4/Editor/TMP/TMP_EditorResourceManager.cs Line: 37)
+
+Clearing [ByteBounce SDF] dynamic font asset data.
+UnityEngine.DebugLogHandler.Internal_Log_Injected(LogType, LogOption, ManagedSpanWrapper&, EntityId)
+UnityEngine.DebugLogHandler.Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler.LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger.Log(LogType, Object)
+TMPro.<>c.<InitializeFontAssetResourceChangeCallBacks>b__0_0() in .\Library\PackageCache\com.unity.ugui@e6c9168920d4\Editor\TMP\TMP_EditorResourceManager.cs:line 37
+UnityEditor.EditorApplication.Internal_EditorApplicationQuit()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@e6c9168920d4/Editor/TMP/TMP_EditorResourceManager.cs Line: 37)
+
+Clearing [MochiyPopOne-Regular SDF] dynamic font asset data.
+UnityEngine.DebugLogHandler.Internal_Log_Injected(LogType, LogOption, ManagedSpanWrapper&, EntityId)
+UnityEngine.DebugLogHandler.Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler.LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger.Log(LogType, Object)
+TMPro.<>c.<InitializeFontAssetResourceChangeCallBacks>b__0_0() in .\Library\PackageCache\com.unity.ugui@e6c9168920d4\Editor\TMP\TMP_EditorResourceManager.cs:line 37
+UnityEditor.EditorApplication.Internal_EditorApplicationQuit()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@e6c9168920d4/Editor/TMP/TMP_EditorResourceManager.cs Line: 37)
+
+Clearing [DefaultFont] dynamic font asset data.
+UnityEngine.DebugLogHandler.Internal_Log_Injected(LogType, LogOption, ManagedSpanWrapper&, EntityId)
+UnityEngine.DebugLogHandler.Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler.LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger.Log(LogType, Object)
+TMPro.<>c.<InitializeFontAssetResourceChangeCallBacks>b__0_0() in .\Library\PackageCache\com.unity.ugui@e6c9168920d4\Editor\TMP\TMP_EditorResourceManager.cs:line 37
+UnityEditor.EditorApplication.Internal_EditorApplicationQuit()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@e6c9168920d4/Editor/TMP/TMP_EditorResourceManager.cs Line: 37)
+
+Importing 'GUID: 4486a8efd3322474d854520f2565e798 - Path: Assets/06_Fonts/bytebounce/ByteBounce SDF.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 4486a8efd3322474d854520f2565e798' -> (Import Result ID: 'cd2fc321d334d353ec10b3f2f98c0e9a') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c1585c65e1dc2a2d2548f072859312c DependenciesID=e19ef5725d271d95c80a37a0f8ccbc8c StaticDependenciesID=70924330d0f93d72829e42ebac30bb4a 
+Importing 'GUID: e50c2eaa74358014ba1c282069996d3b - Path: Assets/06_Fonts/brigends-expanded/Brigends Expanded SDF.asset' with importer (NativeFormatImporter)
+Imported 'GUID: e50c2eaa74358014ba1c282069996d3b' -> (Import Result ID: '534aa2ecbe9d12e42203bb8dbfc6afe6') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4202b25d45860d02c968762dad22607 DependenciesID=16b93ff5417d5f26068c4e928a27235e StaticDependenciesID=e0ae8eb99f49b05ff0c4039beae57a28 
+Importing 'GUID: 7708689b119e188499f1aa40b33b5ea8 - Path: Assets/06_Fonts/Mochiy_Pop_One/MochiyPopOne-Regular SDF.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 7708689b119e188499f1aa40b33b5ea8' -> (Import Result ID: '0086a50897d14cf46a590671f14e61ea') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54962d3ae7214c0df658adf67fd5adfa DependenciesID=d60640e686f84be3a2529db16784dd95 StaticDependenciesID=8993f878ed00f694a112eaee41e8b015 
+Refreshing native plugins compatible for Editor in 2.93 ms, found 3 plugins.
+Asset Pipeline Refresh (id=88f062ab79bd4a042b4099f8245f7a48): Total: 0.117 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-LukaZimmermannBilić-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-LukaZimmermannBilić channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup CoreCLR
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+Mapped read summary: 17 layouts (17 mapped), 45 mapped reads, 0 fallback reads; reads per mapped layout: 1: 15, 2-9: 1, 10-99: 1, 100+: 0
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796989617668,"processId":1552,"allocatedMemory":61911489,"memoryLabels":[{"Default":371232},{"Permanent":15588},{"NewDelete":105337},{"Thread":3471224},{"Manager":2867415},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":165198},{"Material":16302},{"GfxDevice":80717},{"Animation":17544},{"Font":29430924},{"FreeType":301888},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":1190709},{"Input":51488},{"JobScheduler":272},{"TextLib":25971},{"Mono":48},{"MonoCode":400},{"ScriptingNativeRuntime":155024},{"BaseObject":906368},{"Resource":1276},{"Renderer":151248},{"Transform":4781},{"File":46722},{"Network":848},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":4589492},{"StaticString":3808},{"Utility":2706242},{"Curl":48},{"PoolAlloc":3640},{"AI":80},{"TypeTree":901993},{"ScriptManager":1067},{"CodeReload":472},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":624},{"CloudService":918944},{"WebRequest":16556},{"VR":53826},{"SceneManager":640},{"Video":208},{"LazyScriptCache":32},{"Tilemap":320},{"NativeArray":18696},{"Camera":729},{"Secure":2377},{"Image":65536},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":592},{"Hierarchy":612},{"UIElements":72},{"CoreStats":15704},{"Identifiers":7776},{"EntityIdStore":33088},{"Gui":1211426},{"EditorUtility":2432329},{"VersionControl":8},{"Undo":939},{"AssetDatabase":8934642},{"AssetImporter":40},{"EditorGi":232},{"UnityConnect":39621},{"Upm":1988},{"UpmDiagnostics":8},{"AssetPackage":120},{"AssetCompliance":160},{"DrivenProperties":72},{"HubClient":9280},{"LocalIPC":197018},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3481},{"Windowing":456},{"Licensing":875},{"AssetReference":32},{"IPCStream":16348}]}

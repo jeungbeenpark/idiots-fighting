@@ -16926,3 +16926,64 @@ Importing 'GUID: 17f1a00b909e67841a374987edad1917 - Path: Packages/com.unity.2d.
 Imported 'GUID: 17f1a00b909e67841a374987edad1917' -> (Import Result ID: '623fae51c652fce19c8efc1274d31979') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a8c8aa6da3665556e8046302c232e7b3 DependenciesID=bcd3bd1b5859b85da00627260aede1e0 StaticDependenciesID=f8c70e82903ae65f65665bd9ea52c60b 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T11:41:00.2451332Z
+  Time since last request: 478.0942349 seconds.
+  importAddress: GUID: 164a424694791734e8ddad6c19b5825b - Path: Assets/02_Scripts - Importer: PreviewImporter
+Importing 'GUID: 164a424694791734e8ddad6c19b5825b - Path: Assets/02_Scripts - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 164a424694791734e8ddad6c19b5825b' -> (Import Result ID: '1b3a144cd6c75581a07f8f408a82cece') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6600492d467056203107d572e3cd0788 DependenciesID=0c8cdfd45ee79a48dbfadebbd6a23da8 StaticDependenciesID=e9bc223eb0af45778cb198f64293b6e7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T11:42:46.4244933Z
+  Time since last request: 106.0861372 seconds.
+  importAddress: GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: PreviewImporter
+Importing 'GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a9c676dd2a0cc064dac2273c0d15ca33' -> (Import Result ID: '1be406834cd02299b91cdac55537688f') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d2dfa0d9ed2b703f1b0b37be0c62231 DependenciesID=191125ca0e0c0747f983dee8d054b7dc StaticDependenciesID=cefba83915e22f5875d211ce57a49525 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T11:43:45.064368Z
+  Time since last request: 58.5931926 seconds.
+  importAddress: GUID: f1281bfd09b29f44e9e5d294ec4401a8 - Path: Assets/01_Scenes/Settings.unity - Importer: PreviewImporter
+Importing 'GUID: f1281bfd09b29f44e9e5d294ec4401a8 - Path: Assets/01_Scenes/Settings.unity - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f1281bfd09b29f44e9e5d294ec4401a8' -> (Import Result ID: '9693ff46400ca5e455ea6e334dd29339') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0b4cf3bc388536eb1556e6117529184 DependenciesID=f8a4e60610c284923d1fdbbc492bc8ed StaticDependenciesID=5601d3bd88f0c71f33a1d2c0150de894 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 4.84 ms, found 3 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 796 unused Assets / (3.7 MB). Loaded Objects now: 6950.
+Memory consumption went from 212.2 MB to 208.4 MB.
+Total: 223.192100 ms (FindLiveObjects: 19.809000 ms CreateObjectMapping: 1.090300 ms MarkObjects: 194.462300 ms  DeleteObjects: 6.051200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T11:45:01.6870719Z
+  Time since last request: 76.53262049999999 seconds.
+  importAddress: GUID: 971a9b138be14456181405017f178111 - Path: Assets/07_Shaders/Lola Retro/Console.renderTexture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 971a9b138be14456181405017f178111 - Path: Assets/07_Shaders/Lola Retro/Console.renderTexture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 971a9b138be14456181405017f178111' -> (Import Result ID: '246c2f20dc9e0edc8859db1af6e5aaca') in 0.090 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5bcb3759d70f8c0030304c9e212ec512 DependenciesID=2b7d81ec38b3f65be7da5c60033bb234 StaticDependenciesID=d76ef1886c5fa7489d12e15ed41cf1f6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.55 ms, found 3 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.8 MB). Loaded Objects now: 6952.
+Memory consumption went from 212.3 MB to 209.5 MB.
+Total: 44.827600 ms (FindLiveObjects: 1.076500 ms CreateObjectMapping: 0.547100 ms MarkObjects: 42.298200 ms  DeleteObjects: 0.567500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

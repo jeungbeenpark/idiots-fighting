@@ -13018,3 +13018,38 @@ Importing 'GUID: 6f9cfa61f09d4dd28bf756b82079a9b4 - Path: Packages/com.unity.2d.
 Imported 'GUID: 6f9cfa61f09d4dd28bf756b82079a9b4' -> (Import Result ID: 'cca36507063c47a3d597c1eb9a5ea682') in 0.060 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dedba7a33efa46f00df5ce468abf13d5 DependenciesID=0a330ef4c293248944f1201122e280a2 StaticDependenciesID=56ba1180c9aa31e6fd575d11febe1cd0 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 9.08 ms, found 3 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 763 unused Assets / (2.7 MB). Loaded Objects now: 6948.
+Memory consumption went from 207.0 MB to 204.2 MB.
+Total: 513.291700 ms (FindLiveObjects: 29.132000 ms CreateObjectMapping: 3.477800 ms MarkObjects: 472.059700 ms  DeleteObjects: 7.123200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T11:45:01.6792716Z
+  Time since last request: 719.51919169999996 seconds.
+  importAddress: GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a9c676dd2a0cc064dac2273c0d15ca33' -> (Import Result ID: '01d9f75ff893888fb2424ca7777b178d') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2092345f9583d51c3744f21680e3e98d DependenciesID=0460ce3a0fe55e9ee10c61e4f2fa0561 StaticDependenciesID=642b03b668b1b2a34148dee48693b033 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 3.23 ms, found 3 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.8 MB). Loaded Objects now: 6949.
+Memory consumption went from 207.2 MB to 204.4 MB.
+Total: 42.886500 ms (FindLiveObjects: 1.046300 ms CreateObjectMapping: 0.587800 ms MarkObjects: 39.895900 ms  DeleteObjects: 0.890100 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
