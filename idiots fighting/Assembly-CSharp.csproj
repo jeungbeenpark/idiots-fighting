@@ -70,6 +70,7 @@
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonController.cs" />
     <Compile Include="Assets\02_Scripts\Camera\CameraController.cs" />
     <Compile Include="Assets\02_Scripts\Camera\CameraPanWithMouse.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\JeungMovementBasicScript.cs" />
     <Compile Include="Assets\02_Scripts\Misc\MusicDisplay.cs" />
   </ItemGroup>
   <ItemGroup>
