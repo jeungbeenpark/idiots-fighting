@@ -2051,3 +2051,9 @@ Importing 'GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage
 Imported 'GUID: a9c676dd2a0cc064dac2273c0d15ca33' -> (Import Result ID: 'e67f4d7d434af66e8303c383f262bf19') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=250e9032b9c0f67d6e6f23c19efdbb3b DependenciesID=a4d144cfeab1d8e4539af2fac108b4cd StaticDependenciesID=b10a260790a3a670f580163a3b08485e 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
+Editor requested this worker to shutdown with reason: Editor is closing down
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

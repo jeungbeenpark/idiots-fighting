@@ -13069,3 +13069,86 @@ Imported 'GUID: a9c676dd2a0cc064dac2273c0d15ca33' -> (Import Result ID: '582022b
 Refreshing native plugins compatible for Editor in 2.04 ms, found 3 plugins.
 Asset Pipeline Refresh (id=e875740eadccbfe4ba8aacc419051765): Total: 0.097 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
 [Worker2] Imported GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'e67f4d7d434af66e8303c383f262bf19') in 0.0787124 seconds
+Scanning for USB devices : 5.153ms
+Scanning for USB devices : 6.758ms
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=919b96249617ec3428db34bd2fe3f103): Total: 0.139 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 971a9b138be14456181405017f178111 - Path: Assets/07_Shaders/Lola Retro/Console.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 971a9b138be14456181405017f178111' -> (Import Result ID: '243e7d554a571e511fe2d799b484cd35') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef7d0832d403f0e134da50eb984dcf35 DependenciesID=da60ddf84ba7aee606f254e86001d486 StaticDependenciesID=6a7966155b5cae6a4b7031a2cc2ebfb7 
+Refreshing native plugins compatible for Editor in 13.72 ms, found 3 plugins.
+Asset Pipeline Refresh (id=01c82477ec704a3449a9bfbcd519d2e5): Total: 0.284 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 971a9b138be14456181405017f178111 - Path: Assets/07_Shaders/Lola Retro/Console.renderTexture' with importer (NativeFormatImporter)
+Imported 'GUID: 971a9b138be14456181405017f178111' -> (Import Result ID: '243e7d554a571e511fe2d799b484cd35') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef7d0832d403f0e134da50eb984dcf35 DependenciesID=da60ddf84ba7aee606f254e86001d486 StaticDependenciesID=6a7966155b5cae6a4b7031a2cc2ebfb7 
+Asset Pipeline Refresh (id=b855f4f94a0d80343b2b9173670046e4): Total: 0.039 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+MonoPathRemapper: Attempts to remap: 404039; Successful remaps: 237252
+Serialized file version minimum: 0, current 28
+[LAYOUT] About to save layout C:\Users\LukaZimmermannBilić\Documents\Programming\unity_games\idiots_fighting_repository\idiots fighting\UserSettings\Layouts\default-7000.dwlt
+[LAYOUT] About to save layout C:/Users/LukaZimmermannBilić/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-7000.dwlt
+Clearing [Brigends Expanded SDF] dynamic font asset data.
+UnityEngine.DebugLogHandler.Internal_Log_Injected(LogType, LogOption, ManagedSpanWrapper&, EntityId)
+UnityEngine.DebugLogHandler.Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler.LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger.Log(LogType, Object)
+TMPro.<>c.<InitializeFontAssetResourceChangeCallBacks>b__0_0() in .\Library\PackageCache\com.unity.ugui@e6c9168920d4\Editor\TMP\TMP_EditorResourceManager.cs:line 37
+UnityEditor.EditorApplication.Internal_EditorApplicationQuit()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@e6c9168920d4/Editor/TMP/TMP_EditorResourceManager.cs Line: 37)
+
+Clearing [ByteBounce SDF] dynamic font asset data.
+UnityEngine.DebugLogHandler.Internal_Log_Injected(LogType, LogOption, ManagedSpanWrapper&, EntityId)
+UnityEngine.DebugLogHandler.Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler.LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger.Log(LogType, Object)
+TMPro.<>c.<InitializeFontAssetResourceChangeCallBacks>b__0_0() in .\Library\PackageCache\com.unity.ugui@e6c9168920d4\Editor\TMP\TMP_EditorResourceManager.cs:line 37
+UnityEditor.EditorApplication.Internal_EditorApplicationQuit()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@e6c9168920d4/Editor/TMP/TMP_EditorResourceManager.cs Line: 37)
+
+Clearing [MochiyPopOne-Regular SDF] dynamic font asset data.
+UnityEngine.DebugLogHandler.Internal_Log_Injected(LogType, LogOption, ManagedSpanWrapper&, EntityId)
+UnityEngine.DebugLogHandler.Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler.LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger.Log(LogType, Object)
+TMPro.<>c.<InitializeFontAssetResourceChangeCallBacks>b__0_0() in .\Library\PackageCache\com.unity.ugui@e6c9168920d4\Editor\TMP\TMP_EditorResourceManager.cs:line 37
+UnityEditor.EditorApplication.Internal_EditorApplicationQuit()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@e6c9168920d4/Editor/TMP/TMP_EditorResourceManager.cs Line: 37)
+
+Clearing [DefaultFont] dynamic font asset data.
+UnityEngine.DebugLogHandler.Internal_Log_Injected(LogType, LogOption, ManagedSpanWrapper&, EntityId)
+UnityEngine.DebugLogHandler.Internal_Log(LogType, LogOption, String, Object)
+UnityEngine.DebugLogHandler.LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger.Log(LogType, Object)
+TMPro.<>c.<InitializeFontAssetResourceChangeCallBacks>b__0_0() in .\Library\PackageCache\com.unity.ugui@e6c9168920d4\Editor\TMP\TMP_EditorResourceManager.cs:line 37
+UnityEditor.EditorApplication.Internal_EditorApplicationQuit()
+
+(Filename: ./Library/PackageCache/com.unity.ugui@e6c9168920d4/Editor/TMP/TMP_EditorResourceManager.cs Line: 37)
+
+Importing 'GUID: 4486a8efd3322474d854520f2565e798 - Path: Assets/06_Fonts/bytebounce/ByteBounce SDF.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 4486a8efd3322474d854520f2565e798' -> (Import Result ID: 'cd2fc321d334d353ec10b3f2f98c0e9a') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6c1585c65e1dc2a2d2548f072859312c DependenciesID=e19ef5725d271d95c80a37a0f8ccbc8c StaticDependenciesID=70924330d0f93d72829e42ebac30bb4a 
+Importing 'GUID: e50c2eaa74358014ba1c282069996d3b - Path: Assets/06_Fonts/brigends-expanded/Brigends Expanded SDF.asset' with importer (NativeFormatImporter)
+Imported 'GUID: e50c2eaa74358014ba1c282069996d3b' -> (Import Result ID: '534aa2ecbe9d12e42203bb8dbfc6afe6') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4202b25d45860d02c968762dad22607 DependenciesID=16b93ff5417d5f26068c4e928a27235e StaticDependenciesID=e0ae8eb99f49b05ff0c4039beae57a28 
+Importing 'GUID: 7708689b119e188499f1aa40b33b5ea8 - Path: Assets/06_Fonts/Mochiy_Pop_One/MochiyPopOne-Regular SDF.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 7708689b119e188499f1aa40b33b5ea8' -> (Import Result ID: '0086a50897d14cf46a590671f14e61ea') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54962d3ae7214c0df658adf67fd5adfa DependenciesID=d60640e686f84be3a2529db16784dd95 StaticDependenciesID=8993f878ed00f694a112eaee41e8b015 
+Refreshing native plugins compatible for Editor in 3.13 ms, found 3 plugins.
+Asset Pipeline Refresh (id=081b75237c5c53d4fb6c0a3950854b3e): Total: 0.199 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-LukaZimmermannBilić-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-LukaZimmermannBilić channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup CoreCLR
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+Mapped read summary: 15 layouts (15 mapped), 44 mapped reads, 0 fallback reads; reads per mapped layout: 1: 12, 2-9: 2, 10-99: 1, 100+: 0
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797008976779,"processId":17508,"allocatedMemory":37838593,"memoryLabels":[{"Default":6729742},{"Permanent":15588},{"NewDelete":519217},{"Thread":4196920},{"Manager":2867447},{"VertexData":8},{"Geometry":824},{"Shader":105054},{"Material":132},{"TextureCache":3496},{"GfxDevice":157261},{"Animation":37976},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":1249561},{"Input":51488},{"JobScheduler":272},{"TextLib":15843},{"Mono":48},{"MonoCode":336},{"ScriptingNativeRuntime":155024},{"BaseObject":73840},{"Resource":1276},{"Renderer":317740},{"Transform":4781},{"File":55741},{"Network":848},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":6539412},{"StaticString":3808},{"Utility":2706234},{"Curl":48},{"PoolAlloc":3640},{"AI":80},{"TypeTree":782878},{"ScriptManager":1067},{"CodeReload":472},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":624},{"CloudService":8000},{"WebRequest":14080},{"VR":53826},{"SceneManager":640},{"Video":208},{"LazyScriptCache":32},{"Tilemap":320},{"NativeArray":52808},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":592},{"Hierarchy":612},{"UIElements":72},{"CoreStats":15704},{"Identifiers":7776},{"EntityIdStore":33088},{"Gui":1287955},{"EditorUtility":247860},{"VersionControl":8},{"Undo":939},{"AssetDatabase":8917578},{"AssetImporter":40},{"EditorGi":232},{"UnityConnect":39661},{"Upm":1988},{"UpmDiagnostics":8},{"AssetPackage":120},{"AssetCompliance":160},{"DrivenProperties":72},{"HubClient":9280},{"LocalIPC":197018},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3481},{"Windowing":456},{"Licensing":875},{"AssetReference":32},{"IPCStream":16348}]}

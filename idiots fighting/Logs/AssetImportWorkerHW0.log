@@ -1859,3 +1859,9 @@ Memory consumption went from 213.6 MB to 211.0 MB.
 Total: 94.932100 ms (FindLiveObjects: 1.169600 ms CreateObjectMapping: 0.823100 ms MarkObjects: 91.086700 ms  DeleteObjects: 1.593600 ms)
 
 Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
