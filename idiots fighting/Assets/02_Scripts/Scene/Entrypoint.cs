@@ -27,6 +27,10 @@ public class Entrypoint : MonoBehaviour
 
     void Update()
     {
+        if(Input.GetKeyDown(KeyCode.W))
+        {
+            Debug.Log("Bro");
+        }
         Application.targetFrameRate = Mathf.Min(Application.targetFrameRate, 120);
     }
 }

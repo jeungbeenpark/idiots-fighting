@@ -1,0 +1,9 @@
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 7ce3ef6a525c91e28262253d419d462c
+  - Shared memory size: 673185792
+  - Command buffer id: 1052584
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
