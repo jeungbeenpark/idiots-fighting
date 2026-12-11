@@ -1,7 +1,0 @@
-﻿<Solution>
-  <Project Path="Assembly-CSharp.csproj" />
-  <Project Path="LolaRetro.csproj" />
-  <Project Path="LolaRetro.URP.Editor.csproj" />
-  <Project Path="LolaRetro.Editor.csproj" />
-  <Project Path="LolaRetro.URP.csproj" />
-</Solution>

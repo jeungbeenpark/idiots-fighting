@@ -1,2 +1,4 @@
 /idiots fighting/library/
 /idiots fighting/Temp/
+.*
+!.gitignore

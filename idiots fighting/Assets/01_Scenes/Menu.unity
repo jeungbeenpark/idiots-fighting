@@ -53,7 +53,7 @@ LightmapSettings:
     m_EnableBakedLightmaps: 0
     m_EnableRealtimeLightmaps: 0
   m_LightmapEditorSettings:
-    serializedVersion: 13
+    serializedVersion: 12
     m_Resolution: 2
     m_BakeResolution: 40
     m_AtlasSize: 1024
@@ -2000,7 +2000,7 @@ Transform:
   m_GameObject: {fileID: 1046958250}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.67, y: 2.04, z: 7.1}
+  m_LocalPosition: {x: -0.67, y: -0.88, z: 7.1}
   m_LocalScale: {x: 2, y: 2, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2055,8 +2055,8 @@ SpriteRenderer:
   m_SortingLayer: -1
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1946564845863069015, guid: cc93f14df2d2fa941ab988df6f3c55f8, type: 3}
-  m_Color: {r: 0.93018854, g: 0.93018854, b: 0.93018854, a: 1}
+  m_Sprite: {fileID: -77455067, guid: d0bc3cbe51c483a4f82673d281f41cb3, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0

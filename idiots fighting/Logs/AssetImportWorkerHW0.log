@@ -1,27 +1,27 @@
 Built from 'trunk' branch; Version is '7000.0.0a22 (dbac4d68c4de) revision 14396493'; Using compiler version '195136248'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26200) Education' Language: 'en' Physical Memory: 7987 MB
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 16002 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-11T14:17:24Z
+Date: 2026-12-11T20:47:06Z
 
 COMMAND LINE ARGUMENTS:
-C:\Program Files\Unity 7000.0.0a22\Editor\Unity.exe
+C:\Program Files\Unity\Hub\Editor\7000.0.0a22\Editor\Unity.exe
 -adb2
 -batchMode
 -noUpm
 -name
 AssetImportWorkerHW0
 -projectPath
-C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting
+C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-58859
+55181
 -parentPid
-17508
+38028
 -analyticsCloudUserId
-9072492476036
+9072493769460
 -analyticsCloudProjectId
 82fdf810-00fe-4644-aec4-6301ea600bc1
 -analyticsLocalProjectId
@@ -29,24 +29,24 @@ Logs/AssetImportWorkerHW0.log
 -editorAnalyticsEnabled
 1
 -cbmEditorLicense
-f79c63d7e7e10ab9c34b97cd58e23cebe05fc5ea
+ee0bb06f71beab0b9383e82614308f2700d55b37
 -cbmMachineId
-ra1moKSG0gTfqGNHd/Ydouoj3XQ=
+19xZBV+gvZ0YxyV0ecGAoA3rySM=
 -licensingIpc
-LicenseClient-LukaZimmermannBilić
+LicenseClient-Jeungbeen
 -noDiagnosticSwitchPersistentStore
 -coreBusinessMetricsProcessGuid
-1ee7ff1d33c7c464293b4be94bd78e8a
+8523a35ab49469f45b01e296cb2b841e
 -job-worker-count
-1
+11
 -background-job-worker-count
 8
 -asset-garbage-collectors
 1
 -force-d3d12
 -import-worker-d3d12-device-filter
-Successfully changed project path to: C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting
-C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting
+Successfully changed project path to: C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting
+C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
@@ -86,27 +86,27 @@ C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [3416]  Target information:
+Player connection [19848]  Target information:
 
-Player connection [3416]  * "[IP] 192.168.178.118 [Port] 0 [ProcessId] 15624 [Flags] 130 [Guid] 2477254635 [EditorId] 2477254635 [Version] 1048832 [Id] WindowsEditor(7,S-1201030BE2N00) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [19848]  * "[IP] 192.168.0.20 [Port] 0 [ProcessId] 35084 [Flags] 130 [Guid] 84605480 [EditorId] 84605480 [Version] 1048832 [Id] WindowsEditor(7,Chance) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [3416] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [3416] Host joined alternative multi-casting on [225.0.0.222:34997]...
-JobSystem: Creating JobQueue using job-worker-count value 1
+Player connection [19848] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [19848] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 11
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
 Library Redirect Path: Library/
 Initialising UDS system complete:
   - System type: Client
-  - Resource namespace: 7ce3ef6a525c91e28262253d419d462c
+  - Resource namespace: cd3c5bc746252d1f3ed83a720e343bac
   - Shared memory size: 336592896
   - Command buffer id: 1052584
   - Command buffer size: 8192
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
-Refreshing native plugins compatible for Editor in 36.70 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 2.07 ms, found 3 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -115,32 +115,32 @@ Refreshing native plugins compatible for Editor in 36.70 ms, found 3 plugins.
 [Physics::Module] Threading Mode: Multi-Threaded
 Initialize engine version: 7000.0.0a22 (dbac4d68c4de)
 [EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
-[Subsystems] Discovering subsystems at path C:/Program Files/Unity 7000.0.0a22/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting/Assets
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting/Assets
 Forcing GfxDevice: Direct3D 12
-[D3D12 Device Filter] Vendor Name: Intel
-[D3D12 Device Filter] Device Name: Intel(R) UHD Graphics
-[D3D12 Device Filter] Driver Version: 31.0.101.5081
-[D3D12 Device Filter] Feature Level: 12.1
-[D3D12 Device Filter] Graphics Memory: 3993 MB
-[D3D12 Device Filter] Processor Count: 4
-[D3D12 Device Filter] Device Type: Integrated
-[D3D12 Device Filter] D3D12 API denied by user filter: {"Processor Count Comparator": Less Than Or Equal To"Processor Count": "4", "Device Type:": Do Not Care}
-Asset import worker: the D3D12 device filter rejected this GPU, ignoring -force-d3d12 and falling back.
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4070 Laptop GPU
+[D3D12 Device Filter] Driver Version: 32.0.15.9186
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 7948 MB
+[D3D12 Device Filter] Processor Count: 24
+[D3D12 Device Filter] Device Type: Discrete
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
 Direct3D:
-    Version:  Direct3D 11.0 [level 11.1]
-    Renderer: Intel(R) UHD Graphics (ID=0x9a78)
-    Vendor:   Intel
-    VRAM:     3993 MB
-    Driver:   31.0.101.5081
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4070 Laptop GPU (ID=0x2860)
+    Vendor:          NVIDIA
+    VRAM:            7948 MB
+    App VRAM Budget: 7180 MB
+    Driver:          32.0.15.9186
 Initialize CoreCLR
 Initialized ClrProfiler
 CodeReloadManager initialized
 Registering Unity assembly bundles:
-	C:/Program Files/Unity 7000.0.0a22/Editor/Data/Managed/UnityEngine/modules-assemblybundle.json
-	C:/Program Files/Unity 7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/assemblybundle.json
-	C:/Program Files/Unity 7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/modules-assemblybundle.json
+	C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/Managed/UnityEngine/modules-assemblybundle.json
+	C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/assemblybundle.json
+	C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/modules-assemblybundle.json
 Begin MonoManager ReloadAssembly
 Loaded Assemblies : TypeCache.Refresh : performing complete scan for 1-st domain.
 Loaded Assemblies : TypeCache.Refresh : scanning 182 assemblies
@@ -327,26 +327,26 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.BurstModu
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TypeRegistryModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ScriptingModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Scripting'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Http'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Http'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Diagnostics.TraceSource'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Diagnostics.TraceSource'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Primitives'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
 Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
@@ -364,9 +364,9 @@ Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
 Loaded Assemblies : Dependency graph REUSED
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 2
 Registering precompiled unity dll's ...
-Register platform support module: C:/Program Files/Unity 7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.006642 seconds.
-TypeManager.Initialize took: 287ms
+Register platform support module: C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001279 seconds.
+TypeManager.Initialize took: 60ms
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -374,50 +374,61 @@ Package Manager log level set to [2]
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 [Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić" at "2026-12-11T14:17:40.8506381Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 15652, path: "C:/Program Files/Unity 7000.0.0a22/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jeungbeen" at "2026-12-11T20:47:09.2295044Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 32872, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              7ce094f3ceac441bb7b540bd5796298b
-  Correlation Id:          8fc3ab9913952babe7801c445e106f0d
-  External correlation Id: 8927286020494789953
-  Machine Id:              ra1moKSG0gTfqGNHd/Ydouoj3XQ=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-LukaZimmermannBilić" (connect: 0.03s, validation: 0.00s, handshake: 0.49s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić-notifications" at "2026-12-11T14:17:41.3462973Z"
+  Session Id:              dad484a17390436e9c7b77b594cd557b
+  Correlation Id:          98ae2afdee81547cb671fe9392a71a42
+  External correlation Id: 6008664441506676358
+  Machine Id:              19xZBV+gvZ0YxyV0ecGAoA3rySM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Jeungbeen" (connect: 0.00s, validation: 0.00s, handshake: 0.04s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jeungbeen-notifications" at "2026-12-11T20:47:09.2739556Z"
 [Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
-  Id: 9072492476036-UnityPersXXXX
+  Id: F4-PEZU-D32U-CBX5-P6CS-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 9072493769460-UnityPersXXXX
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 15744ms
-	BeginReloadAssembly (6048ms)
-		CreateAndSetChildDomain (4ms)
-	RebuildNativeTypeToScriptingClass (41ms)
-	initialDomainReloadingComplete (707ms)
-	LoadAllAssembliesAndSetupDomain (450ms)
-		LoadAssemblies (201ms)
-		RebuildTransferFunctionScriptingTraits (27ms)
-		TypeCache.Refresh (4395ms)
-			TypeCache.ScanAssembly (4087ms)
-		AnalyzeDomain (13ms)
-			BuildScriptInfoCaches (11ms)
-	FinalizeReload (8498ms)
+Code Reload Profiling: 1879ms
+	BeginReloadAssembly (864ms)
+	RebuildNativeTypeToScriptingClass (9ms)
+	initialDomainReloadingComplete (49ms)
+	LoadAllAssembliesAndSetupDomain (47ms)
+		LoadAssemblies (55ms)
+		RebuildTransferFunctionScriptingTraits (5ms)
+		TypeCache.Refresh (565ms)
+			TypeCache.ScanAssembly (517ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (911ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (10ms)
-			BeforeProcessingInitializeOnLoad (825ms)
-			ProcessInitializeOnLoadAttributes (1319ms)
-			ProcessInitializeOnLoadMethodAttributes (2238ms)
-			EditorAssembliesLoaded (7ms)
-	Serialization: 456ms
-		Read: 438ms, 3614659 bytes
-		Write: 17ms, 0 bytes
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (100ms)
+			ProcessInitializeOnLoadAttributes (98ms)
+			ProcessInitializeOnLoadMethodAttributes (229ms)
+	Serialization: 57ms
+		Read: 55ms, 3614059 bytes
+		Write: 2ms, 0 bytes
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: F4-PEZU-D32U-CBX5-P6CS-XXXX
+  Product: Unity Personal
+  Type: ULF
+  Expiration: Unlimited
+[Licensing::Module] License group:
+  Id: 9072493769460-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
@@ -511,11 +522,11 @@ Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipeline.Universal.Sh
 Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.GPUDriven.Runtime' marked not up-to-date due to it is NEW
 Loaded Assemblies : Detect changed : assembly 'Unity.Profiling.Core' marked not up-to-date due to it is NEW
 Loaded Assemblies : Detect changed : assembly 'Unity.RenderPipelines.Core.Runtime' marked not up-to-date due to it is NEW
-Loaded Assemblies : Detect changed : assembly 'Unity.InputSystem' marked not up-to-date due to it is NEW
-Loaded Assemblies : Detect changed : assembly 'UnityEditor.UI' marked not up-to-date due to it is NEW
 Loaded Assemblies : Detect changed : assembly 'LolaRetro.Editor' marked not up-to-date due to it is NEW
 Loaded Assemblies : Detect changed : assembly 'LolaRetro' marked not up-to-date due to it is NEW
 Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'Unity.InputSystem' marked not up-to-date due to it is NEW
+Loaded Assemblies : Detect changed : assembly 'UnityEditor.UI' marked not up-to-date due to it is NEW
 Loaded Assemblies : Detect changed : assembly 'UnityEngine.UI' marked not up-to-date due to it is NEW
 Loaded Assemblies : Detect changed : detected 182 up-to-date assemblies and 94 non-up-to-date assemblies 
 Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
@@ -609,24 +620,24 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipeline.
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.GPUDriven.Runtime'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Profiling.Core'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.RenderPipelines.Core.Runtime'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UI'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'LolaRetro.Editor'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'LolaRetro'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UI'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UI'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Linq.Expressions'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Linq.Expressions'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.Specialized'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.Specialized'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Runtime.Serialization.Formatters'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Runtime.Serialization.Formatters'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Linq.Expressions'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Linq.Expressions'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.Specialized'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.Specialized'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
 Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
@@ -648,7 +659,6 @@ This message has been deprecated now that the Built-In Render Pipeline is remove
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 6.22 ms, found 3 plugins.
 OnRenderImage was found on LolaRetroEffect
 This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
@@ -667,8 +677,7 @@ Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
 
 [C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
 
-1 assembly load context(s) were not unloaded after a code reload. Objects that keep them alive can cause errors such as 'X cannot be cast to X'. Start the Editor with -enable-alc-leak-detection to report what keeps them alive.
-TypeManager.Initialize took: 48ms
+TypeManager.Initialize took: 12ms
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -680,1187 +689,585 @@ Missing types referenced from component UniversalRenderPipelineGlobalSettings on
 	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 31489ms
-	BeginReloadAssembly (10864ms)
-		DisableScriptedObjects (24ms)
-	RebuildNativeTypeToScriptingClass (30ms)
-	initialDomainReloadingComplete (1029ms)
-	LoadAllAssembliesAndSetupDomain (674ms)
-		LoadAssemblies (1155ms)
-		TypeCache.Refresh (2301ms)
-			TypeCache.ScanAssembly (2218ms)
-		AnalyzeDomain (532ms)
-			BuildScriptInfoCaches (522ms)
-			ResolveRequiredComponents (7ms)
-	FinalizeReload (18893ms)
+Code Reload Profiling: 2951ms
+	BeginReloadAssembly (1059ms)
+		DisableScriptedObjects (10ms)
+	RebuildNativeTypeToScriptingClass (11ms)
+	initialDomainReloadingComplete (62ms)
+	LoadAllAssembliesAndSetupDomain (110ms)
+		LoadAssemblies (172ms)
+		TypeCache.Refresh (293ms)
+			TypeCache.ScanAssembly (283ms)
+		AnalyzeDomain (84ms)
+			BuildScriptInfoCaches (81ms)
+	FinalizeReload (1709ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (4ms)
-			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (1189ms)
-			ProcessInitializeOnLoadAttributes (2357ms)
-			ProcessInitializeOnLoadMethodAttributes (721ms)
-			AfterProcessingInitializeOnLoad (47ms)
-			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-	Serialization: 1488ms
-		Read: 1145ms, 8032704 bytes
-		Write: 342ms, 148471 bytes
+			BeforeProcessingInitializeOnLoad (146ms)
+			ProcessInitializeOnLoadAttributes (583ms)
+			ProcessInitializeOnLoadMethodAttributes (210ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+	Serialization: 293ms
+		Read: 233ms, 8031529 bytes
+		Write: 60ms, 148559 bytes
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.11 seconds
-Refreshing native plugins compatible for Editor in 7.39 ms, found 3 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5851 unused Assets / (2.9 MB). Loaded Objects now: 6945.
-Memory consumption went from 210.4 MB to 207.5 MB.
-Total: 457.647200 ms (FindLiveObjects: 8.214600 ms CreateObjectMapping: 2.572800 ms MarkObjects: 326.149900 ms  DeleteObjects: 119.940500 ms)
+Unloading 5852 unused Assets / (7.1 MB). Loaded Objects now: 6948.
+Memory consumption went from 234.0 MB to 226.9 MB.
+Total: 20.411600 ms (FindLiveObjects: 0.624600 ms CreateObjectMapping: 0.314900 ms MarkObjects: 17.706600 ms  DeleteObjects: 1.596500 ms)
 
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T14:18:21.6177218Z
-  Time since last request: 96798.5696406000061 seconds.
-  importAddress: GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: PreviewImporter
-Importing 'GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: a9c676dd2a0cc064dac2273c0d15ca33' -> (Import Result ID: '2c16227ad3f831ad878f34f2d61b8b35') in 0.129 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d2dfa0d9ed2b703f1b0b37be0c62231 DependenciesID=fafc5647772366da9255324769daf150 StaticDependenciesID=ed2398f6f952da0ffc34b09d66511403 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T14:18:22.1088883Z
-  Time since last request: 0.1109714 seconds.
-  importAddress: GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/01_Scenes/Menu.unity - Importer: PreviewImporter
-Importing 'GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/01_Scenes/Menu.unity - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 8c9cfa26abfee488c85f1582747f6a02' -> (Import Result ID: '51a4ce6d826caee6f829e70ca9924a4f') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=752b3df8e73778d05cf16717084aa9ff DependenciesID=05af1266e0ac3cd1ebba39a698a759f6 StaticDependenciesID=67330b56232d6c64efdd9615f8f05dd6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-Curl error 23: Failure writing output to destination, passed 293 returned 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T14:20:09.8100573Z
-  Time since last request: 107.4254696 seconds.
-  importAddress: GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: PreviewImporter
-Importing 'GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 3f9215ea0144899419cfbc0957140d3f' -> (Import Result ID: 'c91081e4b6f576d99adc0d07d320798c') in 0.338 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c04f035eee08a69ebf02b74e92cf8f13 DependenciesID=46464ac8aa4e8ce5a0d464d2e94fd72e StaticDependenciesID=d147887075ec3c4917270c5c6a4d7d0d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T14:20:11.39756Z
-  Time since last request: 1.2188589 seconds.
-  importAddress: GUID: 424799608f7334c24bf367e4bbfa7f9a - Path: Assets/Settings/Renderer2D.asset - Importer: PreviewImporter
-Importing 'GUID: 424799608f7334c24bf367e4bbfa7f9a - Path: Assets/Settings/Renderer2D.asset - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 424799608f7334c24bf367e4bbfa7f9a' -> (Import Result ID: 'c9e5e2a90bc259308a586f25afa15e74') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7741d66486e9f9ff6d91968c0f8fd8ea DependenciesID=f86a641e91637d61bc662e32f9e5a563 StaticDependenciesID=0df43fafc3668a34033eee6c75a71b59 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T14:20:12.2749378Z
-  Time since last request: 0.0050048 seconds.
-  importAddress: GUID: 93b439a37f63240aca3dd4e01d978a9f - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset - Importer: PreviewImporter
-Importing 'GUID: 93b439a37f63240aca3dd4e01d978a9f - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 93b439a37f63240aca3dd4e01d978a9f' -> (Import Result ID: 'c4d96b22e66ebb9da7b2d1f3f9a9773f') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b0ec941ab0f7a351dd7777cee77a4eb7 DependenciesID=190edb3ffce2e960984974f298876caa StaticDependenciesID=a546757ebbd6e5d95b9b2816b7b79b69 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T14:20:12.5907755Z
-  Time since last request: 0.0109869 seconds.
-  importAddress: GUID: 681886c5eb7344803b6206f758bf0b1c - Path: Assets/Settings/UniversalRP.asset - Importer: PreviewImporter
-Importing 'GUID: 681886c5eb7344803b6206f758bf0b1c - Path: Assets/Settings/UniversalRP.asset - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 681886c5eb7344803b6206f758bf0b1c' -> (Import Result ID: 'c7000071430d3b7b34a95d3210204695') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5df8f35870c9ac31c41bccc3be8252f6 DependenciesID=4e689e0d725b4e283d885a7b521746b1 StaticDependenciesID=6077a2324ead0fb7280a8a4aa2b2e691 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T14:20:12.88267Z
-  Time since last request: 0.0074823 seconds.
-  importAddress: GUID: 21f10f1b89f66d04ab2b4a3c4a2291d2 - Path: Assets/Settings/PhysicsCoreSettings2D.asset - Importer: PreviewImporter
-Importing 'GUID: 21f10f1b89f66d04ab2b4a3c4a2291d2 - Path: Assets/Settings/PhysicsCoreSettings2D.asset - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 21f10f1b89f66d04ab2b4a3c4a2291d2' -> (Import Result ID: '76dae8ce235faa54aee2dea7ff82d835') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=44d5107c85e36354c86be0f903aa5df7 DependenciesID=f6d96439161ce19d8e98aeebe7ee24fe StaticDependenciesID=2ecf1de760030fcf36127653af8dfe02 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 11.79 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 3.44 ms, found 3 plugins.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
 Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6948.
-Memory consumption went from 204.6 MB to 202.0 MB.
-Total: 151.238800 ms (FindLiveObjects: 3.027600 ms CreateObjectMapping: 1.333800 ms MarkObjects: 144.746100 ms  DeleteObjects: 1.314900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 7.42 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5840 unused Assets / (2.9 MB). Loaded Objects now: 6949.
-Memory consumption went from 208.7 MB to 205.8 MB.
-Total: 60.704500 ms (FindLiveObjects: 2.862800 ms CreateObjectMapping: 1.863000 ms MarkObjects: 49.482500 ms  DeleteObjects: 5.876400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Mapped read summary: 1 layouts (1 mapped), 1 mapped reads, 0 fallback reads; reads per mapped layout: 1: 1, 2-9: 0, 10-99: 0, 100+: 0
-Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
-Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' is NOT up-to-date due to it is CHANGED
-Loaded Assemblies : Detect changed : detected 275 up-to-date assemblies and 1 non-up-to-date assemblies 
-Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
-Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
-Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : Dependency graph rebuilt
-Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.76 ms, found 3 plugins.
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-Unity.Private.Scripting.CodeReload.NativeCodeReloadContext.InvokeAll(IReadOnlyList`1, CodeReloadContext)
-Unity.Private.Scripting.CodeReload.CodeReloadScope.Exit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.LifecycleScopeBase.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopeWithContext`1.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.TryExitScope(LifecycleScopeWithContext`1, T, Boolean)
-Unity.Scripting.LifecycleManagement.ScopeTransitionRequestWithContext`1.Transition(ActiveLifecycleScopesTracker)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.ExecuteTransitions(Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.CreateScopeTransitionRequest(LifecycleScopeWithContext`1, ScopeTransitionType, Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.RequestExitScope(LifecycleScopeWithContext`1, Boolean)
-Unity.Scripting.LifecycleManagement.LifecycleController.ExitScope(LifecycleScopeWithContext`1)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.OnEndCodeReload(CodeReloadScope)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
-
-[C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
-
-TypeManager.Initialize took: 48ms
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
-	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-Code Reload Profiling: 5514ms
-	BeginReloadAssembly (2613ms)
-		DisableScriptedObjects (180ms)
-	RebuildNativeTypeToScriptingClass (27ms)
-	initialDomainReloadingComplete (153ms)
-	LoadAllAssembliesAndSetupDomain (536ms)
-		LoadAssemblies (486ms)
-		TypeCache.Refresh (46ms)
-			TypeCache.ScanAssembly (3ms)
-		AnalyzeDomain (501ms)
-			BuildScriptInfoCaches (470ms)
-	FinalizeReload (2184ms)
-		SetupLoadedEditorAssemblies (0ms)
-			SetLoadedEditorAssemblies (19ms)
-			BeforeProcessingInitializeOnLoad (154ms)
-			ProcessInitializeOnLoadAttributes (479ms)
-			ProcessInitializeOnLoadMethodAttributes (61ms)
-			AfterProcessingInitializeOnLoad (10ms)
-			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (52ms)
-	Serialization: 225ms
-		Read: 115ms, 325088 bytes
-		Write: 110ms, 300651 bytes
-Refreshing native plugins compatible for Editor in 2.78 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5850 unused Assets / (7.6 MB). Loaded Objects now: 6950.
-Memory consumption went from 214.7 MB to 207.1 MB.
-Total: 36.224800 ms (FindLiveObjects: 1.554200 ms CreateObjectMapping: 0.885300 ms MarkObjects: 29.364800 ms  DeleteObjects: 4.192700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 14.02 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.6 MB). Loaded Objects now: 6950.
-Memory consumption went from 208.9 MB to 206.2 MB.
-Total: 269.286600 ms (FindLiveObjects: 8.796000 ms CreateObjectMapping: 3.766900 ms MarkObjects: 253.409100 ms  DeleteObjects: 1.941400 ms)
+Memory consumption went from 227.3 MB to 224.6 MB.
+Total: 14.757000 ms (FindLiveObjects: 0.388300 ms CreateObjectMapping: 0.126000 ms MarkObjects: 13.794800 ms  DeleteObjects: 0.310100 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T14:32:45.8634413Z
-  Time since last request: 752.61967560000005 seconds.
-  importAddress: GUID: e50c2eaa74358014ba1c282069996d3b - Path: Assets/06_Fonts/brigends-expanded/Brigends Expanded SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e50c2eaa74358014ba1c282069996d3b - Path: Assets/06_Fonts/brigends-expanded/Brigends Expanded SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e50c2eaa74358014ba1c282069996d3b' -> (Import Result ID: '318a07e10042f94872362771c859e906') in 2.891 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c004a2ac32b3945160e2fc0e381a2b40 DependenciesID=fe61899e8a859e14c72cd1f8b3105397 StaticDependenciesID=17717f9a82e5ed6550917aa9dab515d5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 6.65 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5840 unused Assets / (3.4 MB). Loaded Objects now: 6950.
-Memory consumption went from 212.3 MB to 209.0 MB.
-Total: 87.384200 ms (FindLiveObjects: 5.111500 ms CreateObjectMapping: 1.119900 ms MarkObjects: 72.507600 ms  DeleteObjects: 7.798400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.78 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5840 unused Assets / (5.1 MB). Loaded Objects now: 6950.
-Memory consumption went from 212.3 MB to 207.2 MB.
-Total: 38.438500 ms (FindLiveObjects: 2.160300 ms CreateObjectMapping: 0.938900 ms MarkObjects: 29.641000 ms  DeleteObjects: 5.488300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Mapped read summary: 3 layouts (3 mapped), 3 mapped reads, 0 fallback reads; reads per mapped layout: 1: 3, 2-9: 0, 10-99: 0, 100+: 0
-Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
-Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' is NOT up-to-date due to it is CHANGED
-Loaded Assemblies : Detect changed : detected 275 up-to-date assemblies and 1 non-up-to-date assemblies 
-Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
-Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
-Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : Dependency graph rebuilt
-Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 4.23 ms, found 3 plugins.
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-Unity.Private.Scripting.CodeReload.NativeCodeReloadContext.InvokeAll(IReadOnlyList`1, CodeReloadContext)
-Unity.Private.Scripting.CodeReload.CodeReloadScope.Exit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.LifecycleScopeBase.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopeWithContext`1.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.TryExitScope(LifecycleScopeWithContext`1, T, Boolean)
-Unity.Scripting.LifecycleManagement.ScopeTransitionRequestWithContext`1.Transition(ActiveLifecycleScopesTracker)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.ExecuteTransitions(Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.CreateScopeTransitionRequest(LifecycleScopeWithContext`1, ScopeTransitionType, Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.RequestExitScope(LifecycleScopeWithContext`1, Boolean)
-Unity.Scripting.LifecycleManagement.LifecycleController.ExitScope(LifecycleScopeWithContext`1)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.OnEndCodeReload(CodeReloadScope)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
-
-[C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
-
-TypeManager.Initialize took: 38ms
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
-	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-Code Reload Profiling: 8842ms
-	BeginReloadAssembly (4498ms)
-		DisableScriptedObjects (247ms)
-	RebuildNativeTypeToScriptingClass (29ms)
-	initialDomainReloadingComplete (190ms)
-	LoadAllAssembliesAndSetupDomain (1090ms)
-		LoadAssemblies (994ms)
-		TypeCache.Refresh (57ms)
-			TypeCache.ScanAssembly (5ms)
-		AnalyzeDomain (1044ms)
-			BuildScriptInfoCaches (1013ms)
-			ResolveRequiredComponents (4ms)
-	FinalizeReload (3035ms)
-		SetupLoadedEditorAssemblies (0ms)
-			SetLoadedEditorAssemblies (15ms)
-			BeforeProcessingInitializeOnLoad (199ms)
-			ProcessInitializeOnLoadAttributes (723ms)
-			ProcessInitializeOnLoadMethodAttributes (97ms)
-			AfterProcessingInitializeOnLoad (14ms)
-			EditorAssembliesLoaded (4ms)
-		AwakeInstancesAfterBackupRestoration (67ms)
-	Serialization: 250ms
-		Read: 151ms, 325088 bytes
-		Write: 99ms, 300651 bytes
-Refreshing native plugins compatible for Editor in 4.82 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5850 unused Assets / (5.0 MB). Loaded Objects now: 6950.
-Memory consumption went from 214.8 MB to 209.8 MB.
-Total: 60.972200 ms (FindLiveObjects: 1.387200 ms CreateObjectMapping: 1.679500 ms MarkObjects: 53.494900 ms  DeleteObjects: 4.094500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-11T14:45:40.6116543Z
-  Time since last request: 771.79656420000003 seconds.
-  importAddress: GUID: 1c478db3f0d6a9440b84a18aa4fc0120 - Path: Assets/02_Scripts/Idiots/JeungMovementBasic.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1c478db3f0d6a9440b84a18aa4fc0120 - Path: Assets/02_Scripts/Idiots/JeungMovementBasic.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1c478db3f0d6a9440b84a18aa4fc0120' -> (Import Result ID: '2fae169cec27acad52b771e1fbcab914') in 0.074 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb9ce7dd479f5374ad31a3b6918826f3 DependenciesID=ed09b1df07b339552db5e2458a2af266 StaticDependenciesID=bd03bc269db289fffc25d97074d269c4 
+  Time of request: 2026-12-11T20:48:27.0012766Z
+  Time since last request: 10403.76280960000076 seconds.
+  importAddress: GUID: cfad011386796954d8973af6b7956b20 - Path: Assets/04_Textures/Fighters - Importer: PreviewImporter
+Importing 'GUID: cfad011386796954d8973af6b7956b20 - Path: Assets/04_Textures/Fighters - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cfad011386796954d8973af6b7956b20' -> (Import Result ID: 'ffd47cea86d966eea26d1874123ea4a4') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c9a66a80268424fad92de6668a856714 DependenciesID=af526800c2a13427b17ec13867e6a9c8 StaticDependenciesID=0e73a9bbfc2082e7e1ec91c9b50915e3 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5840 unused Assets / (7.0 MB). Loaded Objects now: 6950.
-Memory consumption went from 212.3 MB to 205.3 MB.
-Total: 34.912000 ms (FindLiveObjects: 1.233800 ms CreateObjectMapping: 0.806500 ms MarkObjects: 29.126800 ms  DeleteObjects: 3.557700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 16.01 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5840 unused Assets / (2.9 MB). Loaded Objects now: 6950.
-Memory consumption went from 212.3 MB to 209.4 MB.
-Total: 285.749400 ms (FindLiveObjects: 9.756200 ms CreateObjectMapping: 14.496600 ms MarkObjects: 252.679000 ms  DeleteObjects: 4.535900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.06 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5840 unused Assets / (8.2 MB). Loaded Objects now: 6950.
-Memory consumption went from 212.3 MB to 204.1 MB.
-Total: 34.576100 ms (FindLiveObjects: 1.136400 ms CreateObjectMapping: 0.655200 ms MarkObjects: 29.527600 ms  DeleteObjects: 3.081800 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T14:51:32.7750194Z
-  Time since last request: 352.06101319999999 seconds.
-  importAddress: GUID: 1c478db3f0d6a9440b84a18aa4fc0120 - Path: Assets/02_Scripts/Idiots/JeungMovementBasic.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1c478db3f0d6a9440b84a18aa4fc0120 - Path: Assets/02_Scripts/Idiots/JeungMovementBasic.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1c478db3f0d6a9440b84a18aa4fc0120' -> (Import Result ID: 'e971700fa8c732a44828f9c40d2e68ca') in 0.199 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=480555652e29946cb370d02a913bb812 DependenciesID=b731c801a23e3529e99a40c1380b98f3 StaticDependenciesID=64bcf175a9a86c8a5ec674f599145afe 
+  Time of request: 2026-12-11T20:48:27.5754911Z
+  Time since last request: 0.5495288 seconds.
+  importAddress: GUID: 4da55122ebabb9342a5d9b1fdeb46aca - Path: Assets/04_Textures/Fighters/Jeung - Importer: PreviewImporter
+Importing 'GUID: 4da55122ebabb9342a5d9b1fdeb46aca - Path: Assets/04_Textures/Fighters/Jeung - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4da55122ebabb9342a5d9b1fdeb46aca' -> (Import Result ID: '266c0fa21a7095919f87afaf4e182925') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a8c0ab41429ef50c171aa673d01ae4bb DependenciesID=bac81fb0e880108b08c8d48c6384ee52 StaticDependenciesID=76f3eb9ce07b18356764bdd8478f02a2 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 4.11 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5841 unused Assets / (7.6 MB). Loaded Objects now: 6951.
-Memory consumption went from 212.3 MB to 204.7 MB.
-Total: 149.065900 ms (FindLiveObjects: 2.156700 ms CreateObjectMapping: 1.345100 ms MarkObjects: 140.455200 ms  DeleteObjects: 4.785000 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.89 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5840 unused Assets / (6.3 MB). Loaded Objects now: 6950.
-Memory consumption went from 212.3 MB to 206.0 MB.
-Total: 39.373800 ms (FindLiveObjects: 1.384100 ms CreateObjectMapping: 1.025900 ms MarkObjects: 33.929200 ms  DeleteObjects: 2.786600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Mapped read summary: 3 layouts (3 mapped), 3 mapped reads, 0 fallback reads; reads per mapped layout: 1: 3, 2-9: 0, 10-99: 0, 100+: 0
-Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
-Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' is NOT up-to-date due to it is CHANGED
-Loaded Assemblies : Detect changed : detected 275 up-to-date assemblies and 1 non-up-to-date assemblies 
-Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
-Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
-Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : Dependency graph rebuilt
-Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 4.31 ms, found 3 plugins.
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-Unity.Private.Scripting.CodeReload.NativeCodeReloadContext.InvokeAll(IReadOnlyList`1, CodeReloadContext)
-Unity.Private.Scripting.CodeReload.CodeReloadScope.Exit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.LifecycleScopeBase.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopeWithContext`1.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.TryExitScope(LifecycleScopeWithContext`1, T, Boolean)
-Unity.Scripting.LifecycleManagement.ScopeTransitionRequestWithContext`1.Transition(ActiveLifecycleScopesTracker)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.ExecuteTransitions(Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.CreateScopeTransitionRequest(LifecycleScopeWithContext`1, ScopeTransitionType, Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.RequestExitScope(LifecycleScopeWithContext`1, Boolean)
-Unity.Scripting.LifecycleManagement.LifecycleController.ExitScope(LifecycleScopeWithContext`1)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.OnEndCodeReload(CodeReloadScope)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
-
-[C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
-
-TypeManager.Initialize took: 42ms
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
-	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-Code Reload Profiling: 7809ms
-	BeginReloadAssembly (3440ms)
-		DisableScriptedObjects (412ms)
-	RebuildNativeTypeToScriptingClass (29ms)
-	initialDomainReloadingComplete (270ms)
-	LoadAllAssembliesAndSetupDomain (731ms)
-		LoadAssemblies (502ms)
-		TypeCache.Refresh (49ms)
-			TypeCache.ScanAssembly (5ms)
-		AnalyzeDomain (694ms)
-			BuildScriptInfoCaches (667ms)
-			ResolveRequiredComponents (5ms)
-	FinalizeReload (3338ms)
-		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			SetLoadedEditorAssemblies (12ms)
-			BeforeProcessingInitializeOnLoad (170ms)
-			ProcessInitializeOnLoadAttributes (704ms)
-			ProcessInitializeOnLoadMethodAttributes (89ms)
-			AfterProcessingInitializeOnLoad (95ms)
-			EditorAssembliesLoaded (6ms)
-		AwakeInstancesAfterBackupRestoration (80ms)
-	Serialization: 410ms
-		Read: 260ms, 325088 bytes
-		Write: 149ms, 300651 bytes
-Refreshing native plugins compatible for Editor in 6.79 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5850 unused Assets / (4.8 MB). Loaded Objects now: 6950.
-Memory consumption went from 214.9 MB to 210.1 MB.
-Total: 74.814100 ms (FindLiveObjects: 1.820700 ms CreateObjectMapping: 1.156500 ms MarkObjects: 49.979200 ms  DeleteObjects: 21.530300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.03 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5840 unused Assets / (4.9 MB). Loaded Objects now: 6950.
-Memory consumption went from 213.1 MB to 208.2 MB.
-Total: 40.287500 ms (FindLiveObjects: 1.425600 ms CreateObjectMapping: 1.389500 ms MarkObjects: 31.344800 ms  DeleteObjects: 5.883700 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Mapped read summary: 3 layouts (3 mapped), 3 mapped reads, 0 fallback reads; reads per mapped layout: 1: 3, 2-9: 0, 10-99: 0, 100+: 0
-Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
-Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' is NOT up-to-date due to it is CHANGED
-Loaded Assemblies : Detect changed : detected 275 up-to-date assemblies and 1 non-up-to-date assemblies 
-Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
-Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
-Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : Dependency graph rebuilt
-Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 2.91 ms, found 3 plugins.
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-Unity.Private.Scripting.CodeReload.NativeCodeReloadContext.InvokeAll(IReadOnlyList`1, CodeReloadContext)
-Unity.Private.Scripting.CodeReload.CodeReloadScope.Exit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.LifecycleScopeBase.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopeWithContext`1.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.TryExitScope(LifecycleScopeWithContext`1, T, Boolean)
-Unity.Scripting.LifecycleManagement.ScopeTransitionRequestWithContext`1.Transition(ActiveLifecycleScopesTracker)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.ExecuteTransitions(Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.CreateScopeTransitionRequest(LifecycleScopeWithContext`1, ScopeTransitionType, Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.RequestExitScope(LifecycleScopeWithContext`1, Boolean)
-Unity.Scripting.LifecycleManagement.LifecycleController.ExitScope(LifecycleScopeWithContext`1)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.OnEndCodeReload(CodeReloadScope)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
-
-[C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
-
-TypeManager.Initialize took: 51ms
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
-	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-Code Reload Profiling: 11949ms
-	BeginReloadAssembly (5706ms)
-		DisableScriptedObjects (298ms)
-	RebuildNativeTypeToScriptingClass (22ms)
-	initialDomainReloadingComplete (289ms)
-	LoadAllAssembliesAndSetupDomain (1061ms)
-		LoadAssemblies (573ms)
-		TypeCache.Refresh (110ms)
-		AnalyzeDomain (967ms)
-			BuildScriptInfoCaches (915ms)
-			ResolveRequiredComponents (8ms)
-	FinalizeReload (4870ms)
-		SetupLoadedEditorAssemblies (0ms)
-			SetLoadedEditorAssemblies (13ms)
-			BeforeProcessingInitializeOnLoad (248ms)
-			ProcessInitializeOnLoadAttributes (1457ms)
-			ProcessInitializeOnLoadMethodAttributes (135ms)
-			AfterProcessingInitializeOnLoad (18ms)
-			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (79ms)
-	Serialization: 296ms
-		Read: 203ms, 325088 bytes
-		Write: 92ms, 300651 bytes
-Refreshing native plugins compatible for Editor in 3.43 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5850 unused Assets / (5.7 MB). Loaded Objects now: 6950.
-Memory consumption went from 214.9 MB to 209.2 MB.
-Total: 81.872900 ms (FindLiveObjects: 1.423200 ms CreateObjectMapping: 3.381600 ms MarkObjects: 70.096400 ms  DeleteObjects: 6.766900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 7.00 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5840 unused Assets / (5.4 MB). Loaded Objects now: 6950.
-Memory consumption went from 213.1 MB to 207.7 MB.
-Total: 232.525900 ms (FindLiveObjects: 8.657500 ms CreateObjectMapping: 1.314700 ms MarkObjects: 214.799700 ms  DeleteObjects: 7.207300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 4.57 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6950.
-Memory consumption went from 209.0 MB to 206.4 MB.
-Total: 58.669900 ms (FindLiveObjects: 1.897700 ms CreateObjectMapping: 1.691200 ms MarkObjects: 53.942600 ms  DeleteObjects: 0.911500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Received Import Request.
+  Time of request: 2026-12-11T20:49:54.3310009Z
+  Time since last request: 86.7390996 seconds.
+  importAddress: GUID: bf428c0ce144a154b8d6902dda59cb43 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7347.png - Importer: PreviewImporter
+Importing 'GUID: bf428c0ce144a154b8d6902dda59cb43 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7347.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bf428c0ce144a154b8d6902dda59cb43' -> (Import Result ID: '6fd866b4b863c2ea8973d2e1ba268c22') in 0.194 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=08f787a2042d7498af59cd8d0487339b DependenciesID=c8874b2e2bec8263c54b7fdd5ea63ab3 StaticDependenciesID=6cbcbb95f51c671ee19f593503728d85 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T15:36:52.2176845Z
-  Time since last request: 2719.20496989999992 seconds.
-  importAddress: GUID: dfa9132dae6460d4ea8b0b80900db65b - Path: Assets/08_Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: dfa9132dae6460d4ea8b0b80900db65b - Path: Assets/08_Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: dfa9132dae6460d4ea8b0b80900db65b' -> (Import Result ID: '0ea7efb23816dc60ef14358b39ef079e') in 0.199 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ff4ae5621054ad06f0d118f1d794f50 DependenciesID=49635e53910a68745afd26b958247f28 StaticDependenciesID=c340669f9ada832f76bb82b40dcc4148 
+  Time of request: 2026-12-11T20:49:54.5921158Z
+  Time since last request: 0.0535076 seconds.
+  importAddress: GUID: af7d43bbf5ae96443a045ede0e3163c5 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7395.png - Importer: PreviewImporter
+Importing 'GUID: af7d43bbf5ae96443a045ede0e3163c5 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7395.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: af7d43bbf5ae96443a045ede0e3163c5' -> (Import Result ID: 'af4a1137a66fe1f67364529646042795') in 0.136 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=382ec1c915b444078b8289d349bc72e2 DependenciesID=911067b4111450e35acbb05af8fb9a07 StaticDependenciesID=ed91f399ac420c1c284915caf7ace031 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Mapped read summary: 3 layouts (3 mapped), 3 mapped reads, 0 fallback reads; reads per mapped layout: 1: 3, 2-9: 0, 10-99: 0, 100+: 0
-Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
-Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' is NOT up-to-date due to it is CHANGED
-Loaded Assemblies : Detect changed : detected 275 up-to-date assemblies and 1 non-up-to-date assemblies 
-Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
-Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
-Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : Dependency graph rebuilt
-Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 7.37 ms, found 3 plugins.
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-Unity.Private.Scripting.CodeReload.NativeCodeReloadContext.InvokeAll(IReadOnlyList`1, CodeReloadContext)
-Unity.Private.Scripting.CodeReload.CodeReloadScope.Exit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.LifecycleScopeBase.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopeWithContext`1.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.TryExitScope(LifecycleScopeWithContext`1, T, Boolean)
-Unity.Scripting.LifecycleManagement.ScopeTransitionRequestWithContext`1.Transition(ActiveLifecycleScopesTracker)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.ExecuteTransitions(Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.CreateScopeTransitionRequest(LifecycleScopeWithContext`1, ScopeTransitionType, Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.RequestExitScope(LifecycleScopeWithContext`1, Boolean)
-Unity.Scripting.LifecycleManagement.LifecycleController.ExitScope(LifecycleScopeWithContext`1)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.OnEndCodeReload(CodeReloadScope)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
-
-[C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
-
-TypeManager.Initialize took: 289ms
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
-	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-Code Reload Profiling: 10917ms
-	BeginReloadAssembly (5177ms)
-		DisableScriptedObjects (383ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (430ms)
-	LoadAllAssembliesAndSetupDomain (1195ms)
-		LoadAssemblies (1159ms)
-		TypeCache.Refresh (124ms)
-			TypeCache.ScanAssembly (3ms)
-		AnalyzeDomain (1146ms)
-			BuildScriptInfoCaches (1109ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (4097ms)
-		SetupLoadedEditorAssemblies (0ms)
-			SetLoadedEditorAssemblies (13ms)
-			BeforeProcessingInitializeOnLoad (201ms)
-			ProcessInitializeOnLoadAttributes (657ms)
-			ProcessInitializeOnLoadMethodAttributes (88ms)
-			AfterProcessingInitializeOnLoad (27ms)
-			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (64ms)
-	Serialization: 347ms
-		Read: 203ms, 325088 bytes
-		Write: 143ms, 300651 bytes
-Refreshing native plugins compatible for Editor in 4.68 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5850 unused Assets / (3.1 MB). Loaded Objects now: 6950.
-Memory consumption went from 214.9 MB to 211.9 MB.
-Total: 107.652000 ms (FindLiveObjects: 2.244900 ms CreateObjectMapping: 2.374500 ms MarkObjects: 95.054900 ms  DeleteObjects: 7.489300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Number of asset objects unloaded after import = 24
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T15:41:23.1286321Z
-  Time since last request: 270.65776740000001 seconds.
-  importAddress: GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovementBasicScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovementBasicScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d0c99e8344dbed0489b4883d230923d4' -> (Import Result ID: '988e5e5c15219f36d1e9f56a4ab93f06') in 0.106 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b74114d7e0a8de265858fb10279c0faf DependenciesID=274739ca06da314230a4365eae765704 StaticDependenciesID=7395b9aec9460b01d90e9c63fd8d063d 
+  Time of request: 2026-12-11T20:49:54.7441172Z
+  Time since last request: 0.002026 seconds.
+  importAddress: GUID: 8ac9e8c04392ad948bcd0ee2b3bdd9ea - Path: Assets/04_Textures/Fighters/Jeung/IMG_7357.png - Importer: PreviewImporter
+Importing 'GUID: 8ac9e8c04392ad948bcd0ee2b3bdd9ea - Path: Assets/04_Textures/Fighters/Jeung/IMG_7357.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8ac9e8c04392ad948bcd0ee2b3bdd9ea' -> (Import Result ID: '4f8805b3072c595d6534c8946fc196ce') in 0.077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf2391b64b794cc474402b96d0a97542 DependenciesID=40d748c6cb20741a22983793ae0da628 StaticDependenciesID=3616bfbdb928eabdcf24e9fec6da1b89 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Mapped read summary: 3 layouts (3 mapped), 3 mapped reads, 0 fallback reads; reads per mapped layout: 1: 3, 2-9: 0, 10-99: 0, 100+: 0
-Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
-Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' is NOT up-to-date due to it is CHANGED
-Loaded Assemblies : Detect changed : detected 275 up-to-date assemblies and 1 non-up-to-date assemblies 
-Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
-Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
-Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : Dependency graph rebuilt
-Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 161.63 ms, found 3 plugins.
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-Unity.Private.Scripting.CodeReload.NativeCodeReloadContext.InvokeAll(IReadOnlyList`1, CodeReloadContext)
-Unity.Private.Scripting.CodeReload.CodeReloadScope.Exit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.LifecycleScopeBase.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopeWithContext`1.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.TryExitScope(LifecycleScopeWithContext`1, T, Boolean)
-Unity.Scripting.LifecycleManagement.ScopeTransitionRequestWithContext`1.Transition(ActiveLifecycleScopesTracker)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.ExecuteTransitions(Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.CreateScopeTransitionRequest(LifecycleScopeWithContext`1, ScopeTransitionType, Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.RequestExitScope(LifecycleScopeWithContext`1, Boolean)
-Unity.Scripting.LifecycleManagement.LifecycleController.ExitScope(LifecycleScopeWithContext`1)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.OnEndCodeReload(CodeReloadScope)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
-
-[C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
-
-TypeManager.Initialize took: 66ms
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
-	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-Code Reload Profiling: 9998ms
-	BeginReloadAssembly (5776ms)
-		DisableScriptedObjects (270ms)
-	RebuildNativeTypeToScriptingClass (28ms)
-	initialDomainReloadingComplete (226ms)
-	LoadAllAssembliesAndSetupDomain (774ms)
-		LoadAssemblies (626ms)
-		TypeCache.Refresh (48ms)
-			TypeCache.ScanAssembly (3ms)
-		AnalyzeDomain (722ms)
-			BuildScriptInfoCaches (692ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (3194ms)
-		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (10ms)
-			BeforeProcessingInitializeOnLoad (192ms)
-			ProcessInitializeOnLoadAttributes (660ms)
-			ProcessInitializeOnLoadMethodAttributes (97ms)
-			AfterProcessingInitializeOnLoad (26ms)
-		AwakeInstancesAfterBackupRestoration (75ms)
-	Serialization: 386ms
-		Read: 161ms, 325088 bytes
-		Write: 225ms, 300651 bytes
-Refreshing native plugins compatible for Editor in 3.25 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5850 unused Assets / (6.7 MB). Loaded Objects now: 6950.
-Memory consumption went from 219.5 MB to 212.8 MB.
-Total: 63.704200 ms (FindLiveObjects: 1.649400 ms CreateObjectMapping: 1.375400 ms MarkObjects: 55.586900 ms  DeleteObjects: 4.817500 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Number of asset objects unloaded after import = 17
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T15:44:59.6728879Z
-  Time since last request: 216.3894243 seconds.
-  importAddress: GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovementBasicScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovementBasicScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d0c99e8344dbed0489b4883d230923d4' -> (Import Result ID: 'df6a558044e6a0f113ec113b68ae2b98') in 0.088 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f3737989444dc9520bd4804c57ed3659 DependenciesID=d04f4ee4f759d37ee951b5baa7498137 StaticDependenciesID=87b18ff17b65583bf09e146a55a62a50 
+  Time of request: 2026-12-11T20:49:54.83872Z
+  Time since last request: 0.0026206 seconds.
+  importAddress: GUID: 20c1ebd79e64550438eb0b5f63a73e9d - Path: Assets/04_Textures/Fighters/Jeung/IMG_7400.png - Importer: PreviewImporter
+Importing 'GUID: 20c1ebd79e64550438eb0b5f63a73e9d - Path: Assets/04_Textures/Fighters/Jeung/IMG_7400.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 20c1ebd79e64550438eb0b5f63a73e9d' -> (Import Result ID: '6dde8b467bcfb31c4001d9ac03a5d831') in 0.239 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=33b2d05a00d324ae22e3aa82dfe88e7a DependenciesID=a6eed3823c374a18a118cdabcedd8f85 StaticDependenciesID=a70426f9c0bb22de9b4f3ccbdddff4de 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 10.58 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5840 unused Assets / (2.9 MB). Loaded Objects now: 6950.
-Memory consumption went from 217.0 MB to 214.1 MB.
-Total: 122.190300 ms (FindLiveObjects: 2.103800 ms CreateObjectMapping: 2.111000 ms MarkObjects: 114.407400 ms  DeleteObjects: 3.335300 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Number of asset objects unloaded after import = 62
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T15:45:56.6848971Z
-  Time since last request: 56.8845656 seconds.
-  importAddress: GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovementBasicScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovementBasicScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d0c99e8344dbed0489b4883d230923d4' -> (Import Result ID: '8d4dc7dbe97c7b599f8248ee4164e7ef') in 0.203 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=77dcbcbe2b75aac6f6a19bd5936ac433 DependenciesID=bdbabf050429b6fb1836815d78f9d7e7 StaticDependenciesID=917abad30808394c67c9d122f36f50da 
+  Time of request: 2026-12-11T20:49:55.0933056Z
+  Time since last request: 0.0017158 seconds.
+  importAddress: GUID: 456dc83fe60bef14b996553e5d335bcf - Path: Assets/04_Textures/Fighters/Jeung/IMG_7356.png - Importer: PreviewImporter
+Importing 'GUID: 456dc83fe60bef14b996553e5d335bcf - Path: Assets/04_Textures/Fighters/Jeung/IMG_7356.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 456dc83fe60bef14b996553e5d335bcf' -> (Import Result ID: 'a77d5eba784b77f2609472a998edc47c') in 0.169 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89e1b386993f490ca0e9f50734975bcc DependenciesID=b2a8fc6cbb1506640ec37c694605bbc7 StaticDependenciesID=7f85008613770b2571c1a30d4462f62b 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Mapped read summary: 3 layouts (3 mapped), 3 mapped reads, 0 fallback reads; reads per mapped layout: 1: 3, 2-9: 0, 10-99: 0, 100+: 0
-Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
-Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' is NOT up-to-date due to it is CHANGED
-Loaded Assemblies : Detect changed : detected 275 up-to-date assemblies and 1 non-up-to-date assemblies 
-Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
-Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
-Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : Dependency graph rebuilt
-Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 40.99 ms, found 3 plugins.
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-Unity.Private.Scripting.CodeReload.NativeCodeReloadContext.InvokeAll(IReadOnlyList`1, CodeReloadContext)
-Unity.Private.Scripting.CodeReload.CodeReloadScope.Exit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.LifecycleScopeBase.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopeWithContext`1.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.TryExitScope(LifecycleScopeWithContext`1, T, Boolean)
-Unity.Scripting.LifecycleManagement.ScopeTransitionRequestWithContext`1.Transition(ActiveLifecycleScopesTracker)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.ExecuteTransitions(Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.CreateScopeTransitionRequest(LifecycleScopeWithContext`1, ScopeTransitionType, Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.RequestExitScope(LifecycleScopeWithContext`1, Boolean)
-Unity.Scripting.LifecycleManagement.LifecycleController.ExitScope(LifecycleScopeWithContext`1)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.OnEndCodeReload(CodeReloadScope)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
-
-[C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
-
-TypeManager.Initialize took: 437ms
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
-	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-Code Reload Profiling: 29534ms
-	BeginReloadAssembly (11541ms)
-		DisableScriptedObjects (2279ms)
-	RebuildNativeTypeToScriptingClass (57ms)
-	initialDomainReloadingComplete (577ms)
-	LoadAllAssembliesAndSetupDomain (2158ms)
-		LoadAssemblies (1537ms)
-		RebuildTransferFunctionScriptingTraits (3ms)
-		TypeCache.Refresh (210ms)
-			TypeCache.ScanAssembly (11ms)
-		AnalyzeDomain (2040ms)
-			BuildScriptInfoCaches (1969ms)
-			ResolveRequiredComponents (9ms)
-	FinalizeReload (15201ms)
-		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (20ms)
-			SetLoadedEditorAssemblies (49ms)
-			BeforeProcessingInitializeOnLoad (1901ms)
-			ProcessInitializeOnLoadAttributes (3991ms)
-			ProcessInitializeOnLoadMethodAttributes (1338ms)
-			AfterProcessingInitializeOnLoad (183ms)
-			EditorAssembliesLoaded (17ms)
-		AwakeInstancesAfterBackupRestoration (392ms)
-	Serialization: 1903ms
-		Read: 896ms, 325088 bytes
-		Write: 1006ms, 300651 bytes
-Refreshing native plugins compatible for Editor in 262.81 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5850 unused Assets / (5.5 MB). Loaded Objects now: 6950.
-Memory consumption went from 219.5 MB to 214.0 MB.
-Total: 188.144700 ms (FindLiveObjects: 3.037100 ms CreateObjectMapping: 8.180000 ms MarkObjects: 162.608700 ms  DeleteObjects: 13.710200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Number of asset objects unloaded after import = 12
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T15:47:31.1837726Z
-  Time since last request: 94.1910214 seconds.
-  importAddress: GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovementBasicScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovementBasicScript.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d0c99e8344dbed0489b4883d230923d4' -> (Import Result ID: '04bc4121b4706a16fbf77e72de849a5d') in 0.192 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6b83e17f1843e2d705d9bed840b1961b DependenciesID=a6d3bbf555eabf0d5c7438236a31453d StaticDependenciesID=e0a4f249ceeace0c96dea35648963f60 
+  Time of request: 2026-12-11T20:49:55.2832202Z
+  Time since last request: 0.0025656 seconds.
+  importAddress: GUID: 98039fa6403d4f5499473eff500a5a4f - Path: Assets/04_Textures/Fighters/Jeung/IMG_7350.png - Importer: PreviewImporter
+Importing 'GUID: 98039fa6403d4f5499473eff500a5a4f - Path: Assets/04_Textures/Fighters/Jeung/IMG_7350.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 98039fa6403d4f5499473eff500a5a4f' -> (Import Result ID: 'c064dd6de8e941ae65b19ad9b1bb49d8') in 0.020 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f65676d84d3c590b2b17bbfb0b58f1da DependenciesID=e7b42741dbbd4a9795e940b10586c5a9 StaticDependenciesID=23a656c0906542fd3d893ed5998cc23d 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Mapped read summary: 3 layouts (3 mapped), 3 mapped reads, 0 fallback reads; reads per mapped layout: 1: 3, 2-9: 0, 10-99: 0, 100+: 0
-Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
-Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' is NOT up-to-date due to it is CHANGED
-Loaded Assemblies : Detect changed : detected 275 up-to-date assemblies and 1 non-up-to-date assemblies 
-Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
-Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
-Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : Dependency graph rebuilt
-Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 15.11 ms, found 3 plugins.
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-Unity.Private.Scripting.CodeReload.NativeCodeReloadContext.InvokeAll(IReadOnlyList`1, CodeReloadContext)
-Unity.Private.Scripting.CodeReload.CodeReloadScope.Exit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.LifecycleScopeBase.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopeWithContext`1.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.TryExitScope(LifecycleScopeWithContext`1, T, Boolean)
-Unity.Scripting.LifecycleManagement.ScopeTransitionRequestWithContext`1.Transition(ActiveLifecycleScopesTracker)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.ExecuteTransitions(Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.CreateScopeTransitionRequest(LifecycleScopeWithContext`1, ScopeTransitionType, Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.RequestExitScope(LifecycleScopeWithContext`1, Boolean)
-Unity.Scripting.LifecycleManagement.LifecycleController.ExitScope(LifecycleScopeWithContext`1)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.OnEndCodeReload(CodeReloadScope)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
-
-[C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
-
-TypeManager.Initialize took: 70ms
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
-	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-Code Reload Profiling: 8755ms
-	BeginReloadAssembly (4676ms)
-		DisableScriptedObjects (411ms)
-	RebuildNativeTypeToScriptingClass (26ms)
-	initialDomainReloadingComplete (470ms)
-	LoadAllAssembliesAndSetupDomain (769ms)
-		LoadAssemblies (808ms)
-		TypeCache.Refresh (64ms)
-			TypeCache.ScanAssembly (4ms)
-		AnalyzeDomain (681ms)
-			BuildScriptInfoCaches (639ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (2814ms)
-		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (5ms)
-			SetLoadedEditorAssemblies (24ms)
-			BeforeProcessingInitializeOnLoad (178ms)
-			ProcessInitializeOnLoadAttributes (731ms)
-			ProcessInitializeOnLoadMethodAttributes (90ms)
-			AfterProcessingInitializeOnLoad (12ms)
-			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (74ms)
-	Serialization: 457ms
-		Read: 151ms, 325088 bytes
-		Write: 306ms, 300651 bytes
-Refreshing native plugins compatible for Editor in 3.33 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5850 unused Assets / (6.6 MB). Loaded Objects now: 6950.
-Memory consumption went from 219.4 MB to 212.9 MB.
-Total: 72.649300 ms (FindLiveObjects: 2.116200 ms CreateObjectMapping: 2.681600 ms MarkObjects: 60.412200 ms  DeleteObjects: 7.212900 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 3.87 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6950.
-Memory consumption went from 213.6 MB to 210.9 MB.
-Total: 327.249900 ms (FindLiveObjects: 6.410500 ms CreateObjectMapping: 1.026900 ms MarkObjects: 318.023900 ms  DeleteObjects: 1.389600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Number of asset objects unloaded after import = 10
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T16:18:11.9944047Z
-  Time since last request: 1840.4764831 seconds.
-  importAddress: GUID: f24c5e55b42417b448766bdb9059cda2 - Path: Assets/03_Animations/Placeholder_Sprites/boxer.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f24c5e55b42417b448766bdb9059cda2 - Path: Assets/03_Animations/Placeholder_Sprites/boxer.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f24c5e55b42417b448766bdb9059cda2' -> (Import Result ID: '741b34fe35e339ef7253b5639ea998eb') in 0.217 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1533cd4d4d30f02e73868d1a447a9ec3 DependenciesID=03e20ef1832131650b3485496e9b2084 StaticDependenciesID=e9125fab9b091e44345511e4b92b462b 
+  Time of request: 2026-12-11T20:49:55.3219845Z
+  Time since last request: 0.0039532 seconds.
+  importAddress: GUID: ce70a9c214654fb4ba238139dec53515 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7348.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ce70a9c214654fb4ba238139dec53515 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7348.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ce70a9c214654fb4ba238139dec53515' -> (Import Result ID: '1f7878245cc71f6620f5a3b410f2dd54') in 0.123 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3af7d12b477ce7d13a7992d591f3a53 DependenciesID=c88e8aa5db581a5258214e00e1b67864 StaticDependenciesID=fb3031191588c95b689b21db559b8204 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6950.
-Memory consumption went from 213.6 MB to 210.9 MB.
-Total: 35.245100 ms (FindLiveObjects: 1.064600 ms CreateObjectMapping: 0.791800 ms MarkObjects: 32.422700 ms  DeleteObjects: 0.740400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Number of asset objects unloaded after import = 10
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-11T16:19:22.5833846Z
-  Time since last request: 70.3433977 seconds.
-  importAddress: GUID: 32ef49d478e735b488665ab3b3bd2455 - Path: Assets/03_Animations/Placeholder_Sprites/buddy.png - Importer: PreviewImporter
-Importing 'GUID: 32ef49d478e735b488665ab3b3bd2455 - Path: Assets/03_Animations/Placeholder_Sprites/buddy.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 32ef49d478e735b488665ab3b3bd2455' -> (Import Result ID: 'c2ef7c5e83e5bfd206f80bf12de84579') in 0.450 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=288038cef35abaec845c7d5d98ee29d1 DependenciesID=e90b9fc364f71a1cf47287ad0d1004b2 StaticDependenciesID=9864e2371ed9f62463861b2dfecd8545 
+  Time of request: 2026-12-11T20:49:55.4630321Z
+  Time since last request: 0.0036114 seconds.
+  importAddress: GUID: b9159e0496dcb7f48a16f0e1eaf548ed - Path: Assets/04_Textures/Fighters/Luka/IMG_7316.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b9159e0496dcb7f48a16f0e1eaf548ed - Path: Assets/04_Textures/Fighters/Luka/IMG_7316.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b9159e0496dcb7f48a16f0e1eaf548ed' -> (Import Result ID: '87988220136759dcc3ea62504babb1f2') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fbd14774d3fb2dff9e1b65056efa581f DependenciesID=f6f4fb6f2cfa9303ca9b61c3b0826c31 StaticDependenciesID=5eb708660f650e82922180fad8486884 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Number of asset objects unloaded after import = 12
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-Mapped read summary: 3 layouts (3 mapped), 3 mapped reads, 0 fallback reads; reads per mapped layout: 1: 3, 2-9: 0, 10-99: 0, 100+: 0
-Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
-Loaded Assemblies : Detect changed : assembly 'Assembly-CSharp' is NOT up-to-date due to it is CHANGED
-Loaded Assemblies : Detect changed : detected 275 up-to-date assemblies and 1 non-up-to-date assemblies 
-Loaded Assemblies : Detect changed : AllLoadedAssembliesAreUnchanged = false
-Loaded Assemblies : Detect changed : KnownAssembliesAreExactlyTheSame = false
-Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : Dependency graph rebuilt
-Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
-Failed to extract CoreCLR stacktrace from Log message
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 6.14 ms, found 3 plugins.
-OnRenderImage was found on LolaRetroEffect
-This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
-To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
-Unity.Private.Scripting.CodeReload.NativeCodeReloadContext.InvokeAll(IReadOnlyList`1, CodeReloadContext)
-Unity.Private.Scripting.CodeReload.CodeReloadScope.Exit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.LifecycleScopeBase.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopeWithContext`1.OnExit(ScopeTransitionHelper)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.TryExitScope(LifecycleScopeWithContext`1, T, Boolean)
-Unity.Scripting.LifecycleManagement.ScopeTransitionRequestWithContext`1.Transition(ActiveLifecycleScopesTracker)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.ExecuteTransitions(Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.CreateScopeTransitionRequest(LifecycleScopeWithContext`1, ScopeTransitionType, Boolean)
-Unity.Scripting.LifecycleManagement.ActiveLifecycleScopesTracker.RequestExitScope(LifecycleScopeWithContext`1, Boolean)
-Unity.Scripting.LifecycleManagement.LifecycleController.ExitScope(LifecycleScopeWithContext`1)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.OnEndCodeReload(CodeReloadScope)
-Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
-
-[C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
-
-TypeManager.Initialize took: 43ms
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
-	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
-Native extension for WindowsStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-Code Reload Profiling: 9275ms
-	BeginReloadAssembly (4732ms)
-		DisableScriptedObjects (344ms)
-	RebuildNativeTypeToScriptingClass (21ms)
-	initialDomainReloadingComplete (259ms)
-	LoadAllAssembliesAndSetupDomain (1155ms)
-		LoadAssemblies (975ms)
-		TypeCache.Refresh (69ms)
-			TypeCache.ScanAssembly (4ms)
-		AnalyzeDomain (925ms)
-			BuildScriptInfoCaches (677ms)
-			ResolveRequiredComponents (13ms)
-	FinalizeReload (3108ms)
-		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			SetLoadedEditorAssemblies (13ms)
-			BeforeProcessingInitializeOnLoad (182ms)
-			ProcessInitializeOnLoadAttributes (857ms)
-			ProcessInitializeOnLoadMethodAttributes (80ms)
-			AfterProcessingInitializeOnLoad (15ms)
-		AwakeInstancesAfterBackupRestoration (130ms)
-	Serialization: 419ms
-		Read: 216ms, 325088 bytes
-		Write: 202ms, 300651 bytes
-Refreshing native plugins compatible for Editor in 2.93 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5850 unused Assets / (7.7 MB). Loaded Objects now: 6950.
-Memory consumption went from 219.5 MB to 211.8 MB.
-Total: 61.206700 ms (FindLiveObjects: 1.356200 ms CreateObjectMapping: 1.401600 ms MarkObjects: 51.369900 ms  DeleteObjects: 6.816400 ms)
-
-Prepare: number of updated asset objects reloaded= 0
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.4897004Z
+  Time since last request: 0.0009012 seconds.
+  importAddress: GUID: 456dc83fe60bef14b996553e5d335bcf - Path: Assets/04_Textures/Fighters/Jeung/IMG_7356.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 456dc83fe60bef14b996553e5d335bcf - Path: Assets/04_Textures/Fighters/Jeung/IMG_7356.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 456dc83fe60bef14b996553e5d335bcf' -> (Import Result ID: '0cf8cc1a63558c87c72c26c4f3295750') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ec1223dd9dfc4cd2d13f85ef16ea37c DependenciesID=eb3a23f173aa8daf8b00dfcb8f922ecd StaticDependenciesID=38822da96d052a7d52d950c31fb99199 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
 ========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 3.49 ms, found 3 plugins.
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6950.
-Memory consumption went from 213.6 MB to 211.0 MB.
-Total: 94.932100 ms (FindLiveObjects: 1.169600 ms CreateObjectMapping: 0.823100 ms MarkObjects: 91.086700 ms  DeleteObjects: 1.593600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-Editor requested this worker to shutdown with reason: Editor is closing down
-AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.515188Z
+  Time since last request: 0.0015868 seconds.
+  importAddress: GUID: bb793006af2e14e43b0f2fdf8f7a6f91 - Path: Assets/04_Textures/Fighters/Luka/IMG_7316 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bb793006af2e14e43b0f2fdf8f7a6f91 - Path: Assets/04_Textures/Fighters/Luka/IMG_7316 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bb793006af2e14e43b0f2fdf8f7a6f91' -> (Import Result ID: '3f08adf3ba455c43a6be41e7e0e33c72') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=184645cbfd10f36f98eeb33807f497c7 DependenciesID=7f3f2100b6236b7da7f4ca369a928c3a StaticDependenciesID=6ca92e62c96ca192b6765bdf993f8bdf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.538877Z
+  Time since last request: 0.0009672 seconds.
+  importAddress: GUID: 5abf9162d837c384fbecad7038679bdd - Path: Assets/04_Textures/Fighters/Jeung/IMG_7352.png - Importer: PreviewImporter
+Importing 'GUID: 5abf9162d837c384fbecad7038679bdd - Path: Assets/04_Textures/Fighters/Jeung/IMG_7352.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5abf9162d837c384fbecad7038679bdd' -> (Import Result ID: '42ef129dc34964d8ac36f9a5bb2c314c') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2c128b1330fccecc2cd7c0ff8e7f007 DependenciesID=d309811cc397cfac3ef6b548aa76ba1a StaticDependenciesID=31638cf2eb87a4dc1bca1804f4b49f5b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.5737521Z
+  Time since last request: 0.0028654 seconds.
+  importAddress: GUID: 2a9b54aabb48ecf44b60d3606ad759cb - Path: Assets/04_Textures/Fighters/Luka/IMG_7414.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2a9b54aabb48ecf44b60d3606ad759cb - Path: Assets/04_Textures/Fighters/Luka/IMG_7414.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2a9b54aabb48ecf44b60d3606ad759cb' -> (Import Result ID: 'e401ce64029fafd40d63da4d642524d1') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=66946720a3e00c0a8049859cff7463f2 DependenciesID=ec19c92df5fb0922dae2332922859344 StaticDependenciesID=f5bf1b85d2ec66c2e8429948dff8d61a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 42
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.6117704Z
+  Time since last request: 0.0007561 seconds.
+  importAddress: GUID: 037b8f14e12bd3043be175b561f6feaf - Path: Assets/04_Textures/Fighters/Luka/IMG_7327.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 037b8f14e12bd3043be175b561f6feaf - Path: Assets/04_Textures/Fighters/Luka/IMG_7327.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 037b8f14e12bd3043be175b561f6feaf' -> (Import Result ID: '8b0a66752c58fd95e49dec3046f8a78a') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d3131358153eb14fc63e1e0753914bd0 DependenciesID=9dc2d7597d73f6ab57d88966f83b19d5 StaticDependenciesID=f87b924a63d1c7ad14e49506d62a5e29 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.6338963Z
+  Time since last request: 0.0007248 seconds.
+  importAddress: GUID: 939e4b3ad81e94449ab5c884c809ee92 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7393.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 939e4b3ad81e94449ab5c884c809ee92 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7393.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 939e4b3ad81e94449ab5c884c809ee92' -> (Import Result ID: '1841fd18dac98fae30d51bb1db5f773f') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=132002631f4cbec62774a85a16380ec6 DependenciesID=158544d21b2df45605cc9869025831e5 StaticDependenciesID=ded215b7e73e4c6cd2f8bb1c13fa03fa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 28
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.6627369Z
+  Time since last request: 0.0014874 seconds.
+  importAddress: GUID: 93da6ed72dcf701418c81ab4570e12a3 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7364.png - Importer: PreviewImporter
+Importing 'GUID: 93da6ed72dcf701418c81ab4570e12a3 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7364.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 93da6ed72dcf701418c81ab4570e12a3' -> (Import Result ID: '19fc03264fa81ab0e541bc2c40372aed') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=79dc08210a1c7a4a3ae4cc14cda6c9b4 DependenciesID=c883d1c95520ddc9389e176627ffc658 StaticDependenciesID=11f97a291aaaddf02087ea5d14794834 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.6962975Z
+  Time since last request: 0.0031723 seconds.
+  importAddress: GUID: 93da6ed72dcf701418c81ab4570e12a3 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7364.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 93da6ed72dcf701418c81ab4570e12a3 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7364.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 93da6ed72dcf701418c81ab4570e12a3' -> (Import Result ID: 'cf4729548d78c003614448ba2c672079') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=62c4c6af4eb61f0153f8043e578f1ada DependenciesID=0d40c0e3b5de0373b8bc9c06f38bf24a StaticDependenciesID=9d10aa323164cf034ea2903c043dd3b4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.7216784Z
+  Time since last request: 0.0022249 seconds.
+  importAddress: GUID: e00cb82ff89bb8c438be98fab40672ae - Path: Assets/04_Textures/Fighters/Luka/IMG_7330 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e00cb82ff89bb8c438be98fab40672ae - Path: Assets/04_Textures/Fighters/Luka/IMG_7330 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e00cb82ff89bb8c438be98fab40672ae' -> (Import Result ID: '3caed9d0914f049c3cd093ccd742105c') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=525f305a744085e572fe941c425a9992 DependenciesID=836014a22ececc3928eb5f960b9266ad StaticDependenciesID=4c4341de8f46daf9ff2ad45c04883a10 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.7474475Z
+  Time since last request: 0.0022798 seconds.
+  importAddress: GUID: ea6a29a5169be444e9be69abd41b3846 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7367.png - Importer: PreviewImporter
+Importing 'GUID: ea6a29a5169be444e9be69abd41b3846 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7367.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ea6a29a5169be444e9be69abd41b3846' -> (Import Result ID: '2ca09102f26e3b801f16bfba2d384ca7') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e0ff08aa322a3454c26b2bacb2f2cfa DependenciesID=a2168d2f6bf9198e88fadf80da6bfe58 StaticDependenciesID=bcbc17f8724e90323d6e13818995eba7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.7835787Z
+  Time since last request: 0.0023618 seconds.
+  importAddress: GUID: 03e08961286a86e4bba225710ec3d489 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7375.png - Importer: PreviewImporter
+Importing 'GUID: 03e08961286a86e4bba225710ec3d489 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7375.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 03e08961286a86e4bba225710ec3d489' -> (Import Result ID: '96edd6ef0170dd2771fc49e41e574676') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a989fcefb3d9069659ba3e93d1b6fc0 DependenciesID=79173cd5e479258f4fa01331e99187b8 StaticDependenciesID=fe1e6ef0705e14a83557ec692ffe9c23 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.8322042Z
+  Time since last request: 0.0025229 seconds.
+  importAddress: GUID: 6283dc0cc303a944e821dc3dacb00585 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7386.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6283dc0cc303a944e821dc3dacb00585 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7386.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6283dc0cc303a944e821dc3dacb00585' -> (Import Result ID: 'd7f65d183fd3076200b80de1ac4eb02c') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=45fc8770933693b82c1d889daa9f5b9f DependenciesID=db7620cc7ba4cdeda8a34f55b9f0ac9a StaticDependenciesID=87bf303a7a220e5e0c3da881d0643536 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.8556782Z
+  Time since last request: 0.0013126 seconds.
+  importAddress: GUID: f74ed05f437f6e64db5f036436d102e4 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7381.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f74ed05f437f6e64db5f036436d102e4 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7381.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f74ed05f437f6e64db5f036436d102e4' -> (Import Result ID: '306c6b25038d34c720cecc75ad164a1b') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=439883eb1deb1938d69250a43de4a9b1 DependenciesID=dec73368e52fcc73a0b12f8b0d571e6f StaticDependenciesID=90822c2c1ebdb7e42cbbe3233a7aa144 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.8779555Z
+  Time since last request: 0.0009216 seconds.
+  importAddress: GUID: f2ff4eb7c8b3a7c45af5c93f803ba305 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7371.png - Importer: PreviewImporter
+Importing 'GUID: f2ff4eb7c8b3a7c45af5c93f803ba305 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7371.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f2ff4eb7c8b3a7c45af5c93f803ba305' -> (Import Result ID: '7ae4341533afaf60515c584e85d6414b') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39e7f112c3884c060f4b876aecb658ce DependenciesID=3dca60f5003584f35392f279aad52db6 StaticDependenciesID=2cbfb57b3287c60d924751240ea45d2c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.9090348Z
+  Time since last request: 0.0020348 seconds.
+  importAddress: GUID: b0881156acb211c4b90c8d6c6bca5808 - Path: Assets/04_Textures/Fighters/Luka/IMG_7337.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b0881156acb211c4b90c8d6c6bca5808 - Path: Assets/04_Textures/Fighters/Luka/IMG_7337.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b0881156acb211c4b90c8d6c6bca5808' -> (Import Result ID: 'a8d4a571252512ad1276d68f34560ad8') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c7d98e6e7d6e76e8477e043c9487646 DependenciesID=3a849d7d6d68ac50b55d5f4f7f4d730b StaticDependenciesID=d8a1f3dc07ecb657a06c265f3b07e8a2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 26
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.9362999Z
+  Time since last request: 0.0009929 seconds.
+  importAddress: GUID: a58fd3de51dbf6c4890675ddb1916228 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7369.png - Importer: PreviewImporter
+Importing 'GUID: a58fd3de51dbf6c4890675ddb1916228 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7369.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a58fd3de51dbf6c4890675ddb1916228' -> (Import Result ID: '27e2dadb69906222522ca835210c005c') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb8eade62bb920fd393790ef887b2620 DependenciesID=1faa0aaf4d69ba508c07e239bb3b338c StaticDependenciesID=3872fc75adc0c754b37ec13ba5d8ba14 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.9726895Z
+  Time since last request: 0.0022675 seconds.
+  importAddress: GUID: 8cd5ae897ba36a44b8e8d4dbf28d2d3b - Path: Assets/04_Textures/Fighters/Jeung/IMG_7361.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8cd5ae897ba36a44b8e8d4dbf28d2d3b - Path: Assets/04_Textures/Fighters/Jeung/IMG_7361.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8cd5ae897ba36a44b8e8d4dbf28d2d3b' -> (Import Result ID: '1a1cb9fb1c7889bcbb82c56d06a06aea') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1187311f0bb3605bccbb022bbd0f9f7b DependenciesID=b823009a92f01695f787c4df587ed953 StaticDependenciesID=783a8d803b3e58af4d2e5182cbb09714 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:55.9954288Z
+  Time since last request: 0.0008797 seconds.
+  importAddress: GUID: 36770b83ebdc1f1499152c30e203c057 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7385.png - Importer: PreviewImporter
+Importing 'GUID: 36770b83ebdc1f1499152c30e203c057 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7385.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 36770b83ebdc1f1499152c30e203c057' -> (Import Result ID: '65cbfd22bf859143eff346c1bce0e8c6') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d96cfc1a6ee3c83b6d9b26cb9c9ebdde DependenciesID=e8ceb2a9bdcedddc8b80768059ac9c81 StaticDependenciesID=0beda8a7247078d936f6888f3c4a5267 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.0283194Z
+  Time since last request: 0.0023774 seconds.
+  importAddress: GUID: c92b5627dc882734b9f8413bba8b010a - Path: Assets/04_Textures/Fighters/Jeung/IMG_7384.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c92b5627dc882734b9f8413bba8b010a - Path: Assets/04_Textures/Fighters/Jeung/IMG_7384.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c92b5627dc882734b9f8413bba8b010a' -> (Import Result ID: 'fac46b29db8b108a8ff4c705b344f0e7') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d07f889376cb979f167137f9900d45cb DependenciesID=6053f30d9f96e099fb5ac8c64ede9066 StaticDependenciesID=d5bee6474c7bb216459a6996aa1889a5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 22
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.0580278Z
+  Time since last request: 0.0012129 seconds.
+  importAddress: GUID: 526eecc6c6edb9d49a3cba24d51c0721 - Path: Assets/04_Textures/Fighters/Luka/IMG_7315.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 526eecc6c6edb9d49a3cba24d51c0721 - Path: Assets/04_Textures/Fighters/Luka/IMG_7315.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 526eecc6c6edb9d49a3cba24d51c0721' -> (Import Result ID: '29047dc0289a3c46c0ace35a775a5641') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90f252daa4569d0838fd157858bc2f85 DependenciesID=c83ce90ff2aed462984c8a027f8102bd StaticDependenciesID=68f16f65dde0583801d0efeeda6a14f4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.0818776Z
+  Time since last request: 0.0016185 seconds.
+  importAddress: GUID: 452895f6d86b9cc469f07f24aa0c6780 - Path: Assets/04_Textures/Fighters/Luka/IMG_7325.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 452895f6d86b9cc469f07f24aa0c6780 - Path: Assets/04_Textures/Fighters/Luka/IMG_7325.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 452895f6d86b9cc469f07f24aa0c6780' -> (Import Result ID: 'db3df609d36b4adbaeb54c3a958d736c') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5624c49cb430442a4ab35d0da0d675b6 DependenciesID=23bee6b11dd1fd7a50f48c2909b052c4 StaticDependenciesID=91d446212c9553286ed97a256f183e75 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.1111816Z
+  Time since last request: 0.0015247 seconds.
+  importAddress: GUID: 6283dc0cc303a944e821dc3dacb00585 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7386.png - Importer: PreviewImporter
+Importing 'GUID: 6283dc0cc303a944e821dc3dacb00585 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7386.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6283dc0cc303a944e821dc3dacb00585' -> (Import Result ID: 'a44fed423541e056b24484959fb99b75') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ea836d805350c0467fdff5b70a7f4a1 DependenciesID=65e7e10a7b345d507f5d390e8de98f58 StaticDependenciesID=5f8fe30cdcffb2b3d7a99972dc47db0c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.1668528Z
+  Time since last request: 0.0023781 seconds.
+  importAddress: GUID: 60c39cded06547d4283e1424fbdba929 - Path: Assets/04_Textures/Fighters/Luka/IMG_7321 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 60c39cded06547d4283e1424fbdba929 - Path: Assets/04_Textures/Fighters/Luka/IMG_7321 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 60c39cded06547d4283e1424fbdba929' -> (Import Result ID: '030acbf3e8ce1181aab32e8eb1603987') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fde26667a4cbe70a077d85307eb13147 DependenciesID=53e35b0980ece7b3530d3bc6f202d35d StaticDependenciesID=fa34e2e7f3d21ed248efd465a2027dbc 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.1909779Z
+  Time since last request: 0.0006686 seconds.
+  importAddress: GUID: 9a114b3398692484a8c851d309186a69 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7378.png - Importer: PreviewImporter
+Importing 'GUID: 9a114b3398692484a8c851d309186a69 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7378.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9a114b3398692484a8c851d309186a69' -> (Import Result ID: '2324ea37f8fbf1c62a342af591e8e8a1') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4757b35d2829980ad7fca3bcb03a2bb4 DependenciesID=03a835bb02d0bdb31ff3738724b087fd StaticDependenciesID=01c2db9f0800954b1d8dd8901d40722f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.2356803Z
+  Time since last request: 0.0023941 seconds.
+  importAddress: GUID: c8761a2e7d0a6694d933b09921856f4b - Path: Assets/04_Textures/Fighters/Jeung/IMG_7355.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c8761a2e7d0a6694d933b09921856f4b - Path: Assets/04_Textures/Fighters/Jeung/IMG_7355.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c8761a2e7d0a6694d933b09921856f4b' -> (Import Result ID: '14203a9aabdebe85dfb61d419112fcb5') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd62e15365a6ac786d212121dbc9a016 DependenciesID=b9d8ef92b6098e05a5eb44a5b4e759d3 StaticDependenciesID=c8f9a7c528882014636d4d13d9767a35 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 25
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.2654166Z
+  Time since last request: 0.0016004 seconds.
+  importAddress: GUID: d20e05a428854c7499d792dd0effcec4 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7363.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d20e05a428854c7499d792dd0effcec4 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7363.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d20e05a428854c7499d792dd0effcec4' -> (Import Result ID: '498a1753f5723028573869bdee1a7fbc') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9b42987cda2e63c000eea50b0d2263d0 DependenciesID=b05a6bebc3f120b4cc7a8178911f4733 StaticDependenciesID=59eebf44b7d37f4293a93ab1a31c1c19 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.2935929Z
+  Time since last request: 0.0007416 seconds.
+  importAddress: GUID: 57466fa195df87d4685d1db68e6d9573 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7352 2.png - Importer: PreviewImporter
+Importing 'GUID: 57466fa195df87d4685d1db68e6d9573 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7352 2.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 57466fa195df87d4685d1db68e6d9573' -> (Import Result ID: '534991b47fc891831c0b53ec31baabf4') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0cd06bd4da44aee00ebd11079b50fab2 DependenciesID=f342023eda56b3e835cff2742dfa3f07 StaticDependenciesID=74604729ce6b0510c1db39b750c04a44 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.3403873Z
+  Time since last request: 0.0028993 seconds.
+  importAddress: GUID: 96d633699b3dec641b3acafab6958cba - Path: Assets/04_Textures/Fighters/Luka/IMG_7317.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 96d633699b3dec641b3acafab6958cba - Path: Assets/04_Textures/Fighters/Luka/IMG_7317.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 96d633699b3dec641b3acafab6958cba' -> (Import Result ID: '54003737a3ee94c07a70ecc7a45dd6a7') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c4c9dc4f9bf32aec47da56f0263d7ca DependenciesID=f47dc44cf9bd6fe783985c571733a7ff StaticDependenciesID=27e0840976db1e9f9717b088eaf5ddc2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.3768815Z
+  Time since last request: 0.0013729 seconds.
+  importAddress: GUID: f1908a94c26ca86419d638af31e528cd - Path: Assets/04_Textures/Fighters/Jeung/IMG_7388.png - Importer: PreviewImporter
+Importing 'GUID: f1908a94c26ca86419d638af31e528cd - Path: Assets/04_Textures/Fighters/Jeung/IMG_7388.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f1908a94c26ca86419d638af31e528cd' -> (Import Result ID: '4881b910f37aa0ddafdcef1a179409da') in 0.041 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f30d33140d19f3cedc5acafdd03d3f86 DependenciesID=14a12836e1b7093914d1f79421c05aab StaticDependenciesID=67384bc08c934adf8df6b75f28996c75 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.438134Z
+  Time since last request: 0.0028109 seconds.
+  importAddress: GUID: 1ea477929a8610f4688fa9ff3ebaaa3a - Path: Assets/04_Textures/Fighters/Jeung/IMG_7373.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1ea477929a8610f4688fa9ff3ebaaa3a - Path: Assets/04_Textures/Fighters/Jeung/IMG_7373.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1ea477929a8610f4688fa9ff3ebaaa3a' -> (Import Result ID: '571fe8ada8a7e96dbad1a24848098ae5') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a14f8b4561fb477ed07d6864ef701a76 DependenciesID=57162c229f623fe64bc11ae64771ff4a StaticDependenciesID=ab8f076bb41092fe193fc427dc438433 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.4814823Z
+  Time since last request: 0.0018643 seconds.
+  importAddress: GUID: bc4bb87b869984d40bbdbcc0b8f87618 - Path: Assets/04_Textures/Fighters/Luka/IMG_7321.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bc4bb87b869984d40bbdbcc0b8f87618 - Path: Assets/04_Textures/Fighters/Luka/IMG_7321.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bc4bb87b869984d40bbdbcc0b8f87618' -> (Import Result ID: 'c791ecaa6b9fd326e2746da88bf3314b') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=27922a271c619d554d2a9dbe476fcb27 DependenciesID=5231f72935cca6794a81d2a45f3d2fa2 StaticDependenciesID=185ff93246affa9a818d277fc510471e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.51402Z
+  Time since last request: 0.0006804 seconds.
+  importAddress: GUID: 4e11388e0afd38c40b67b221f3953f23 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7405.png - Importer: PreviewImporter
+Importing 'GUID: 4e11388e0afd38c40b67b221f3953f23 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7405.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4e11388e0afd38c40b67b221f3953f23' -> (Import Result ID: 'dadb1fcc93a24cc73ba4a5c10fb72bd7') in 0.066 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c51bfb9a0de2ed270fc304cc2081dc71 DependenciesID=e940e8e4eccad628065caffa7f70e5f0 StaticDependenciesID=7f32896de16cb4311248e311a791a054 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 27
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.6017562Z
+  Time since last request: 0.0035952 seconds.
+  importAddress: GUID: 894a079e8f501924993d7a30adce2854 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7368.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 894a079e8f501924993d7a30adce2854 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7368.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 894a079e8f501924993d7a30adce2854' -> (Import Result ID: '4ff496d51ea650ea4b3d2300da9e588f') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec2207ea3fe422781e5f2b4320376d19 DependenciesID=57bd549e970bce972139c13ece8ef09b StaticDependenciesID=ffce04f5129f29f6c9ef74b71ff34193 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.6319547Z
+  Time since last request: 0.0011022 seconds.
+  importAddress: GUID: 38f3b2c0df3d6334e97c4252e1553f96 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7370.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 38f3b2c0df3d6334e97c4252e1553f96 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7370.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 38f3b2c0df3d6334e97c4252e1553f96' -> (Import Result ID: '5c2e0d4f487738ba454d26be402b7365') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3a274ecc7ce4f83f2590e50e9bf100f DependenciesID=9a5b4b1584a23d1b805f83dd9499013c StaticDependenciesID=af3845ee84aa6a7e7d8e02d30ddbd3a8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.6659556Z
+  Time since last request: 0.0019333 seconds.
+  importAddress: GUID: 50d50d32c16ee52429c0ec455404cbb8 - Path: Assets/04_Textures/Fighters/Luka/IMG_7328.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 50d50d32c16ee52429c0ec455404cbb8 - Path: Assets/04_Textures/Fighters/Luka/IMG_7328.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 50d50d32c16ee52429c0ec455404cbb8' -> (Import Result ID: 'c4c370a63a41e7e6368afed3ebf22db4') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8fb663bc431c61fac4153b2c6e025199 DependenciesID=e66389954c44eda24cc30a8f51bdf0cf StaticDependenciesID=76db91a7364028869ce0830756a62527 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.6926404Z
+  Time since last request: 0.0013236 seconds.
+  importAddress: GUID: 939e4b3ad81e94449ab5c884c809ee92 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7393.png - Importer: PreviewImporter
+Importing 'GUID: 939e4b3ad81e94449ab5c884c809ee92 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7393.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 939e4b3ad81e94449ab5c884c809ee92' -> (Import Result ID: 'd72e9b992be9a796dbccbaeda8e6de7f') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a24dbefbdb2bcb63436e9d9eef194964 DependenciesID=021428f16a34d57084d10cb41968c683 StaticDependenciesID=ec835cf322d3999f556b464655a6c3d7 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 28
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.7741532Z
+  Time since last request: 0.0038886 seconds.
+  importAddress: GUID: a6fc225741a0caf4ba26dfd12e83f498 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7360.png - Importer: PreviewImporter
+Importing 'GUID: a6fc225741a0caf4ba26dfd12e83f498 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7360.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a6fc225741a0caf4ba26dfd12e83f498' -> (Import Result ID: '6bd601144a3b8b61d4cc1e7615aac3cf') in 0.025 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=70194e011af7626756a381f2d0f53b1b DependenciesID=c6a1aab6b05ba3e1276d2271cc3e5fc1 StaticDependenciesID=24580eb7e5c9b31d1b05093ec6abf1e8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.8176228Z
+  Time since last request: 0.0032301 seconds.
+  importAddress: GUID: 6abe4ea0dc743364fa5d29a8f93a63e0 - Path: Assets/04_Textures/Fighters/Luka/IMG_7331.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6abe4ea0dc743364fa5d29a8f93a63e0 - Path: Assets/04_Textures/Fighters/Luka/IMG_7331.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6abe4ea0dc743364fa5d29a8f93a63e0' -> (Import Result ID: '5d2f39702661922b66d99369a4da6e67') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12e0693a7dd4c4a93a578dd5cd905994 DependenciesID=120a58e52413e1eea9d663a47de84f2e StaticDependenciesID=0cc3497d30f9c0e2e4ee8fa056559fbb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.8424549Z
+  Time since last request: 0.0005918 seconds.
+  importAddress: GUID: ff72b76ad9386dd4ab92565216e0a535 - Path: Assets/04_Textures/Fighters/Luka/IMG_7320.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ff72b76ad9386dd4ab92565216e0a535 - Path: Assets/04_Textures/Fighters/Luka/IMG_7320.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ff72b76ad9386dd4ab92565216e0a535' -> (Import Result ID: '95f0b149bce0a46889ce34b1812106d6') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=85a715410487b89ff76857e17b9f01ad DependenciesID=6a271292b78292a6428d8bc93ca91bf7 StaticDependenciesID=1388d7a64717333d6cc4dcc1c0cf97e8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.8669229Z
+  Time since last request: 0.0008404 seconds.
+  importAddress: GUID: 8c7cb32b6d962354485827cf4af5c6ae - Path: Assets/04_Textures/Fighters/Luka/IMG_7339.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8c7cb32b6d962354485827cf4af5c6ae - Path: Assets/04_Textures/Fighters/Luka/IMG_7339.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8c7cb32b6d962354485827cf4af5c6ae' -> (Import Result ID: '3afee03648b43a03d916905d1eb8d693') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9947abec290b3db1c9f52437ccdf7102 DependenciesID=ff2eeb8696c2ad71d632545848c36c82 StaticDependenciesID=d769553fecc0415c3e9b727e52e4b541 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.8919353Z
+  Time since last request: 0.0010805 seconds.
+  importAddress: GUID: 8fd351e3e39a7dd41b7417d0b0668548 - Path: Assets/04_Textures/Fighters/Luka/IMG_7341.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8fd351e3e39a7dd41b7417d0b0668548 - Path: Assets/04_Textures/Fighters/Luka/IMG_7341.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8fd351e3e39a7dd41b7417d0b0668548' -> (Import Result ID: 'ee7cfc942ab9e64b8ba133ec48f50289') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=186682ed7e8ad9a12f0f8141dd881f6d DependenciesID=a30f04cf1e1818402d7206255d83ee77 StaticDependenciesID=ceae86bc016a29ab86ffb68849bec5ff 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.9160246Z
+  Time since last request: 0.0011462 seconds.
+  importAddress: GUID: af7d43bbf5ae96443a045ede0e3163c5 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7395.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: af7d43bbf5ae96443a045ede0e3163c5 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7395.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: af7d43bbf5ae96443a045ede0e3163c5' -> (Import Result ID: '23e195d780d20218c24026dd604f395d') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5daa3fa0be940f0dfe7b188af02ba831 DependenciesID=40be93a4a5f3bdfadcb86825a0913c52 StaticDependenciesID=426b2ea31660647b48bd9fb0d671136c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 24
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:56.9412518Z
+  Time since last request: 0.0012782 seconds.
+  importAddress: GUID: f78244dd3ca346941924e1d3bbd2a647 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7392.png - Importer: PreviewImporter
+Importing 'GUID: f78244dd3ca346941924e1d3bbd2a647 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7392.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f78244dd3ca346941924e1d3bbd2a647' -> (Import Result ID: '165a72cf7458071926cdb7f598f3132c') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=27b62f9ec9657da851ae0820cb0c1401 DependenciesID=a915c9a536e2933622488a55aa1b3c0d StaticDependenciesID=ed04535ea51ed6bb5688be2386770ab3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 34
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:57.0112153Z
+  Time since last request: 0.0040925 seconds.
+  importAddress: GUID: e0c3685a9f2efb9468a2e2ce21de126d - Path: Assets/04_Textures/Fighters/Luka/IMG_7342.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e0c3685a9f2efb9468a2e2ce21de126d - Path: Assets/04_Textures/Fighters/Luka/IMG_7342.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e0c3685a9f2efb9468a2e2ce21de126d' -> (Import Result ID: '0645685728c39cac3e9e1a9ec3afb681') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=28c1425aabc9014f22a9b13ebb271be8 DependenciesID=611456c1014297994b9b8c5747feaa4c StaticDependenciesID=87e3a7d782342a47a81a8a192df94c6a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:57.0321347Z
+  Time since last request: 0.0003217 seconds.
+  importAddress: GUID: 8cd5ae897ba36a44b8e8d4dbf28d2d3b - Path: Assets/04_Textures/Fighters/Jeung/IMG_7361.png - Importer: PreviewImporter
+Importing 'GUID: 8cd5ae897ba36a44b8e8d4dbf28d2d3b - Path: Assets/04_Textures/Fighters/Jeung/IMG_7361.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8cd5ae897ba36a44b8e8d4dbf28d2d3b' -> (Import Result ID: '609337bbd9e8a96b9cd670d54c30fc43') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=696771565df12e7abae44d5297785e9e DependenciesID=7f67e2329d2076b4e2a32d4a9d6af96e StaticDependenciesID=ad7c1e8ae2785b1c3071eba24d96f539 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:57.0760051Z
+  Time since last request: 0.0047999 seconds.
+  importAddress: GUID: ea6a29a5169be444e9be69abd41b3846 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7367.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ea6a29a5169be444e9be69abd41b3846 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7367.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ea6a29a5169be444e9be69abd41b3846' -> (Import Result ID: 'f0c9e5f22121963318242b1a952ec03f') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0b56d6f7b41d3eef1edb2045138dfb0f DependenciesID=613b832a9e257e901828eb966a7c0487 StaticDependenciesID=7660824ace95b9618331f6d32262f397 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:57.1158721Z
+  Time since last request: 0.0095981 seconds.
+  importAddress: GUID: 36770b83ebdc1f1499152c30e203c057 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7385.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 36770b83ebdc1f1499152c30e203c057 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7385.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 36770b83ebdc1f1499152c30e203c057' -> (Import Result ID: 'e63e51114f079d0a0a33d4b1b35fb03c') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=242d9456ea30ba1714cfb2af5a14607f DependenciesID=ecc8cb354d2a56ddff71b0d173b7dbab StaticDependenciesID=5330c22db1ceaddc9c70fca327159c06 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:57.1400059Z
+  Time since last request: 0.0014011 seconds.
+  importAddress: GUID: 4fbe5dad94ba47d4fa0859d37ee506b2 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7389.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4fbe5dad94ba47d4fa0859d37ee506b2 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7389.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4fbe5dad94ba47d4fa0859d37ee506b2' -> (Import Result ID: '7e336958bb7ff445fc88ed0daa459b69') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=df64822c2772571a119f90a2e420784a DependenciesID=4ddd40025b952bd9a3c2f54047b0975e StaticDependenciesID=2743042eec812116177285e31472f92a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 28
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:57.170855Z
+  Time since last request: 0.0015664 seconds.
+  importAddress: GUID: 48cfc50ad8138eb4ba436825fe9f6085 - Path: Assets/04_Textures/Fighters/Luka/IMG_7330 3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 48cfc50ad8138eb4ba436825fe9f6085 - Path: Assets/04_Textures/Fighters/Luka/IMG_7330 3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 48cfc50ad8138eb4ba436825fe9f6085' -> (Import Result ID: '05966dfcfbac5205754b94ae745ae2f9') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37422724e28993f5090a28ddf57580e3 DependenciesID=33a51ca6bb18b5b38b708c5b950e282d StaticDependenciesID=727c8e96bf1b9e45e4036fcb99a85acd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-11T20:49:57.1997066Z
+  Time since last request: 0.0012577 seconds.
+  importAddress: GUID: d202fff6dea549b4fa582430fc61671c - Path: Assets/04_Textures/Fighters/Luka/IMG_7334 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d202fff6dea549b4fa582430fc61671c - Path: Assets/04_Textures/Fighters/Luka/IMG_7334 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d202fff6dea549b4fa582430fc61671c' -> (Import Result ID: '812fea1705ec533a6d4e575db6ff9a90') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc776b84568af46d9122fe2f595f45c3 DependenciesID=b06f7ff7eb46d3a6059afef7c994a0ca StaticDependenciesID=9390f179291341aaf0c9e6d013e3dd5f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server
 Process exiting
