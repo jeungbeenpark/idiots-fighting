@@ -24,7 +24,7 @@ MonoBehaviour:
   m_MinSize: {x: 300, y: 112}
   m_MaxSize: {x: 24288, y: 16192}
   vertical: 0
-  controlID: 335
+  controlID: 1512
   draggingID: 0
 --- !u!114 &2
 MonoBehaviour:
@@ -159,7 +159,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
   vertical: 1
-  controlID: 336
+  controlID: 1513
   draggingID: 0
 --- !u!114 &4
 MonoBehaviour:
@@ -185,7 +185,7 @@ MonoBehaviour:
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
   vertical: 0
-  controlID: 298
+  controlID: 1482
   draggingID: 0
 --- !u!114 &5
 MonoBehaviour:
@@ -255,7 +255,7 @@ MonoBehaviour:
     m_DynamicPanelBehaviorModified: 0
   m_ViewState:
     ValidContent: 14
-    ViewModelState: 7adaee72040000001c0000008c0100000200000008000000ffffffff2212f54802000000180000000100000076fa4866010000002c00000007000000947b274f8413fa4484e5815dafc643fad4a90000000300000100000002000000dd78b502000000000000000000000000947b274f8413fa4484e5815dafc643faa1b700000001000000000000020000004bb97b0f000000000000000000000000947b274f8413fa4484e5815dafc643fa9eb70000000100000000000002000000d519cc37000000000000000000000000947b274f8413fa4484e5815dafc643fa8fb700000001000000000000020000002ecae665000000000000000000000000947b274f8413fa4484e5815dafc643fa84b700000001000000000000020000008f927853000000000000000000000000947b274f8413fa4484e5815dafc643fa89b700000001000000000000020000004464fd33000000000000000000000000947b274f8413fa4484e5815dafc643fa95b7000000010000000000000200000047f35c23000000000000000000000000947b274f8413fa4484e5815dafc643fa98b700000001000000000000y
+    ViewModelState: 7adaee72040000001c000000cc0000000200000004000000ffffffff2212f54802000000180000000100000076fa4866010000002c000000030000009a6c67dda2c00c46ad2c72c3d051ac33c8b600000015000001000000020000001c9c300e0000000000000000000000009a6c67dda2c00c46ad2c72c3d051ac3319ba0000000300000000000002000000b14b373a0000000000000000000000009a6c67dda2c00c46ad2c72c3d051ac33f0b9000000030000000000000200000011fc49470000000000000000000000009a6c67dda2c00c46ad2c72c3d051ac3313b70000000f000000000000y
     SearchText: 
     Columns:
     - ColumnId: Visibility
@@ -342,10 +342,10 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 254.40001
-    y: 79.200005
-    width: 977.7999
-    height: 526
+    x: 212
+    y: 78.66667
+    width: 814.3334
+    height: 400
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0
@@ -1272,7 +1272,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: ConsoleWindow
+  m_Name: ProjectBrowser
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
@@ -1281,17 +1281,17 @@ MonoBehaviour:
     y: 426
     width: 1029.3334
     height: 195.33331
-  m_MinSize: {x: 102, y: 126}
-  m_MaxSize: {x: 4002, y: 4026}
-  m_ActualView: {fileID: 12}
+  m_MinSize: {x: 232, y: 276}
+  m_MaxSize: {x: 10002, y: 10026}
+  m_ActualView: {fileID: 11}
   m_Panes:
   - {fileID: 11}
   - {fileID: 12}
   - {fileID: 13}
   - {fileID: 14}
   - {fileID: 15}
-  m_Selected: 1
-  m_LastSelected: 0
+  m_Selected: 0
+  m_LastSelected: 1
 --- !u!114 &11
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1343,7 +1343,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/02_Scripts/Scene
+    - Assets/01_Scenes
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1354,18 +1354,18 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 50
   m_LastFolders:
-  - Assets/02_Scripts/Scene
+  - Assets/01_Scenes
   m_LastFoldersGridSize: 50
   m_LastProjectPath: "C:\\Users\\LukaZimmermannBili\u0107\\Documents\\Programming\\unity_games\\idiots_fighting_repository\\idiots fighting"
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 1
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 67}
+    scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_rawData: 1099511669417
+    - m_rawData: 1099511667527
     m_LastClickedID:
-      m_rawData: 1099511669417
+      m_rawData: 1099511667527
     m_ExpandedIDs:
     - m_rawData: 0
     - m_rawData: 1099511665314
@@ -1404,7 +1404,7 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511665314
+    - m_rawData: 1099511666575
     - m_rawData: 1099511671098
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1433,10 +1433,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_rawData: 1099511650958
+    m_SelectedInstanceIDs: []
     m_LastClickedEntityId:
-      m_rawData: 1099511650958
+      m_rawData: 0
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_rawData: 16492674450101
@@ -1726,7 +1725,7 @@ MonoBehaviour:
   m_LockTracker:
     m_IsLocked: 0
   m_LastSelectedObjectID:
-    m_rawData: 0
+    m_rawData: 1099511665706
 --- !u!114 &15
 MonoBehaviour:
   m_ObjectHideFlags: 52
