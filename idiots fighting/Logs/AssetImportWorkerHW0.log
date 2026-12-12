@@ -867,3 +867,188 @@ Importing 'GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage
 Imported 'GUID: a9c676dd2a0cc064dac2273c0d15ca33' -> (Import Result ID: 'fcb50ab9f16a66909a8acedd1dc94fda') in 0.091 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd7f7304468efef3dbfec9dc02b4a472 DependenciesID=ac7448040a881f6b9e72e6f5a9ea2b44 StaticDependenciesID=2a3cce2f2ffdfed506a391d31dd1f5d9 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:28.8119372Z
+  Time since last request: 307.68452359999998 seconds.
+  importAddress: GUID: bf428c0ce144a154b8d6902dda59cb43 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7347.png - Importer: PreviewImporter
+Importing 'GUID: bf428c0ce144a154b8d6902dda59cb43 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7347.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bf428c0ce144a154b8d6902dda59cb43' -> (Import Result ID: '5c500ba7954d4179ed1568a374e27fd2') in 0.765 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88a29fe5dc044f6a0bab33abe7aab1ea DependenciesID=90e60eb53458538285f7bce9e79ae176 StaticDependenciesID=8b048cf536435b4da76581b19f5a6496 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:29.7906364Z
+  Time since last request: 0.0066366 seconds.
+  importAddress: GUID: 4347a123f0221fd4684622013db689f1 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7380.png - Importer: PreviewImporter
+Importing 'GUID: 4347a123f0221fd4684622013db689f1 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7380.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4347a123f0221fd4684622013db689f1' -> (Import Result ID: '158d5fc94923d72a9815c6fcdf581761') in 0.285 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ed880ee2be21734853051beab60fcf0 DependenciesID=7795cb6a69e8d0680693050d0976cd0c StaticDependenciesID=62bd7582baf0aa68784b12e8e00dd0e2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 22
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:30.1496062Z
+  Time since last request: 0.0044553 seconds.
+  importAddress: GUID: f74ed05f437f6e64db5f036436d102e4 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7381.png - Importer: PreviewImporter
+Importing 'GUID: f74ed05f437f6e64db5f036436d102e4 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7381.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f74ed05f437f6e64db5f036436d102e4' -> (Import Result ID: '83b1442100a0c11304fd33719cf004f4') in 0.382 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f672bbd526a52d0f61ef002ae54a7a9 DependenciesID=d951ae88251a57761beda4cb7ece0e53 StaticDependenciesID=424b99fad24e0a9b1a53423b8d64af30 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:30.5888106Z
+  Time since last request: 0.0055487 seconds.
+  importAddress: GUID: 60e5e70a85b69114b8c80b3dd30ce215 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7415.png - Importer: PreviewImporter
+Importing 'GUID: 60e5e70a85b69114b8c80b3dd30ce215 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7415.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 60e5e70a85b69114b8c80b3dd30ce215' -> (Import Result ID: '392615f5b479a4b417e90e54f4f2d12b') in 1.218 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1da35de9f900331f1f2124461e41ff75 DependenciesID=58a567866ec12ec42ae7fc4dc2cecde0 StaticDependenciesID=920ccf73cf64f76ffc6e3db146417da8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 62
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:31.9311125Z
+  Time since last request: 0.0041457 seconds.
+  importAddress: GUID: 658f5140cca7f054197c227f9959967d - Path: Assets/04_Textures/Fighters/Jeung/IMG_7377.png - Importer: PreviewImporter
+Importing 'GUID: 658f5140cca7f054197c227f9959967d - Path: Assets/04_Textures/Fighters/Jeung/IMG_7377.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 658f5140cca7f054197c227f9959967d' -> (Import Result ID: 'b01f5d0ba8404588f813e604efc0501f') in 0.054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fd929782ae7f96ce196b8eb02fbc0497 DependenciesID=3fcddb12434f0982d88820b131ff8971 StaticDependenciesID=8eca8d8269111acb6221a9ca1f93f6db 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:32.0619965Z
+  Time since last request: 0.0033826 seconds.
+  importAddress: GUID: 38f3b2c0df3d6334e97c4252e1553f96 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7370.png - Importer: PreviewImporter
+Importing 'GUID: 38f3b2c0df3d6334e97c4252e1553f96 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7370.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 38f3b2c0df3d6334e97c4252e1553f96' -> (Import Result ID: '11fa1c47d3bc0e9a1bdeb80213d90f4b') in 0.097 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16730b16a62e166ff6e9759fe87c89e5 DependenciesID=fa34a5562046295f10748232ab3a7275 StaticDependenciesID=58733a2f6072e6a1187551b7155db7f2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:32.2107622Z
+  Time since last request: 0.0031906 seconds.
+  importAddress: GUID: 939e4b3ad81e94449ab5c884c809ee92 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7393.png - Importer: PreviewImporter
+Importing 'GUID: 939e4b3ad81e94449ab5c884c809ee92 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7393.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 939e4b3ad81e94449ab5c884c809ee92' -> (Import Result ID: '271054d4dae96ffd592097dcb11c8afa') in 0.328 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4bb143e88df42ee731269b197c27e723 DependenciesID=26c046f3f8ab67b5fa49d704ff5d1aea StaticDependenciesID=5107447d816389cbd9f41077551a3eb3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 28
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:32.5961449Z
+  Time since last request: 0.0044906 seconds.
+  importAddress: GUID: a6fc225741a0caf4ba26dfd12e83f498 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7360.png - Importer: PreviewImporter
+Importing 'GUID: a6fc225741a0caf4ba26dfd12e83f498 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7360.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a6fc225741a0caf4ba26dfd12e83f498' -> (Import Result ID: 'f8b715176cd68f4029454a9252751c7a') in 0.066 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2843228dc39d49d2e76eb3a876f681c4 DependenciesID=510b34c80c5e6890ac49288ce2d1f863 StaticDependenciesID=728dd8a588be661c88183d5debec0943 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:32.7257367Z
+  Time since last request: 0.0035426 seconds.
+  importAddress: GUID: 6283dc0cc303a944e821dc3dacb00585 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7386.png - Importer: PreviewImporter
+Importing 'GUID: 6283dc0cc303a944e821dc3dacb00585 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7386.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6283dc0cc303a944e821dc3dacb00585' -> (Import Result ID: 'ad3c7ab8ff2e3a6b56c3bdb3d7b658d3') in 0.123 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fbcc5758c8ce77e30521dec7c612ea57 DependenciesID=0040bcaec03e27cb4f16a572f51d8050 StaticDependenciesID=1ffcf86939c0828b27358396d70ae752 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:32.9080824Z
+  Time since last request: 0.0033676 seconds.
+  importAddress: GUID: 5abf9162d837c384fbecad7038679bdd - Path: Assets/04_Textures/Fighters/Jeung/IMG_7352.png - Importer: PreviewImporter
+Importing 'GUID: 5abf9162d837c384fbecad7038679bdd - Path: Assets/04_Textures/Fighters/Jeung/IMG_7352.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5abf9162d837c384fbecad7038679bdd' -> (Import Result ID: 'b494d7e816d319d1dc4aae8c5e4b68aa') in 0.078 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=678398299bd37775b00bceb6a8f8f77c DependenciesID=70c4286a0feda919514580e733c56bb6 StaticDependenciesID=e1b4d9c284e1a5260a555bfcf2fba456 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:33.0502648Z
+  Time since last request: 0.0035864 seconds.
+  importAddress: GUID: f2ff4eb7c8b3a7c45af5c93f803ba305 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7371.png - Importer: PreviewImporter
+Importing 'GUID: f2ff4eb7c8b3a7c45af5c93f803ba305 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7371.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f2ff4eb7c8b3a7c45af5c93f803ba305' -> (Import Result ID: '236835b659982c2ba63b5d82643160f0') in 0.080 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5344eb4872a01bcaad15e9a2209a81c1 DependenciesID=943f4f9e945e04748970ddaecd278093 StaticDependenciesID=b41714e7a3fba4339d67585e94f82c33 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:33.1830122Z
+  Time since last request: 0.0039189 seconds.
+  importAddress: GUID: 9a114b3398692484a8c851d309186a69 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7378.png - Importer: PreviewImporter
+Importing 'GUID: 9a114b3398692484a8c851d309186a69 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7378.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9a114b3398692484a8c851d309186a69' -> (Import Result ID: 'a735b62e01e31f2c2ae0ea643c4da93f') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=06d0983e500edcc5696961467319f15c DependenciesID=da72b2194379ac80b6612f6da7b7892a StaticDependenciesID=f5898b90495627238019e6407ff8d0e2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:33.3133171Z
+  Time since last request: 0.0040603 seconds.
+  importAddress: GUID: c92b5627dc882734b9f8413bba8b010a - Path: Assets/04_Textures/Fighters/Jeung/IMG_7384.png - Importer: PreviewImporter
+Importing 'GUID: c92b5627dc882734b9f8413bba8b010a - Path: Assets/04_Textures/Fighters/Jeung/IMG_7384.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c92b5627dc882734b9f8413bba8b010a' -> (Import Result ID: '87aa80289b08325be1cfef42e38d4cb9') in 0.224 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=016f7afd92669edfb8b83715756b9927 DependenciesID=2380cc44b42c230f7ce5bf19fe55aa1d StaticDependenciesID=33ed7ff6b2fcbf8d5c658c5b989c2312 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 22
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:33.638554Z
+  Time since last request: 0.0041658 seconds.
+  importAddress: GUID: 57466fa195df87d4685d1db68e6d9573 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7352 2.png - Importer: PreviewImporter
+Importing 'GUID: 57466fa195df87d4685d1db68e6d9573 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7352 2.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 57466fa195df87d4685d1db68e6d9573' -> (Import Result ID: '011510c6ba342a5438f06ac23b5bb43b') in 0.256 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1374686fb3ba9241bb5522ff4841ba1 DependenciesID=aa36e528848c4889c3e0d65995807f6d StaticDependenciesID=361ae35c9e4f4b2897d271793620c352 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:34.0343433Z
+  Time since last request: 0.0208041 seconds.
+  importAddress: GUID: f78244dd3ca346941924e1d3bbd2a647 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7392.png - Importer: PreviewImporter
+Importing 'GUID: f78244dd3ca346941924e1d3bbd2a647 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7392.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f78244dd3ca346941924e1d3bbd2a647' -> (Import Result ID: '39930e9d2397246863ba6729acad52b8') in 0.926 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=29077bfb87477044910995def697db89 DependenciesID=8f1202adcd852017acf5dd423c23e46a StaticDependenciesID=c491d63e505a21d7603565295eeae8e9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 34
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:35.0296076Z
+  Time since last request: 0.0050841 seconds.
+  importAddress: GUID: 8cd5ae897ba36a44b8e8d4dbf28d2d3b - Path: Assets/04_Textures/Fighters/Jeung/IMG_7361.png - Importer: PreviewImporter
+Importing 'GUID: 8cd5ae897ba36a44b8e8d4dbf28d2d3b - Path: Assets/04_Textures/Fighters/Jeung/IMG_7361.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8cd5ae897ba36a44b8e8d4dbf28d2d3b' -> (Import Result ID: 'c2a159abfe5942c82ea268516b0749a7') in 0.869 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a44d05631ec7520f96a205e51ee363e DependenciesID=ffff7dde2972e084f3a24f89fb5be7d7 StaticDependenciesID=80cb6c81077611671bcb791e7619d0f2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:35.9928222Z
+  Time since last request: 0.0042463 seconds.
+  importAddress: GUID: 93da6ed72dcf701418c81ab4570e12a3 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7364.png - Importer: PreviewImporter
+Importing 'GUID: 93da6ed72dcf701418c81ab4570e12a3 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7364.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 93da6ed72dcf701418c81ab4570e12a3' -> (Import Result ID: 'a81d3fc56361fc078a7b2ac331b6a21c') in 0.482 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d72892361dc8c4572ec5daa0ac1d6733 DependenciesID=a40ca00dc3b524adc036894b59e01a84 StaticDependenciesID=49a5d5f54c5903ac0b7b9de3f86bc80f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:36.5716179Z
+  Time since last request: 0.0057996 seconds.
+  importAddress: GUID: f1908a94c26ca86419d638af31e528cd - Path: Assets/04_Textures/Fighters/Jeung/IMG_7388.png - Importer: PreviewImporter
+Importing 'GUID: f1908a94c26ca86419d638af31e528cd - Path: Assets/04_Textures/Fighters/Jeung/IMG_7388.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f1908a94c26ca86419d638af31e528cd' -> (Import Result ID: 'c7a9885c1ee9b941e319109679d9499b') in 0.250 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9fb58fc135004b1265a91e4f059136e8 DependenciesID=4d3c6540befd23e450ae18cf3242a7d7 StaticDependenciesID=33fe7beca9d541360ce328dc52b8552d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:36.9076053Z
+  Time since last request: 0.002279 seconds.
+  importAddress: GUID: 36770b83ebdc1f1499152c30e203c057 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7385.png - Importer: PreviewImporter
+Importing 'GUID: 36770b83ebdc1f1499152c30e203c057 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7385.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 36770b83ebdc1f1499152c30e203c057' -> (Import Result ID: 'ddc22e932478fc28fa8323fc26eccd7a') in 0.475 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd0cd5c05bc3f467b62382b7f028f172 DependenciesID=7732ce7287169af4bdc32675454dead5 StaticDependenciesID=4baf23242ddca30d53cb07fcca09f6a4 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-12T16:48:37.4892508Z
+  Time since last request: 0.0073539 seconds.
+  importAddress: GUID: abdb24de38c412e4e932e2d4e98b75be - Path: Assets/04_Textures/Fighters/Jeung/IMG_7398.png - Importer: PreviewImporter
+Importing 'GUID: abdb24de38c412e4e932e2d4e98b75be - Path: Assets/04_Textures/Fighters/Jeung/IMG_7398.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: abdb24de38c412e4e932e2d4e98b75be' -> (Import Result ID: '57ca62e44216d56a55042ccf8b273a93') in 2.371 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ac24191795490e6e4aeb11bc4ba97c07 DependenciesID=3c3ed9815c107f0fe46353184faa0aef StaticDependenciesID=819a5ca6266403868ec2e5c12e66ce65 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 54
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
