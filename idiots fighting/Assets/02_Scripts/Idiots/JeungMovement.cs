@@ -3,6 +3,16 @@ using UnityEngine.InputSystem;
 
 public class JeungMovement : MonoBehaviour
 {
+    // Everything Jeung can be doing right now. Jeung is ALWAYS in exactly one of these.
+    private enum State
+    {
+        Idle,
+        Walk,
+        Crouch,
+        Jump,
+        Dash
+    }
+
     [Header("References")]
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Transform groundCheck; // used to determine when Jeung can jump
@@ -42,6 +52,10 @@ public class JeungMovement : MonoBehaviour
     [Tooltip("Tick this if your sprite artwork faces right by default.")]
     [SerializeField] private bool spriteFacesRight = true;
 
+    [Header("Debug")]
+    [Tooltip("Just for watching in Play Mode. Don't change it by hand.")]
+    [SerializeField] private State currentState = State.Idle;
+
     // Facing
     private bool isFacingRight = true;
 
@@ -50,9 +64,9 @@ public class JeungMovement : MonoBehaviour
     private float jumpBufferTimer;
     private bool jumpCutQueued;
     private bool crouchHeld;
+    private int dashRequestDirection; // -1 = left, 1 = right, 0 = nobody asked for a dash
 
     // Dash state
-    private bool isDashing;
     private float dashTimer;
     private float dashVelocityX;
     private float dashCooldownTimer;
@@ -60,7 +74,6 @@ public class JeungMovement : MonoBehaviour
     private float lastTapTime = float.NegativeInfinity;
 
     // Crouch state
-    private bool isCrouching;
     private float standingScaleY;
 
     // Opponent collision (we never push the opponent, and they never push us)
@@ -124,48 +137,25 @@ public class JeungMovement : MonoBehaviour
 
         // Only touch the axes we want to control, never overwrite the whole vector.
         Vector2 velocity = rb.linearVelocity;
+        bool onGround = grounded && velocity.y <= 0.1f;
 
-        // Crouch: only possible while standing on the ground (not while rising from a jump or dashing)
-        UpdateCrouch(grounded && velocity.y <= 0.1f);
-
-        // Horizontal: dash overrides normal walking
-        if (isDashing)
-        {
-            velocity.x = dashVelocityX;
-            dashTimer -= Time.fixedDeltaTime;
-            if (dashTimer <= 0f)
-            {
-                isDashing = false;
-                dashCooldownTimer = dashCooldown;
-            }
-        }
-        else
-        {
-            // crouching = no walking
-            velocity.x = isCrouching ? 0f : moveInput * speed;
+        if (currentState != State.Dash)
             dashCooldownTimer -= Time.fixedDeltaTime;
-        }
+
+        // STEP 1: should we switch to a different state?
+        UpdateState(ref velocity, onGround);
+
+        // STEP 2: do what the (possibly new) state does
+        ApplyState(ref velocity);
 
         // Stop at the opponent instead of pushing them (applies to walking and dashing)
         BlockMovementIntoOpponent(ref velocity);
 
-        // Vertical: buffered jump / variable jump height
-        // A jump pressed while crouching is thrown away completely, not saved for later
-        if (isCrouching) jumpBufferTimer = 0f;
-
-        bool canJump = grounded && !isDashing && !isCrouching && velocity.y <= 0.1f;
-        if (jumpBufferTimer > 0f && canJump)
-        {
-            velocity.y = jumpPower;
-            jumpBufferTimer = 0f;
-        }
-        else if (jumpCutQueued && velocity.y > 0f)
-        {
-            velocity.y *= jumpCutMultiplier;
-        }
-        jumpCutQueued = false;
-
         rb.linearVelocity = velocity;
+
+        // These are one-time requests, so they are cleared after every physics step
+        jumpCutQueued = false;
+        dashRequestDirection = 0;
     }
 
     // ---------------------------------------------------------------- Input
@@ -209,7 +199,8 @@ public class JeungMovement : MonoBehaviour
 
         if (isDoubleTap)
         {
-            TryStartDash(direction);
+            // We only ASK for a dash here. The state machine decides if a dash is allowed right now.
+            dashRequestDirection = direction;
             lastTapKey = Key.None; // a third tap must not instantly start another dash
         }
         else
@@ -219,36 +210,155 @@ public class JeungMovement : MonoBehaviour
         }
     }
 
-    // ----------------------------------------------------------------- Dash
+    // --------------------------------------------------------- State machine
 
-    private void TryStartDash(int direction)
+    // Switches to a new state and runs the "leaving" and "entering" code.
+    private void ChangeState(State newState)
     {
-        if (isDashing || isCrouching || dashCooldownTimer > 0f) return;
-        if (!canAirDash && !IsOnGround()) return;
+        if (newState == currentState) return;
 
+        ExitState(currentState);
+        currentState = newState;
+        EnterState(newState);
+    }
+
+    // Runs ONCE when we enter a state. Later, this is where animations get started.
+    private void EnterState(State state)
+    {
+        switch (state)
+        {
+            case State.Crouch:
+                SetCrouchHeight(true);
+                break;
+        }
+
+        // Later, once we have animations:
+        // animator.Play(state.ToString());
+    }
+
+    // Runs ONCE when we leave a state. Used to undo things Enter did.
+    private void ExitState(State state)
+    {
+        switch (state)
+        {
+            case State.Crouch:
+                SetCrouchHeight(false);
+                break;
+        }
+    }
+
+    // STEP 1: decides if we should leave the current state.
+    private void UpdateState(ref Vector2 velocity, bool onGround)
+    {
+        switch (currentState)
+        {
+            case State.Idle:
+            case State.Walk:
+            case State.Crouch:
+            case State.Jump:
+                ChooseNextState(ref velocity, onGround);
+                break;
+
+            case State.Dash:
+                // A dash can't be interrupted. We only leave it when its timer runs out.
+                dashTimer -= Time.fixedDeltaTime;
+                if (dashTimer <= 0f)
+                {
+                    dashCooldownTimer = dashCooldown;
+                    ChooseNextState(ref velocity, onGround);
+                }
+                break;
+        }
+    }
+
+    // The "rulebook" for leaving any non-dash state. The order is the priority:
+    // the first rule that matches wins.
+    private void ChooseNextState(ref Vector2 velocity, bool onGround)
+    {
+        // 1. Dash (on the ground, or in the air if allowed)
+        if (dashRequestDirection != 0 && dashCooldownTimer <= 0f && (onGround || canAirDash))
+        {
+            StartDash(dashRequestDirection);
+            return;
+        }
+
+        // 2. In the air
+        if (!onGround)
+        {
+            ChangeState(State.Jump);
+            return;
+        }
+
+        // 3. Crouch (this comes BEFORE jump, so you can't jump while crouching)
+        if (crouchHeld)
+        {
+            ChangeState(State.Crouch);
+            return;
+        }
+
+        // 4. Vertical: buffered jump / variable jump height
+        if (jumpBufferTimer > 0f)
+        {
+            velocity.y = jumpPower;
+            jumpBufferTimer = 0f;
+            jumpCutQueued = false; // a jump pressed before landing always gets full height
+            ChangeState(State.Jump);
+            return;
+        }
+
+        // 5. Otherwise we are walking or standing still
+        ChangeState(moveInput != 0f ? State.Walk : State.Idle);
+    }
+
+    private void StartDash(int direction)
+    {
         // Forward = dashing toward the side we are facing (i.e. toward the opponent).
         bool isForward = (direction > 0) == isFacingRight;
 
         dashVelocityX = direction * (isForward ? forwardDashSpeed : backDashSpeed);
         dashTimer = isForward ? forwardDashDuration : backDashDuration;
-        isDashing = true;
+
+        ChangeState(State.Dash);
 
         // Hook for animations / sound effects:
         // animator.SetTrigger(isForward ? "ForwardDash" : "BackDash");
     }
 
-    // --------------------------------------------------------------- Crouch
-
-    private void UpdateCrouch(bool onGround)
+    // STEP 2: what each state actually DOES to the movement.
+    private void ApplyState(ref Vector2 velocity)
     {
-        SetCrouching(crouchHeld && onGround && !isDashing);
+        // Horizontal: dash overrides normal walking
+        switch (currentState)
+        {
+            case State.Idle:
+                velocity.x = 0f;
+                break;
+
+            case State.Walk:
+                velocity.x = moveInput * speed;
+                break;
+
+            case State.Crouch:
+                velocity.x = 0f;      // crouching = no walking
+                jumpBufferTimer = 0f; // a jump pressed while crouching is thrown away completely
+                break;
+
+            case State.Jump:
+                velocity.x = moveInput * speed;
+                if (jumpCutQueued && velocity.y > 0f)
+                    velocity.y *= jumpCutMultiplier;
+                break;
+
+            case State.Dash:
+                velocity.x = dashVelocityX;
+                break;
+        }
     }
 
-    private void SetCrouching(bool crouch)
-    {
-        if (crouch == isCrouching) return;
-        isCrouching = crouch;
+    // --------------------------------------------------------------- Crouch
 
+    private void SetCrouchHeight(bool crouch)
+    {
         // Placeholder until we have animations: squash the whole object vertically.
         // The collider is squashed with it, so a crouching Jeung is also a smaller target.
         Vector3 scale = transform.localScale;
@@ -299,7 +409,7 @@ public class JeungMovement : MonoBehaviour
     private void UpdateFacing(bool grounded)
     {
         // no turning mid-air
-        if (!grounded || isDashing) return;
+        if (!grounded || currentState == State.Dash) return;
 
         bool shouldFaceRight;
         if (opponent != null)
