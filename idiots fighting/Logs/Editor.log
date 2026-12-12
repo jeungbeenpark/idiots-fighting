@@ -1,24 +1,24 @@
-VBCSCompilerPreWarmer: watching VBCSCompiler (PID 13464)
-VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 14096)
-VBCSCompiler prewarm took 95.05 ms
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 12744)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 10472)
+VBCSCompiler prewarm took 90.29 ms
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from 'trunk' branch; Version is '7000.0.0a22 (dbac4d68c4de) revision 14396493'; Using compiler version '195136248'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26200) Education' Language: 'en' Physical Memory: 7987 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-12T15:05:20Z
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić" at "2026-12-12T15:05:20.4409247Z"
+Date: 2026-12-12T15:26:51Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić" at "2026-12-12T15:26:51.1219427Z"
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 9748, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              45dd4f6d3e5d4c3c8b100de215b6c3e9
+  Session Id:              360b999f9f674744b84e10007976f333
   Correlation Id:          2e93eaf00ddea6b6d74e850299271584
-  External correlation Id: 933743453917084629
+  External correlation Id: 7302088077654903457
   Machine Id:              ra1moKSG0gTfqGNHd/Ydouoj3XQ=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-LukaZimmermannBilić" (connect: 0.00s, validation: 0.00s, handshake: 0.31s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić-notifications" at "2026-12-12T15:05:20.7550867Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-LukaZimmermannBilić" (connect: 0.00s, validation: 0.00s, handshake: 0.35s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić-notifications" at "2026-12-12T15:26:51.4760179Z"
 [Licensing::Client] Successfully updated the access token
 [Licensing::Module] Successfully updated the access token 5exJKSUpoh...
 [Licensing::Client] Successfully resolved entitlement details
@@ -29,7 +29,7 @@ Date: 2026-12-12T15:05:20Z
   Expiration: Unlimited
 [Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
 [Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] Licensing Background thread has ended after 0.33s
+[Licensing::Module] Licensing Background thread has ended after 0.37s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity 7000.0.0a22\Editor\Unity.exe
@@ -87,19 +87,19 @@ C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [17908]  Target information:
+Player connection [2328]  Target information:
 
-Player connection [17908]  * "[IP] 192.168.178.118 [Port] 55504 [ProcessId] 12580 [Flags] 130 [Guid] 4114532662 [EditorId] 4114532662 [Version] 1048832 [Id] WindowsEditor(7,S-1201030BE2N00) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [2328]  * "[IP] 192.168.178.118 [Port] 55504 [ProcessId] 10640 [Flags] 130 [Guid] 730530137 [EditorId] 730530137 [Version] 1048832 [Id] WindowsEditor(7,S-1201030BE2N00) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [17908] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [17908] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [2328] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [2328] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-12580" after 0.0 seconds.
+[HubClient] Got a services token from the services gateway in 0.4 seconds, 0.4 seconds after Hub sent the access token
+[Package Manager] Connected to IPC stream "Upm-10640" after 0.0 seconds.
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
-[HubClient] Got a services token from the services gateway in 0.4 seconds, 0.4 seconds after Hub sent the access token
 Initialising UDS system complete:
   - System type: Client
   - Resource namespace: 7ce3ef6a525c91e28262253d419d462c
@@ -330,26 +330,26 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.BurstModu
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TypeRegistryModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ScriptingModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Scripting'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Http'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Http'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.TypeConverter'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Primitives'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Diagnostics.TraceSource'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Diagnostics.TraceSource'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Http'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Http'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.TypeConverter'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
 Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
@@ -368,8 +368,8 @@ Loaded Assemblies : Dependency graph REUSED
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 2
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity 7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.198349 seconds.
-TypeManager.Initialize took: 65ms
+Registered in 0.254729 seconds.
+TypeManager.Initialize took: 94ms
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-idiots fighting
@@ -377,29 +377,29 @@ Package Manager log level set to [2]
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 9691ms
-	BeginReloadAssembly (3212ms)
-		CreateAndSetChildDomain (4ms)
-	RebuildNativeTypeToScriptingClass (20ms)
-	initialDomainReloadingComplete (321ms)
-	LoadAllAssembliesAndSetupDomain (85ms)
-		LoadAssemblies (161ms)
-		RebuildTransferFunctionScriptingTraits (5ms)
-		TypeCache.Refresh (1222ms)
-			TypeCache.ScanAssembly (1102ms)
-		AnalyzeDomain (2ms)
-	FinalizeReload (6053ms)
+Code Reload Profiling: 12604ms
+	BeginReloadAssembly (4029ms)
+		CreateAndSetChildDomain (5ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (471ms)
+	LoadAllAssembliesAndSetupDomain (95ms)
+		LoadAssemblies (227ms)
+		RebuildTransferFunctionScriptingTraits (4ms)
+		TypeCache.Refresh (1519ms)
+			TypeCache.ScanAssembly (1370ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (7976ms)
 		SetupLoadedEditorAssemblies (0ms)
-			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (123ms)
-			ProcessInitializeOnLoadAttributes (140ms)
-			ProcessInitializeOnLoadMethodAttributes (3983ms)
-	Serialization: 129ms
-		Read: 129ms, 3649563 bytes
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (145ms)
+			ProcessInitializeOnLoadAttributes (168ms)
+			ProcessInitializeOnLoadMethodAttributes (4829ms)
+	Serialization: 151ms
+		Read: 151ms, 3649563 bytes
 		Write: 0ms, 0 bytes
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
-[Package Manager] Done resolving packages in 1.68 seconds
+[Package Manager] Done resolving packages in 2.04 seconds
 [Licensing::Client] Successfully resolved entitlement details
 An error occurred while resolving packages:
   Project has invalid dependencies:
@@ -478,14 +478,15 @@ An error occurred while resolving packages:
     com.unity.mathematics@1.4.0 (location: C:\Users\LukaZimmermannBilić\Documents\Programming\unity_games\idiots_fighting_repository\idiots fighting\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
 [Subsystems] No new subsystems found in resolved package list.
 [Package Manager] Done registering packages in 0.01 seconds
+[Licensing::Client] Successfully resolved entitlement details
 Starting: C:\Program Files\Unity 7000.0.0a22\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting
-ExitCode: 0 Duration: 1s59ms
-*** Tundra build success (0.95 seconds), 0 items updated, 1090 evaluated
-AssetDatabase: script compilation time: 1.272615s
+ExitCode: 0 Duration: 1s629ms
+*** Tundra build success (1.49 seconds), 0 items updated, 1090 evaluated
+AssetDatabase: script compilation time: 1.857433s
 Begin MonoManager ReloadAssembly
 Total cache size 108800415
-Total cache size after purge 108800415, took 00:00:00.3923714
+Total cache size after purge 108800415, took 00:00:00.4152414
 Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
 Loaded Assemblies : Detect changed : assembly 'Unity.Collections.LowLevel.ILSupport' marked not up-to-date due to it is NEW
 Loaded Assemblies : Detect changed : assembly 'UnityEditor.Graphs' marked not up-to-date due to it is NEW
@@ -679,18 +680,18 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UI'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UI'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.Specialized'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.Specialized'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Runtime.Serialization.Formatters'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Runtime.Serialization.Formatters'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.Specialized'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.Specialized'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Linq.Expressions'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Linq.Expressions'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
 Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
@@ -712,7 +713,8 @@ This message has been deprecated now that the Built-In Render Pipeline is remove
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 4.94 ms, found 3 plugins.
+1 assembly load context(s) were not unloaded after a code reload. Objects that keep them alive can cause errors such as 'X cannot be cast to X'. Start the Editor with -enable-alc-leak-detection to report what keeps them alive.
+Refreshing native plugins compatible for Editor in 19.52 ms, found 3 plugins.
 OnRenderImage was found on LolaRetroEffect
 This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
@@ -731,7 +733,7 @@ Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
 
 [C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
 
-TypeManager.Initialize took: 21ms
+TypeManager.Initialize took: 213ms
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 Native extension for WindowsStandalone target not found
@@ -739,81 +741,89 @@ Missing types referenced from component UniversalRenderPipelineGlobalSettings on
 	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 10781ms
-	BeginReloadAssembly (8771ms)
-		DisableScriptedObjects (38ms)
-	RebuildNativeTypeToScriptingClass (13ms)
-	initialDomainReloadingComplete (111ms)
-	LoadAllAssembliesAndSetupDomain (248ms)
-		LoadAssemblies (7662ms)
-		TypeCache.Refresh (603ms)
-			TypeCache.ScanAssembly (584ms)
-		AnalyzeDomain (153ms)
-			BuildScriptInfoCaches (148ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (1638ms)
+Code Reload Profiling: 40515ms
+	BeginReloadAssembly (31241ms)
+		DisableScriptedObjects (56ms)
+	RebuildNativeTypeToScriptingClass (37ms)
+	initialDomainReloadingComplete (589ms)
+	LoadAllAssembliesAndSetupDomain (877ms)
+		LoadAssemblies (27948ms)
+		RebuildTransferFunctionScriptingTraits (6ms)
+		TypeCache.Refresh (2268ms)
+			TypeCache.ScanAssembly (2161ms)
+		AnalyzeDomain (629ms)
+			BuildScriptInfoCaches (565ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (7771ms)
 		SetupLoadedEditorAssemblies (0ms)
-			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (49ms)
-			ProcessInitializeOnLoadAttributes (286ms)
-			ProcessInitializeOnLoadMethodAttributes (421ms)
-			AfterProcessingInitializeOnLoad (11ms)
-		AwakeInstancesAfterBackupRestoration (19ms)
-	Serialization: 599ms
-		Read: 518ms, 8008788 bytes
-		Write: 81ms, 174826 bytes
+			InitializePlatformSupportModulesInManaged (9ms)
+			SetLoadedEditorAssemblies (48ms)
+			BeforeProcessingInitializeOnLoad (260ms)
+			ProcessInitializeOnLoadAttributes (1260ms)
+			ProcessInitializeOnLoadMethodAttributes (1573ms)
+			AfterProcessingInitializeOnLoad (13ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (51ms)
+	Serialization: 2275ms
+		Read: 2168ms, 8008788 bytes
+		Write: 107ms, 174826 bytes
 
-Asset Pipeline Refresh (id=fc31b3d8396dc464db47de386692b690): Total: 30.477 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=275b89bc32ba4df40b0b2ec73a9d13b3): Total: 120.781 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=8949 ms
-		Asset DB Callback time: managed=52 ms, native=10961 ms
-		Scripting: code reloads=1, code reload time=9240 ms, compile time=1273 ms, other=0 ms
-		Serialization: total=615.984 ms / 8061.2 KB (read=527.628 ms / 7855.4 KB, write=88.356 ms / 205.8 KB)
+		Asset DB Process Time: managed=0 ms, native=18758 ms
+		Asset DB Callback time: managed=124 ms, native=67047 ms
+		Scripting: code reloads=1, code reload time=32992 ms, compile time=1858 ms, other=0 ms
+		Serialization: total=2298.458 ms / 8061.3 KB (read=2179.701 ms / 7855.4 KB, write=118.756 ms / 205.8 KB)
 		Project Asset Count: scripts=1455, non-scripts=4243
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 10964.027ms
-	ApplyChangesToAssetFolders: 1.284ms
-	Scan: 322.132ms
-	Collect global state as custom dependencies: 13.630ms
-	CategorizeScriptCompilationAssets: 1142.212ms
-	ProcessAssetsWithTransientArtifactChanges: 293.138ms
-	CategorizeAssets: 205.178ms
-	CompileScripts: 1272.825ms
-	ImportOutOfDateAssets: 1660.522ms (1655.308ms without children)
-		ReloadNativeAssets: 0.062ms
-		UnloadImportedAssets: 1.040ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.105ms
-		ImportSchedulerStart: 2.000ms
-	PostProcessAllAssets: 52.167ms
-		MonoPostProcessAllAssets: 52.063ms
-			SyncVS.PostprocessSyncProject 29.689ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 12.453ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 1.529ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.230ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.474ms
-	UnloadStreamsBegin: 2.915ms
-	PersistCurrentRevisions: 0.286ms
-	GenerateScriptTypeHashes: 10.078ms
-	GenerateScriptTypeSerializationHashes: 20.044ms
-	Untracked: 14521.906ms
+	InvokeCustomDependenciesCallbacks: 0.474ms
+	InvokePackagesCallback: 67111.497ms
+	ApplyChangesToAssetFolders: 2.739ms
+	Scan: 389.140ms
+	Collect global state as custom dependencies: 57.857ms
+	CategorizeScriptCompilationAssets: 1609.924ms
+	ProcessAssetsWithTransientArtifactChanges: 764.798ms
+	CategorizeAssets: 1030.640ms
+	CompileScripts: 1857.644ms
+	ImportOutOfDateAssets: 7847.825ms (7827.776ms without children)
+		ReloadNativeAssets: 0.118ms
+		UnloadImportedAssets: 1.878ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.323ms
+		ImportSchedulerStart: 15.723ms
+	PostProcessAllAssets: 124.280ms
+		MonoPostProcessAllAssets: 124.005ms
+			SyncVS.PostprocessSyncProject 59.916ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 33.195ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 3.897ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.883ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.310ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.488ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.355ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.057ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.054ms
+	UnloadStreamsBegin: 2.540ms
+	PersistCurrentRevisions: 0.385ms
+	GenerateScriptTypeHashes: 45.667ms
+	GenerateScriptTypeSerializationHashes: 74.770ms
+	Untracked: 39913.356ms
 
 Application.AssetDatabase Initial Refresh End
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
-Scanning for USB devices : 3.245ms
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.15 seconds
+Scanning for USB devices : 7.560ms
 Initializing Unity extensions:
 Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Assets/01_Scenes/Stage.unity'
-	Deserialize:            26.972 ms
-	Integration:            40.369 ms
-	Integration of assets:  0.993 ms
-	Thread Wait Time:       0.761 ms
-	Total Operation Time:   69.095 ms
-Unloading 5865 unused Assets / (8.2 MB). Loaded Objects now: 7032.
-Memory consumption went from 270.8 MB to 262.6 MB.
-Total: 25.573600 ms (FindLiveObjects: 0.847100 ms CreateObjectMapping: 0.452600 ms MarkObjects: 21.616400 ms  DeleteObjects: 2.140200 ms)
+	Deserialize:            96.881 ms
+	Integration:            113.188 ms
+	Integration of assets:  1.051 ms
+	Thread Wait Time:       -0.192 ms
+	Total Operation Time:   210.929 ms
+Unloading 5865 unused Assets / (3.4 MB). Loaded Objects now: 7032.
+Memory consumption went from 270.4 MB to 267.1 MB.
+Total: 63.517500 ms (FindLiveObjects: 1.688900 ms CreateObjectMapping: 1.150700 ms MarkObjects: 55.043300 ms  DeleteObjects: 4.762100 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-7000.dwlt, keepMainWindow=False
 Unity Version Control: NotConfiguredClientException: Unity VCS client is not correctly configured for the current user: Client config file C:\Users\LukaZimmermannBilić\AppData\Local\plastic4\client.conf not found. Please execute 'cm configure' to perform a text mode configuration or 'plastic --configure' for graphical mode.
@@ -864,104 +874,335 @@ UnityEditor.WindowLayout.LoadDefaultWindowPreferences()
 [MODES] ModeService[default].RaiseModeChanged(default, default)
 Failed to extract CoreCLR stacktrace from Log message
 This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
-Serialization during EditorStartup: 1053.17 ms / 30913.9 KB (read 935.93 ms / 30575.4 KB, write 117.24 ms / 338.5 KB)
-	DomainReload: 729.44 ms / 11555.8 KB (read 647.96 ms / 11385.1 KB, write 81.47 ms / 170.7 KB)
+Serialization during EditorStartup: 3301.07 ms / 30914.0 KB (read 3091.75 ms / 30575.5 KB, write 209.32 ms / 338.5 KB)
+	DomainReload: 2427.77 ms / 11555.8 KB (read 2320.25 ms / 11385.1 KB, write 107.52 ms / 170.7 KB)
 <RI> Initializing input.
 Using Windows.Gaming.Input
 XInput1_3.dll not found. Trying XInput9_1_0.dll instead...
 <RI> Input initialized.
-[Project] Loading completed in 64.581 seconds
-	Project init time: 				62.614 seconds
+[Project] Loading completed in 169.204 seconds
+	Project init time: 				162.447 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.021 seconds
-		Asset Database init time: 		0.988 seconds
-		Global illumination init time: 	0.006 seconds
-		Assemblies load time: 			13.711 seconds
-		Unity extensions init time: 	0.030 seconds
-		Asset Database refresh time: 	30.478 seconds
-	Scene opening time: 			1.688 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797087984913,"processId":12580,"projectLoad":64.5810719,"projectInit":62.6141321,"templateInit":0.0,"packageManagerInit":0.0208552,"assetDatabaseInit":0.987674,"globalIlluminationInit":0.0059906,"assembliesLoad":13.7105305,"unityExtensionsInit":0.0299338,"assetDatabaseRefresh":30.4782923,"sceneOpening":1.6883127}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797087984913,"processId":12580,"editorVersion":"7000.0.0a22 (dbac4d68c4de)","branch":"trunk","buildType":"Release","platform":"Windows"}
-Asset Pipeline Refresh (id=bb1ef129cb1561a4a89c932ef39a84e0): Total: 0.119 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+		Package Manager init time: 		0.023 seconds
+		Asset Database init time: 		1.480 seconds
+		Global illumination init time: 	0.007 seconds
+		Assemblies load time: 			17.724 seconds
+		Unity extensions init time: 	0.193 seconds
+		Asset Database refresh time: 	120.785 seconds
+	Scene opening time: 			6.076 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797089380215,"processId":10640,"projectLoad":169.2040045,"projectInit":162.447409,"templateInit":0.0,"packageManagerInit":0.022986,"assetDatabaseInit":1.4801653,"globalIlluminationInit":0.0071235,"assembliesLoad":17.7236658,"unityExtensionsInit":0.193143,"assetDatabaseRefresh":120.7846511,"sceneOpening":6.0758337}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797089380216,"processId":10640,"editorVersion":"7000.0.0a22 (dbac4d68c4de)","branch":"trunk","buildType":"Release","platform":"Windows"}
 [MODES] ModeService[default].LoadModes
-1 assembly load context(s) were not unloaded after a code reload. Objects that keep them alive can cause errors such as 'X cannot be cast to X'. Start the Editor with -enable-alc-leak-detection to report what keeps them alive.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
+Created GICache directory at C:/Users/LukaZimmermannBilić/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.052s, timestamps: [172.819 - 172.871]
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
-Start Indexing on Editor startup
-[Indexing] Starting Initial Indexing for Assets
-Created GICache directory at C:/Users/LukaZimmermannBilić/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.027s, timestamps: [64.764 - 64.790]
 [Licensing::Client] Successfully updated the access token
 [Licensing::Module] Successfully updated access token: "5exJKSUp"... (expires: 2026-12-12T16:51:03Z)
 UPID Received '82fdf810-00fe-4644-aec4-6301ea600bc1'.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 TrimDiskCacheJob: Current cache size 0mb
-SpriteAtlasPacking completed in 0.011883 sec
-Entering Playmode with code reload disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            2.739 ms
-	Integration:            141.764 ms
-	Integration of assets:  0.005 ms
-	Thread Wait Time:       0.009 ms
-	Total Operation Time:   144.516 ms
-Serialization during EnterPlayMode: 6.94 ms / 142.7 KB (read 2.18 ms / 37.5 KB, write 4.76 ms / 105.2 KB)
-Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.761 ms
-	Integration:            5.102 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.068 ms
-	Total Operation Time:   5.933 ms
-Unloading 50 unused Assets / (16.8 MB). Loaded Objects now: 8120.
-Memory consumption went from 377.8 MB to 361.0 MB.
-Total: 49.448900 ms (FindLiveObjects: 1.038400 ms CreateObjectMapping: 0.440600 ms MarkObjects: 39.311900 ms  DeleteObjects: 8.013200 ms)
+Scanning for USB devices : 5.238ms
+Scanning for USB devices : 5.535ms
+Scanning for USB devices : 9.309ms
+Scanning for USB devices : 2.362ms
 
-[Licensing::Client] Successfully resolved entitlement details
-Serialization during ExitPlayMode: 15.92 ms / 572.0 KB (read 15.11 ms / 572.0 KB, write 0.80 ms / 0.0 KB)
-Scanning for USB devices : 4.143ms
-Scanning for USB devices : 2.385ms
-Scanning for USB devices : 2.534ms
-Scanning for USB devices : 2.772ms
-
-Asset Pipeline Refresh (id=cf5ab50369a949b4dbfa0e2bdcfb16d9): Total: 0.553 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=bcaf05b353b6fba4285fd8c5aefee4bd): Total: 0.988 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=545 ms
-		Asset DB Callback time: managed=0 ms, native=5 ms
+		Asset DB Process Time: managed=0 ms, native=971 ms
+		Asset DB Callback time: managed=0 ms, native=11 ms
 		Scripting: code reloads=0, code reload time=0 ms, compile time=0 ms, other=0 ms
-		Serialization: total=16.218 ms / 66.6 KB (read=0.000 ms / 0.0 KB, write=16.218 ms / 66.6 KB)
+		Serialization: total=14.655 ms / 86.6 KB (read=0.000 ms / 0.0 KB, write=14.655 ms / 86.6 KB)
 		Project Asset Count: scripts=1455, non-scripts=4243
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokeCustomDependenciesCallbacks: 1.313ms
-	InvokePackagesCallback: 4.689ms
-	ApplyChangesToAssetFolders: 3.489ms
-	Collect global state as custom dependencies: 3.662ms
-	ProcessAssetsWithTransientArtifactChanges: 3.135ms
-	CategorizeAssets: 319.073ms
-	ImportOutOfDateAssets: 5.561ms (1.098ms without children)
-		ReloadNativeAssets: 0.115ms
-		UnloadImportedAssets: 0.208ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.800ms
-		ImportSchedulerStart: 3.332ms
-	GatherAllCurrentPrimaryImportResultRevisions: 6.667ms
-	UnloadStreamsBegin: 0.702ms
-	PersistCurrentRevisions: 0.259ms
-	Untracked: 167.725ms
+	InvokeCustomDependenciesCallbacks: 2.850ms
+	InvokePackagesCallback: 8.715ms
+	ApplyChangesToAssetFolders: 7.828ms
+	Collect global state as custom dependencies: 15.027ms
+	ProcessAssetsWithTransientArtifactChanges: 4.446ms
+	CategorizeAssets: 449.872ms
+	CompileScripts: 0.068ms
+	ImportOutOfDateAssets: 19.634ms (2.827ms without children)
+		ReloadNativeAssets: 0.854ms
+		UnloadImportedAssets: 0.475ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.038ms
+		InitializingProgressBar: 0.189ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.487ms
+		ImportSchedulerStart: 12.762ms
+	GatherAllCurrentPrimaryImportResultRevisions: 8.726ms
+	UnloadStreamsBegin: 50.073ms
+	PersistCurrentRevisions: 0.337ms
+	Untracked: 351.904ms
 
-Asset Pipeline Refresh (id=0575958571cc62243b441de70cfd805f): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=aa05db99da69a9846ae2d1338d2e5c3e): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=eaff9639d0e354141bb634a38881c72c): Total: 0.108 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=a2ae3d613308edb4384b0edcbdd699c2): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=378466f41491efe46b9102dfcadddec2): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: b9159e0496dcb7f48a16f0e1eaf548ed - Path: Assets/04_Textures/Fighters/Luka/forwarddash.png' with importer (TextureImporter)
+Imported 'GUID: b9159e0496dcb7f48a16f0e1eaf548ed' -> (Import Result ID: 'b36b0e69053166c45aed0882da991396') in 0.141 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=af01264e4170de68b5c2c545e0492863 DependenciesID=c3c9619a41d4d64dffacca056b8ff4bb StaticDependenciesID=a987cfd3a3a754a72506f5b6afdde407 
+Refreshing native plugins compatible for Editor in 2.51 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=1061000bd423a5b47bfd656fbb0db105): Total: 0.798 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=12 ms, native=241 ms
+		Asset DB Callback time: managed=511 ms, native=32 ms
+		Scripting: code reloads=0, code reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=13.758 ms / 2934.8 KB (read=0.527 ms / 1434.6 KB, write=13.231 ms / 1500.3 KB)
+		Project Asset Count: scripts=1455, non-scripts=4243
+		Asset File Changes: new=0, changed=0, moved=1, deleted=0
+		Scan Filter Count: 6
+	ApplyChangesToAssetFolders: 0.199ms
+	Scan: 59.123ms
+	Collect global state as custom dependencies: 0.065ms
+	OnSourceAssetsModified: 2.487ms
+	ProcessAssetsWithTransientArtifactChanges: 0.061ms
+	CategorizeAssets: 31.672ms
+	ImportOutOfDateAssets: 150.935ms (0.340ms without children)
+		ImportManagerImport: 147.917ms (1.032ms without children)
+		UnloadImportedAssets: 1.614ms
+		ReloadImportedAssets: 1.253ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.757ms
+		ImportSchedulerStart: 0.251ms
+	PostProcessAllAssets: 515.119ms
+		XRBuildSystem.XRAssetImported 11.246ms
+		PostProcessCallbackCreateDeferredMaterials 0.233ms
+		WindowTitlePostprocess 0.181ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.174ms
+		AssemblyValidation.PostprocessAllAssets 0.171ms
+		VCAutoAddAssetPostprocess 0.168ms
+		MonoPostProcessAllAssets: 499.867ms
+			AssetPostprocessor.OnPostprocessAllAssets 463.567ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 6.339ms
+			PhysicsAreaSpritePostprocessor.OnPostprocessAllAssets 3.272ms
+			SyncVS.PostprocessSyncProject 3.095ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.035ms
+			AssetChangedListener.OnPostprocessAllAssets 2.751ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.620ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 1.503ms
+			AssetProcessor.OnPostprocessAllAssets 1.208ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.062ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.999ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.856ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.625ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.608ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.595ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.528ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.509ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.444ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.422ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.367ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.323ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.279ms
+			TMP_SettingsPostProcessor.OnPostprocessAllAssets 0.248ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.235ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.230ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.182ms
+			SpritePostProcess.OnPostprocessAllAssets 0.145ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.136ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.081ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.070ms
+			PostProcessor.OnPostprocessAllAssets 0.053ms
+	PostAssetChangesProfiler: 26.671ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.501ms
+	PersistCurrentRevisions: 0.303ms
+	Untracked: 10.912ms
+
+Starting new worker id: 0 with log in C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting/Logs/AssetImportWorkerHW0.log
+Starting new worker id: 1 with log in C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting/Logs/AssetImportWorkerHW1.log
+
+Asset Pipeline Refresh (id=539fabae1291b134e991d568cfe1d545): Total: 0.386 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=337 ms
+		Asset DB Callback time: managed=0 ms, native=48 ms
+		Scripting: code reloads=0, code reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=1.002 ms / 65.7 KB (read=0.000 ms / 0.0 KB, write=1.002 ms / 65.7 KB)
+		Project Asset Count: scripts=1455, non-scripts=4243
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 49.507ms
+	ApplyChangesToAssetFolders: 0.172ms
+	Scan: 331.951ms
+	Collect global state as custom dependencies: 0.088ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.728ms
+	UnloadStreamsEnd: 0.231ms
+	Untracked: 3.276ms
+
+Asset Pipeline Refresh (id=5bf49681d1722a24db9ba236aa5798b0): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Worker ready: AssetImportWorkerHW1 1
+Worker ready: AssetImportWorkerHW0 0
+[Worker1] Imported GUID: b9159e0496dcb7f48a16f0e1eaf548ed - Path: Assets/04_Textures/Fighters/Luka/forwarddash.png - Importer: PreviewImporter -> (Import Result ID: 'a176c9a97f66048086cf02555a5bce76') in 0.3601458 seconds
+[Worker0] Imported GUID: b9159e0496dcb7f48a16f0e1eaf548ed - Path: Assets/04_Textures/Fighters/Luka/forwarddash.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'bad67fc703055e2ea762b1c57ce49ae9') in 0.4015409 seconds
+Scanning for USB devices : 6.763ms
+Scanning for USB devices : 2.596ms
+Importing 'GUID: bb793006af2e14e43b0f2fdf8f7a6f91 - Path: Assets/04_Textures/Fighters/Luka/backwarddash.png' with importer (TextureImporter)
+Imported 'GUID: bb793006af2e14e43b0f2fdf8f7a6f91' -> (Import Result ID: '10cb98bbb4eada2c373af42389664fa3') in 0.105 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f64a88d493a8be2ea363d540bfb6b7e1 DependenciesID=b83df83738f7ad109dd5839d0e149867 StaticDependenciesID=0af7099bb3ef2283d6a92f47f993851a 
+Refreshing native plugins compatible for Editor in 5.49 ms, found 3 plugins.
+
+Asset Pipeline Refresh (id=740e1acc69d865a45afb9addef0c23f6): Total: 0.513 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=21 ms, native=261 ms
+		Asset DB Callback time: managed=147 ms, native=80 ms
+		Scripting: code reloads=0, code reload time=0 ms, compile time=0 ms, other=0 ms
+		Serialization: total=15.827 ms / 1512.4 KB (read=1.177 ms / 723.3 KB, write=14.650 ms / 789.0 KB)
+		Project Asset Count: scripts=1455, non-scripts=4243
+		Asset File Changes: new=0, changed=0, moved=1, deleted=0
+		Scan Filter Count: 6
+	InvokeCustomDependenciesCallbacks: 0.474ms
+	ApplyChangesToAssetFolders: 1.618ms
+	Scan: 47.828ms
+	Collect global state as custom dependencies: 2.291ms
+	OnSourceAssetsModified: 2.975ms
+	ProcessAssetsWithTransientArtifactChanges: 2.462ms
+	CategorizeAssets: 36.720ms
+	ImportOutOfDateAssets: 120.494ms (1.400ms without children)
+		ImportManagerImport: 113.356ms (1.451ms without children)
+		ReloadNativeAssets: 0.079ms
+		UnloadImportedAssets: 1.799ms
+		ReloadImportedAssets: 2.344ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.122ms
+		ImportSchedulerStart: 2.717ms
+	PostProcessAllAssets: 130.465ms
+		XRBuildSystem.XRAssetImported 1.285ms
+		PostprocessAssetsUpdateCachedIcon 0.515ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.180ms
+		WindowTitlePostprocess 0.169ms
+		VCAutoAddAssetPostprocess 0.166ms
+		MonoPostProcessAllAssets: 126.114ms
+			SyncVS.PostprocessSyncProject 52.147ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 21.456ms
+			AssetPostprocessor.OnPostprocessAllAssets 12.618ms
+			AssetChangedListener.OnPostprocessAllAssets 4.096ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.443ms
+			PhysicsAreaSpritePostprocessor.OnPostprocessAllAssets 3.439ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.943ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.576ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 1.516ms
+			SpritePostProcess.OnPostprocessAllAssets 1.311ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 1.135ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.954ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.792ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.784ms
+			TMP_SettingsPostProcessor.OnPostprocessAllAssets 0.783ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.665ms
+			PostProcessor.OnPostprocessAllAssets 0.642ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.610ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.543ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.535ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.504ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.495ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.492ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.489ms
+			Postprocessor.OnPostprocessAllAssets 0.481ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.435ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.413ms
+			UniversalRenderPipelineAssetPostprocessor.OnPostprocessAllAssets 0.337ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.319ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.319ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.293ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.280ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.266ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.261ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.252ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.224ms
+			AssetEvents.OnPostprocessAllAssets 0.217ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.202ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.194ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.164ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.146ms
+			AssetProcessor.OnPostprocessAllAssets 0.141ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.130ms
+	PostAssetChangesProfiler: 94.681ms
+	GatherAllCurrentPrimaryImportResultRevisions: 1.026ms
+	PersistCurrentRevisions: 0.288ms
+	Untracked: 71.245ms
+
+[Worker0] Imported GUID: bb793006af2e14e43b0f2fdf8f7a6f91 - Path: Assets/04_Textures/Fighters/Luka/backwarddash.png - Importer: PreviewImporter -> (Import Result ID: '3bb25279010ef26d91a68eda65c60f9f') in 0.2502841 seconds
+[Worker0] Imported GUID: bb793006af2e14e43b0f2fdf8f7a6f91 - Path: Assets/04_Textures/Fighters/Luka/backwarddash.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'cabb252cbade76c8d142a44a8f72ee66') in 0.3875545 seconds
+Asset Pipeline Refresh (id=aa456f65b470d4c4f86ac51de4282849): Total: 0.032 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 96d633699b3dec641b3acafab6958cba - Path: Assets/04_Textures/Fighters/Luka/jump.png' with importer (TextureImporter)
+Imported 'GUID: 96d633699b3dec641b3acafab6958cba' -> (Import Result ID: '2bb501c02bb1fb7827a2b2a6aadaee78') in 0.124 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=361ed270d3c761aaca75b65a1f20c5ab DependenciesID=45b55edf8771d9242171d334fd04177a StaticDependenciesID=a9505616821dd77d14dfda0409801f63 
+Refreshing native plugins compatible for Editor in 3.95 ms, found 3 plugins.
+Asset Pipeline Refresh (id=98fc10823b9e3cb4eab088aeac12f1e4): Total: 0.240 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 96d633699b3dec641b3acafab6958cba - Path: Assets/04_Textures/Fighters/Luka/jump.png - Importer: PreviewImporter -> (Import Result ID: '2b13b884a49fbb86e9f45defd5882266') in 0.2936947 seconds
+[Worker0] Imported GUID: 96d633699b3dec641b3acafab6958cba - Path: Assets/04_Textures/Fighters/Luka/jump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '780d270ca568472a6e7138ec67080e74') in 0.0881003 seconds
+Asset Pipeline Refresh (id=784cc9b8f595e9e4a9353f317dd8962b): Total: 0.017 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=143feb2e5f6d8154794e5cb82e348a75): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Scanning for USB devices : 20.584ms
+Scanning for USB devices : 2.880ms
+Asset Pipeline Refresh (id=44b9759019e12cb4fa5bcd99648ae0a4): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Scanning for USB devices : 12.641ms
+Scanning for USB devices : 2.970ms
+Scanning for USB devices : 13.162ms
+Scanning for USB devices : 2.653ms
+SpriteAtlasPacking completed in 0.364065 sec
+Entering Playmode with code reload disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            8.480 ms
+	Integration:            309.499 ms
+	Integration of assets:  0.011 ms
+	Thread Wait Time:       0.018 ms
+	Total Operation Time:   318.008 ms
+Serialization during EnterPlayMode: 40.78 ms / 205.8 KB (read 8.63 ms / 93.0 KB, write 32.14 ms / 112.8 KB)
+Unloading 47 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.556 ms
+	Integration:            9.562 ms
+	Integration of assets:  0.015 ms
+	Thread Wait Time:       0.139 ms
+	Total Operation Time:   11.273 ms
+Unloading 109 unused Assets / (16.9 MB). Loaded Objects now: 8485.
+Memory consumption went from 410.6 MB to 393.7 MB.
+Total: 128.395700 ms (FindLiveObjects: 2.089000 ms CreateObjectMapping: 0.357400 ms MarkObjects: 56.264600 ms  DeleteObjects: 69.383500 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Serialization during ExitPlayMode: 23.37 ms / 577.8 KB (read 21.61 ms / 577.8 KB, write 1.75 ms / 0.0 KB)
+SpriteAtlasPacking completed in 0.008668 sec
+Entering Playmode with code reload disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.267 ms
+	Integration:            6.093 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.031 ms
+	Total Operation Time:   7.395 ms
+Serialization during EnterPlayMode: 4.80 ms / 125.6 KB (read 0.87 ms / 14.6 KB, write 3.92 ms / 110.9 KB)
+Unloading 5 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.127 ms
+	Integration:            11.374 ms
+	Integration of assets:  0.007 ms
+	Thread Wait Time:       0.046 ms
+	Total Operation Time:   13.554 ms
+Unloading 2 unused Assets / (0.5 MB). Loaded Objects now: 8486.
+Memory consumption went from 394.9 MB to 394.4 MB.
+Total: 54.341800 ms (FindLiveObjects: 2.497900 ms CreateObjectMapping: 0.563500 ms MarkObjects: 50.740400 ms  DeleteObjects: 0.114100 ms)
+
+Serialization during ExitPlayMode: 5.40 ms / 577.8 KB (read 4.52 ms / 577.8 KB, write 0.89 ms / 0.0 KB)
+[Licensing::Client] Successfully resolved entitlement details
+Scanning for USB devices : 3.776ms
+Scanning for USB devices : 2.445ms
 [ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+AssetDatabase: script compilation time: 0.011321s
 [Licensing::Client] Successfully resolved entitlement details
 Starting: C:\Program Files\Unity 7000.0.0a22\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting
 ExitCode: 0 Duration: 10s
 [BUSY       6s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
-[1086/1090  7s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[1086/1090  8s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
 Assets\02_Scripts\Scene\SceneTransition.cs(6,14): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: anim.
 
 Assets\02_Scripts\Scene\SceneTransition.cs(8,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
@@ -976,9 +1217,9 @@ Assets\02_Scripts\UI\Buttons\ButtonController.cs(10,29): warning UAL0013: A type
 
 Assets\02_Scripts\UI\Buttons\ButtonController.cs(11,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
 [1087/1090  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
-12/12/2026 15:23:55 ILPP: Loading assembly Library\Bee\artifacts\1900b0aE.dag\Assembly-CSharp.dll
+12/12/2026 16:34:45 ILPP: Loading assembly Library\Bee\artifacts\1900b0aE.dag\Assembly-CSharp.dll
 
-12/12/2026 15:23:55 ILPP: Running postprocessor Unity.Jobs.CodeGen.JobsILPostProcessor
+12/12/2026 16:34:45 ILPP: Running postprocessor Unity.Jobs.CodeGen.JobsILPostProcessor
 
 Loading assembly C:\Program Files\Unity 7000.0.0a22\Editor\Data\PlaybackEngines\WindowsStandaloneSupport\Tools\UnityEngine.ManagedKernelModule.dll
 
@@ -988,14 +1229,14 @@ Loading assembly C:\Program Files\Unity 7000.0.0a22\Editor\Data\DotNetSdk\packs\
 
 Loading assembly C:\Program Files\Unity 7000.0.0a22\Editor\Data\DotNetSdk\packs\Microsoft.NETCore.App.Ref\10.0.11\ref\net10.0\System.Collections.dll
 
-12/12/2026 15:23:55 ILPP: Finished postprocessor Unity.Jobs.CodeGen.JobsILPostProcessor
+12/12/2026 16:34:45 ILPP: Finished postprocessor Unity.Jobs.CodeGen.JobsILPostProcessor
 
-12/12/2026 15:23:55 ILPP: Skipping postprocessor zzzUnity.Burst.CodeGen.BurstILPostProcessor for Assembly-CSharp (filter opted out)
+12/12/2026 16:34:45 ILPP: Skipping postprocessor zzzUnity.Burst.CodeGen.BurstILPostProcessor for Assembly-CSharp (filter opted out)
 
-12/12/2026 15:23:55 ILPP: Finished assembly Library\Bee\artifacts\1900b0aE.dag\Assembly-CSharp.dll
+12/12/2026 16:34:45 ILPP: Finished assembly Library\Bee\artifacts\1900b0aE.dag\Assembly-CSharp.dll
 [1088/1090  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
 [1089/1090  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
-*** Tundra build success (10.26 seconds), 4 items updated, 1090 evaluated
+*** Tundra build success (10.64 seconds), 4 items updated, 1090 evaluated
 Assets\02_Scripts\Scene\SceneTransition.cs(6,14): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: anim.
 Assets\02_Scripts\Scene\SceneTransition.cs(8,29): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
 Assets\02_Scripts\Scene\MusicClass.cs(6,14): warning UAL0010: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial. Static members: currentMusic.
@@ -1005,7 +1246,7 @@ Assets\02_Scripts\UI\Buttons\ButtonController.cs(10,29): warning UAL0013: A type
 Assets\02_Scripts\UI\Buttons\ButtonController.cs(11,31): warning UAL0013: A type with static fields, automatic properties or events must have a Unity.Scripting.LifecycleManagement.AutoStaticsCleanup or NoAutoStaticsCleanup attribute. AutoStaticsCleanup additionally requires the type and all its containing types to be declared partial.
 Reloading assemblies after forced synchronous recompile.
 Total cache size 108800415
-Total cache size after purge 108800415, took 00:00:00.3978625
+Total cache size after purge 108800415, took 00:00:00.3955950
 Begin MonoManager ReloadAssembly
 Mapped read summary: 2 layouts (2 mapped), 3 mapped reads, 0 fallback reads; reads per mapped layout: 1: 1, 2-9: 1, 10-99: 0, 100+: 0
 Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
@@ -1018,7 +1259,7 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
-Refreshing native plugins compatible for Editor in 6.64 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 6.84 ms, found 3 plugins.
 OnRenderImage was found on LolaRetroEffect
 This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
@@ -1037,7 +1278,7 @@ Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
 
 [C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
 
-TypeManager.Initialize took: 132ms
+TypeManager.Initialize took: 93ms
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 Missing types referenced from component UniversalRenderPipelineGlobalSettings on game object UniversalRenderPipelineGlobalSettings:
@@ -1097,246 +1338,195 @@ Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
 (Filename: ./Library/PackageCache/com.unity.collab-proxy@a8ed216c148f/Editor/UVCSPlugin.cs Line: 161)
 
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 7237ms
-	BeginReloadAssembly (2790ms)
-		DisableScriptedObjects (568ms)
-	RebuildNativeTypeToScriptingClass (51ms)
-	initialDomainReloadingComplete (349ms)
-	LoadAllAssembliesAndSetupDomain (768ms)
-		LoadAssemblies (482ms)
-		TypeCache.Refresh (53ms)
-			TypeCache.ScanAssembly (3ms)
-		AnalyzeDomain (652ms)
-			BuildScriptInfoCaches (626ms)
+Code Reload Profiling: 7268ms
+	BeginReloadAssembly (3544ms)
+		DisableScriptedObjects (607ms)
+	RebuildNativeTypeToScriptingClass (37ms)
+	initialDomainReloadingComplete (164ms)
+	LoadAllAssembliesAndSetupDomain (676ms)
+		LoadAssemblies (441ms)
+		TypeCache.Refresh (59ms)
+			TypeCache.ScanAssembly (10ms)
+		AnalyzeDomain (589ms)
+			BuildScriptInfoCaches (554ms)
 			ResolveRequiredComponents (3ms)
-	FinalizeReload (3278ms)
+	FinalizeReload (2846ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (6ms)
-			SetLoadedEditorAssemblies (17ms)
-			BeforeProcessingInitializeOnLoad (105ms)
-			ProcessInitializeOnLoadAttributes (235ms)
-			ProcessInitializeOnLoadMethodAttributes (39ms)
-			AfterProcessingInitializeOnLoad (11ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (19ms)
+			BeforeProcessingInitializeOnLoad (95ms)
+			ProcessInitializeOnLoadAttributes (237ms)
+			ProcessInitializeOnLoadMethodAttributes (42ms)
+			AfterProcessingInitializeOnLoad (10ms)
 			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (796ms)
-	Serialization: 562ms
-		Read: 329ms, 2089728 bytes
-		Write: 233ms, 2192224 bytes
-Refreshing native plugins compatible for Editor in 2.19 ms, found 3 plugins.
-Serialization during DomainReload: 562.34 ms / 4181.6 KB (read 329.02 ms / 2040.8 KB, write 233.32 ms / 2140.8 KB)
+		AwakeInstancesAfterBackupRestoration (573ms)
+	Serialization: 589ms
+		Read: 366ms, 2129864 bytes
+		Write: 223ms, 2300424 bytes
+Refreshing native plugins compatible for Editor in 4.22 ms, found 3 plugins.
+Serialization during DomainReload: 589.70 ms / 4326.5 KB (read 366.23 ms / 2079.9 KB, write 223.47 ms / 2246.5 KB)
 
-Asset Pipeline Refresh (id=f8a63ec218c50b041addf579e34c0124): Total: 20.085 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=2a2841f94f13c154e9287ec5d5e02b94): Total: 20.105 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=4677 ms
-		Asset DB Callback time: managed=248 ms, native=41 ms
-		Scripting: code reloads=1, code reload time=4151 ms, compile time=10966 ms, other=0 ms
-		Serialization: total=592.550 ms / 4247.9 KB (read=329.022 ms / 2040.8 KB, write=263.527 ms / 2207.1 KB)
+		Asset DB Process Time: managed=0 ms, native=4142 ms
+		Asset DB Callback time: managed=42 ms, native=20 ms
+		Scripting: code reloads=1, code reload time=4612 ms, compile time=11285 ms, other=0 ms
+		Serialization: total=614.346 ms / 4393.1 KB (read=366.232 ms / 2079.9 KB, write=248.114 ms / 2313.1 KB)
 		Project Asset Count: scripts=1455, non-scripts=4243
 		Asset File Changes: new=0, changed=1, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokeCustomDependenciesCallbacks: 1.696ms
-	InvokePackagesCallback: 9.698ms
-	ApplyChangesToAssetFolders: 2.826ms
-	Scan: 94.936ms
-	Collect global state as custom dependencies: 18.921ms
-	OnSourceAssetsModified: 28.450ms
-	CategorizeScriptCompilationAssets: 1.809ms
-	ProcessAssetsWithTransientArtifactChanges: 29.341ms
-	CategorizeAssets: 828.639ms
-	CompileScripts: 10965.794ms
-	ImportOutOfDateAssets: 3362.472ms (3347.640ms without children)
-		CollectScriptTypesHashes: 63.340ms
-		ReloadNativeAssets: 6.665ms
-		UnloadImportedAssets: 2.123ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.767ms
-		ImportSchedulerStart: 4.118ms
-	PostProcessAllAssets: 244.124ms
-		PostProcessCallbackCreateDeferredMaterials 0.619ms
-		VCAutoAddAssetPostprocess 0.498ms
-		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.382ms
-		XRBuildSystem.XRAssetImported 0.373ms
-		PostprocessAssetsUpdateCachedIcon 0.243ms
-		UnityScenesPostprocess 0.159ms
-		MonoPostProcessAllAssets: 238.961ms
-			AssetPostprocessor.OnPostprocessAllAssets 205.969ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 10.811ms
-			SyncVS.PostprocessSyncProject 3.443ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 2.357ms
-			AssetProcessor.OnPostprocessAllAssets 1.625ms
-			AssetChangedListener.OnPostprocessAllAssets 1.617ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.060ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.910ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.531ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.524ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.455ms
-			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.356ms
-			Postprocessor.OnPostprocessAllAssets 0.278ms
-			TMP_SettingsPostProcessor.OnPostprocessAllAssets 0.270ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.259ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.234ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.220ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.125ms
-			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.089ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.068ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.068ms
-	PostAssetChangesProfiler: 10.028ms
-	GatherAllCurrentPrimaryImportResultRevisions: 3.320ms
-	PersistCurrentRevisions: 0.231ms
-	GenerateScriptTypeHashes: 48.036ms
-	GenerateScriptTypeSerializationHashes: 83.112ms
-	Untracked: 4353.234ms
+	InvokeCustomDependenciesCallbacks: 1.181ms
+	InvokePackagesCallback: 7.827ms
+	ApplyChangesToAssetFolders: 4.114ms
+	Scan: 69.907ms
+	Collect global state as custom dependencies: 15.922ms
+	OnSourceAssetsModified: 7.491ms
+	CategorizeScriptCompilationAssets: 1.146ms
+	ProcessAssetsWithTransientArtifactChanges: 17.693ms
+	CategorizeAssets: 729.509ms
+	CompileScripts: 11284.783ms
+	ImportOutOfDateAssets: 2899.314ms (2875.599ms without children)
+		CollectScriptTypesHashes: 62.263ms
+		ReloadNativeAssets: 7.348ms
+		UnloadImportedAssets: 6.558ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.216ms
+		ImportSchedulerStart: 7.199ms
+	PostProcessAllAssets: 42.604ms
+		XRBuildSystem.XRAssetImported 0.912ms
+		PostProcessCallbackCreateDeferredMaterials 0.891ms
+		VCAutoAddAssetPostprocess 0.551ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.226ms
+		PostprocessAssetsUpdateCachedIcon 0.195ms
+		WindowTitlePostprocess 0.187ms
+		Canvas.OnAllAssetImport 0.163ms
+		ObjectImages.AssetImported 0.087ms
+		MonoPostProcessAllAssets: 36.528ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 14.807ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 5.046ms
+			SyncVS.PostprocessSyncProject 4.228ms
+			AssetPostprocessor.OnPostprocessAllAssets 1.157ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.665ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.620ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.506ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.379ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.369ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.364ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.230ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.178ms
+			AssetChangedListener.OnPostprocessAllAssets 0.144ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.117ms
+			TMP_SettingsPostProcessor.OnPostprocessAllAssets 0.063ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.055ms
+	PostAssetChangesProfiler: 6.087ms
+	GatherAllCurrentPrimaryImportResultRevisions: 8.136ms
+	UnloadStreamsBegin: 1.022ms
+	PersistCurrentRevisions: 0.321ms
+	GenerateScriptTypeHashes: 50.017ms
+	GenerateScriptTypeSerializationHashes: 94.305ms
+	Untracked: 4879.937ms
 
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully resolved entitlement details
-Starting new worker id: 0 with log in C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting/Logs/AssetImportWorkerHW0.log
-Starting new worker id: 1 with log in C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting/Logs/AssetImportWorkerHW1.log
-Worker ready: AssetImportWorkerHW0 0
-SpriteAtlasPacking completed in 0.130942 sec
-Entering Playmode with code reload disabled.
-If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            8.430 ms
-	Integration:            240.212 ms
-	Integration of assets:  0.221 ms
-	Thread Wait Time:       -0.200 ms
-	Total Operation Time:   248.663 ms
-Serialization during EnterPlayMode: 79.65 ms / 116.1 KB (read 4.87 ms / 10.1 KB, write 74.78 ms / 106.0 KB)
-Worker ready: AssetImportWorkerHW1 1
-[Worker0] Imported GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovement.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '48c07c399dec3f418e1e2dc1fe002697') in 0.4901197 seconds
-Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
-Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            10.511 ms
-	Integration:            8.299 ms
-	Integration of assets:  0.013 ms
-	Thread Wait Time:       0.008 ms
-	Total Operation Time:   18.830 ms
-Unloading 14 unused Assets / (9.1 KB). Loaded Objects now: 8209.
-Memory consumption went from 371.4 MB to 371.4 MB.
-Total: 383.833300 ms (FindLiveObjects: 4.956600 ms CreateObjectMapping: 0.594100 ms MarkObjects: 375.367400 ms  DeleteObjects: 2.632600 ms)
-
-[Licensing::Client] Successfully resolved entitlement details
-Serialization during ExitPlayMode: 55.97 ms / 572.1 KB (read 54.05 ms / 572.1 KB, write 1.92 ms / 0.0 KB)
-Asset Pipeline Refresh (id=878a3c2d446ab1243919c24305d4308e): Total: 0.134 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker0] Imported GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovement.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: '240b8b0d8a7a605d253567032979223b') in 0.0978576 seconds
+Asset Pipeline Refresh (id=f8dfc1bcc6c543143900c2f6917f9f0a): Total: 0.043 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=56c44586b40d07644ac3c66b56d846c1): Total: 0.017 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'a3cac8f5df9ede0c7cca54b9a2a5d369') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f35723dab111f72b1c7e3d0722ab7af8 DependenciesID=76b0bbeae2c8bbfd4790822ec57f51b2 StaticDependenciesID=ce35400bbe344686e1687af111b2b072 
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'a3cac8f5df9ede0c7cca54b9a2a5d369') in 0.088 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f35723dab111f72b1c7e3d0722ab7af8 DependenciesID=76b0bbeae2c8bbfd4790822ec57f51b2 StaticDependenciesID=ce35400bbe344686e1687af111b2b072 
 Importing 'GUID: 971a9b138be14456181405017f178111 - Path: Assets/07_Shaders/Lola Retro/Console.renderTexture' with importer (NativeFormatImporter)
 UDMSerializedFileBridge: default-value fill is enabled (UDMBRIDGE_NO_DEFAULT_VALUES=<unset>)
-Imported 'GUID: 971a9b138be14456181405017f178111' -> (Import Result ID: '243e7d554a571e511fe2d799b484cd35') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef7d0832d403f0e134da50eb984dcf35 DependenciesID=da60ddf84ba7aee606f254e86001d486 StaticDependenciesID=6a7966155b5cae6a4b7031a2cc2ebfb7 
-Refreshing native plugins compatible for Editor in 2.19 ms, found 3 plugins.
+Imported 'GUID: 971a9b138be14456181405017f178111' -> (Import Result ID: '243e7d554a571e511fe2d799b484cd35') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef7d0832d403f0e134da50eb984dcf35 DependenciesID=da60ddf84ba7aee606f254e86001d486 StaticDependenciesID=6a7966155b5cae6a4b7031a2cc2ebfb7 
+Refreshing native plugins compatible for Editor in 10.17 ms, found 3 plugins.
 
-Asset Pipeline Refresh (id=53087c5b4eb441449bf7700da0ac13a5): Total: 0.583 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2e6c75972a9175a468fa71df1fd0672b): Total: 0.509 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=2 (actual=2, local cache=0, cache server=0)
-		Asset DB Process Time: managed=4 ms, native=366 ms
-		Asset DB Callback time: managed=82 ms, native=129 ms
+		Asset DB Process Time: managed=13 ms, native=276 ms
+		Asset DB Callback time: managed=190 ms, native=27 ms
 		Scripting: code reloads=0, code reload time=0 ms, compile time=0 ms, other=0 ms
-		Serialization: total=10.858 ms / 66.8 KB (read=0.907 ms / 0.8 KB, write=9.951 ms / 66.0 KB)
+		Serialization: total=25.320 ms / 67.0 KB (read=1.679 ms / 0.8 KB, write=23.641 ms / 66.3 KB)
 		Project Asset Count: scripts=1455, non-scripts=4243
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 5
-	ApplyChangesToAssetFolders: 0.103ms
-	Scan: 266.270ms
-	Collect global state as custom dependencies: 0.076ms
-	ProcessAssetsWithTransientArtifactChanges: 3.587ms
-	CategorizeAssets: 11.209ms
-	ImportOutOfDateAssets: 39.444ms (0.341ms without children)
-		ImportManagerImport: 35.357ms (3.564ms without children)
-			UpdateCategorizedAssets: 0.062ms
-		ReloadNativeAssets: 0.076ms
-		UnloadImportedAssets: 0.200ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.074ms
-		ImportSchedulerStart: 2.379ms
-	PostProcessAllAssets: 209.398ms
-		XRBuildSystem.XRAssetImported 124.167ms
-		VCAutoAddAssetPostprocess 0.444ms
-		PostProcessCallbackCreateDeferredMaterials 0.236ms
-		MonoPostProcessAllAssets: 82.991ms
-			SyncVS.PostprocessSyncProject 47.110ms
-			AssetPostprocessor.OnPostprocessAllAssets 16.698ms
-			AssetChangedListener.OnPostprocessAllAssets 1.629ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.490ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.984ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.772ms
-			ConfigAssetsTracker.OnPostprocessAllAssets 0.759ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.745ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.551ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.476ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.475ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.412ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 0.401ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 0.329ms
-			MaterialPostprocessor.OnPostprocessAllAssets 0.315ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.313ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 0.302ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.301ms
-			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.297ms
-			PostProcessor.OnPostprocessAllAssets 0.292ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.278ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.271ms
-			TMP_SettingsPostProcessor.OnPostprocessAllAssets 0.266ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.263ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.258ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.249ms
-			UniversalRenderPipelineAssetPostprocessor.OnPostprocessAllAssets 0.244ms
-			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.235ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.230ms
-			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 0.230ms
-			PhysicsAreaSpritePostprocessor.OnPostprocessAllAssets 0.225ms
-			ThemePostprocessor.OnPostprocessAllAssets 0.222ms
-			SamplePostprocessor.OnPostprocessAllAssets 0.217ms
-			PSDImportPostProcessor.OnPostprocessAllAssets 0.215ms
-			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.213ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.207ms
-			SpritePostProcess.OnPostprocessAllAssets 0.205ms
-			AssetProcessor.OnPostprocessAllAssets 0.204ms
-			Postprocessor.OnPostprocessAllAssets 0.202ms
-			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.196ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.195ms
-			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.190ms
-			AssetEvents.OnPostprocessAllAssets 0.189ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.189ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.188ms
-			AssetReloadNotifier.OnPostprocessAllAssets 0.183ms
-			AudioContainerPostProcessor.OnPostprocessAllAssets 0.181ms
-			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.161ms
-	PostAssetChangesProfiler: 3.041ms
-	GatherAllCurrentPrimaryImportResultRevisions: 1.473ms
-	PersistCurrentRevisions: 0.304ms
-	UnloadStreamsEnd: 0.080ms
-	Untracked: 48.146ms
+	ApplyChangesToAssetFolders: 1.274ms
+	Scan: 67.216ms
+	Collect global state as custom dependencies: 0.072ms
+	ProcessAssetsWithTransientArtifactChanges: 2.489ms
+	CategorizeAssets: 16.458ms
+	ImportOutOfDateAssets: 138.075ms (0.880ms without children)
+		ImportManagerImport: 129.507ms (12.050ms without children)
+			UpdateCategorizedAssets: 0.085ms
+		ReloadNativeAssets: 0.173ms
+		UnloadImportedAssets: 0.280ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.156ms
+		ImportSchedulerStart: 6.044ms
+	PostProcessAllAssets: 200.265ms
+		XRBuildSystem.XRAssetImported 4.856ms
+		ObjectImages.AssetImported 0.520ms
+		VCAutoAddAssetPostprocess 0.381ms
+		PostprocessAssetsUpdateCachedIcon 0.258ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.249ms
+		PostProcessCallbackCreateDeferredMaterials 0.239ms
+		MonoPostProcessAllAssets: 190.404ms
+			AssetPostprocessor.OnPostprocessAllAssets 69.345ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 35.875ms
+			SyncVS.PostprocessSyncProject 15.706ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 9.761ms
+			AssetChangedListener.OnPostprocessAllAssets 8.944ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 4.198ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 2.461ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 2.017ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 1.905ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 1.819ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.695ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.659ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.651ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.454ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1.423ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.419ms
+			PhysicsAreaSpritePostprocessor.OnPostprocessAllAssets 1.385ms
+			AssetProcessor.OnPostprocessAllAssets 1.263ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.207ms
+			PostProcessor.OnPostprocessAllAssets 1.181ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 1.163ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.052ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 1.012ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.993ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.990ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.852ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.848ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.801ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.768ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.746ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.725ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.684ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.668ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.632ms
+			TMP_SettingsPostProcessor.OnPostprocessAllAssets 0.624ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.611ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.590ms
+			UniversalRenderPipelineAssetPostprocessor.OnPostprocessAllAssets 0.526ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 0.519ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.508ms
+			Postprocessor.OnPostprocessAllAssets 0.432ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.375ms
+			AssetEvents.OnPostprocessAllAssets 0.319ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.300ms
+			SpritePostProcess.OnPostprocessAllAssets 0.251ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.247ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.243ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.226ms
+	PostAssetChangesProfiler: 17.651ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.447ms
+	PersistCurrentRevisions: 0.260ms
+	UnloadStreamsEnd: 0.067ms
+	Untracked: 64.363ms
 
-Importing 'GUID: 971a9b138be14456181405017f178111 - Path: Assets/07_Shaders/Lola Retro/Console.renderTexture' with importer (NativeFormatImporter)
-Imported 'GUID: 971a9b138be14456181405017f178111' -> (Import Result ID: '243e7d554a571e511fe2d799b484cd35') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef7d0832d403f0e134da50eb984dcf35 DependenciesID=da60ddf84ba7aee606f254e86001d486 StaticDependenciesID=6a7966155b5cae6a4b7031a2cc2ebfb7 
-Asset Pipeline Refresh (id=1836fc72c8ea1b74cab8f2105b060851): Total: 0.040 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
-MonoPathRemapper: Attempts to remap: 70130; Successful remaps: 47754
-Serialized file version minimum: 0, current 28
-[LAYOUT] About to save layout C:\Users\LukaZimmermannBilić\Documents\Programming\unity_games\idiots_fighting_repository\idiots fighting\UserSettings\Layouts\default-7000.dwlt
-[LAYOUT] About to save layout C:/Users/LukaZimmermannBilić/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-7000.dwlt
-Input System module state changed to: ShutdownInProgress.
-Input Polling Thread exited.
-Input System module state changed to: Shutdown.
-[Physics::Module] Cleanup current backend.
-[Physics::Module] Id: 0xf2b8ea05
-[Licensing::IpcConnector] LicenseClient-LukaZimmermannBilić-notifications channel disconnected successfully.
-[Licensing::IpcConnector] LicenseClient-LukaZimmermannBilić channel disconnected successfully.
-Worker process still running after shutdown timeout - Worker ID: 0, Name: AssetImportWorkerHW0
-Worker process still running after shutdown timeout - Worker ID: 1, Name: AssetImportWorkerHW1
-Waited for 2 workers to exit gracefully, force killed 2 workers
-Lingering sessions upon destruction of worker manager
-Shut down UDS service system complete
-Unity Data Store service shutdown timeout
-Unity Data Store service was successfully shut down
-UDS shutting down local client system
-AcceleratorClientConnectionCallback - disconnected - :0
-Cleanup CoreCLR
-CodeReloadManager destroyed
-VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
-Checking for leaked weakptr:
-  Found no leaked weakptrs.
-Mapped read summary: 15 layouts (15 mapped), 23 mapped reads, 0 fallback reads; reads per mapped layout: 1: 13, 2-9: 2, 10-99: 0, 100+: 0
-[Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797089170391,"processId":12580,"allocatedMemory":24106842,"memoryLabels":[{"Default":345588},{"Permanent":15588},{"NewDelete":119953},{"Thread":4197888},{"Manager":2872533},{"VertexData":8},{"Geometry":824},{"Shader":105054},{"Material":132},{"TextureCache":23864},{"GfxDevice":64077},{"Animation":3480},{"Audio":88},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":1083448},{"Input":51488},{"JobScheduler":272},{"TextLib":11414},{"Mono":48},{"MonoCode":336},{"ScriptingNativeRuntime":155024},{"BaseObject":69712},{"Resource":1276},{"Renderer":128096},{"Transform":4781},{"File":7681},{"Network":848},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":927302},{"StaticString":3808},{"Utility":2706234},{"Curl":48},{"PoolAlloc":3640},{"AI":80},{"TypeTree":569138},{"ScriptManager":1067},{"CodeReload":472},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":624},{"Director":8280},{"CloudService":8000},{"WebRequest":9572},{"VR":53826},{"SceneManager":640},{"Video":208},{"LazyScriptCache":32},{"Tilemap":320},{"NativeArray":10568},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":612},{"UIElements":72},{"CoreStats":15704},{"Identifiers":7776},{"EntityIdStore":33088},{"Gui":766552},{"EditorUtility":162852},{"VersionControl":8},{"Undo":939},{"AssetDatabase":8908642},{"AssetImporter":40},{"EditorGi":232},{"UnityConnect":39661},{"Upm":1988},{"UpmDiagnostics":8},{"AssetPackage":120},{"AssetCompliance":160},{"DrivenProperties":72},{"HubClient":9280},{"LocalIPC":197082},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3481},{"Windowing":456},{"Licensing":12999},{"AssetReference":32},{"IPCStream":16348}]}
+Importing 'GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity' with importer (DefaultImporter)
+Imported 'GUID: a9c676dd2a0cc064dac2273c0d15ca33' -> (Import Result ID: '839d1684cb32760bdcd8c52ba76c17ce') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=264ad089627415f445acc7b4161dd2d3 DependenciesID=3f72859f596a9d55ecd3b5aff954e2f7 StaticDependenciesID=0db01baa17b0337a438af8f992813571 
+Refreshing native plugins compatible for Editor in 2.00 ms, found 3 plugins.
+Asset Pipeline Refresh (id=b20e7a5453681c34db65c71057bcd61d): Total: 0.179 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'fcb50ab9f16a66909a8acedd1dc94fda') in 0.1369598 seconds

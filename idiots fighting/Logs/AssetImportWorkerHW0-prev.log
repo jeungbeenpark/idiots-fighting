@@ -3,7 +3,7 @@ OS: 'Windows 11  (10.0.26200) Education' Language: 'en' Physical Memory: 7987 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-12T14:54:41Z
+Date: 2026-12-12T15:24:07Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity 7000.0.0a22\Editor\Unity.exe
@@ -17,9 +17,9 @@ C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-57117
+62973
 -parentPid
-12656
+12580
 -analyticsCloudUserId
 9072492476036
 -analyticsCloudProjectId
@@ -36,7 +36,7 @@ ra1moKSG0gTfqGNHd/Ydouoj3XQ=
 LicenseClient-LukaZimmermannBilić
 -noDiagnosticSwitchPersistentStore
 -coreBusinessMetricsProcessGuid
-3e9d6ef21b69c9a4d8106a66b5ad1f98
+4eb1eec1d8be0cd4fb49318d07975925
 -job-worker-count
 1
 -background-job-worker-count
@@ -86,12 +86,12 @@ C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [17444]  Target information:
+Player connection [2728]  Target information:
 
-Player connection [17444]  * "[IP] 192.168.178.118 [Port] 0 [ProcessId] 12768 [Flags] 130 [Guid] 2688286918 [EditorId] 2688286918 [Version] 1048832 [Id] WindowsEditor(7,S-1201030BE2N00) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [2728]  * "[IP] 192.168.178.118 [Port] 0 [ProcessId] 9856 [Flags] 130 [Guid] 2800139029 [EditorId] 2800139029 [Version] 1048832 [Id] WindowsEditor(7,S-1201030BE2N00) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [17444] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [17444] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [2728] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [2728] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 1
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -100,13 +100,13 @@ Library Redirect Path: Library/
 Initialising UDS system complete:
   - System type: Client
   - Resource namespace: 7ce3ef6a525c91e28262253d419d462c
-  - Shared memory size: 673185792
+  - Shared memory size: 336592896
   - Command buffer id: 1052584
   - Command buffer size: 8192
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
-Refreshing native plugins compatible for Editor in 14.49 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 12.25 ms, found 3 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -327,26 +327,26 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.BurstModu
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TypeRegistryModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ScriptingModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Scripting'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Diagnostics.TraceSource'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Diagnostics.TraceSource'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.TypeConverter'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Http'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Http'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Primitives'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Diagnostics.TraceSource'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Diagnostics.TraceSource'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.TypeConverter'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
 Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
@@ -365,8 +365,8 @@ Loaded Assemblies : Dependency graph REUSED
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 2
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity 7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.750531 seconds.
-TypeManager.Initialize took: 654ms
+Registered in 0.003454 seconds.
+TypeManager.Initialize took: 159ms
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -374,17 +374,17 @@ Package Manager log level set to [2]
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 [Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić" at "2026-12-12T14:56:20.6778373Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić" at "2026-12-12T15:24:15.898198Z"
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 9748, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              62506ed31d7646b685127b9202bd813f
+  Session Id:              47fddc45a0c7442b8186a703ea36a6d5
   Correlation Id:          2e93eaf00ddea6b6d74e850299271584
-  External correlation Id: 8249641613989731024
+  External correlation Id: 4156748708530308074
   Machine Id:              ra1moKSG0gTfqGNHd/Ydouoj3XQ=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-LukaZimmermannBilić" (connect: 0.00s, validation: 0.00s, handshake: 0.87s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić-notifications" at "2026-12-12T14:56:21.5518306Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-LukaZimmermannBilić" (connect: 0.00s, validation: 0.00s, handshake: 0.12s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić-notifications" at "2026-12-12T15:24:16.0255705Z"
 [Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -393,29 +393,29 @@ ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
   Type: Assigned
   Expiration: Unlimited
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 95352ms
-	BeginReloadAssembly (43656ms)
-		CreateAndSetChildDomain (14ms)
-	RebuildNativeTypeToScriptingClass (71ms)
-	initialDomainReloadingComplete (30769ms)
-	LoadAllAssembliesAndSetupDomain (321ms)
-		LoadAssemblies (20753ms)
-		RebuildTransferFunctionScriptingTraits (14ms)
-		TypeCache.Refresh (18298ms)
-			TypeCache.ScanAssembly (16636ms)
-		AnalyzeDomain (10ms)
-			BuildScriptInfoCaches (8ms)
-	FinalizeReload (20536ms)
+Code Reload Profiling: 7189ms
+	BeginReloadAssembly (3483ms)
+		CreateAndSetChildDomain (4ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (130ms)
+	LoadAllAssembliesAndSetupDomain (114ms)
+		LoadAssemblies (155ms)
+		RebuildTransferFunctionScriptingTraits (12ms)
+		TypeCache.Refresh (2271ms)
+			TypeCache.ScanAssembly (1826ms)
+		AnalyzeDomain (4ms)
+			BuildScriptInfoCaches (3ms)
+	FinalizeReload (3448ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (4ms)
-			SetLoadedEditorAssemblies (26ms)
-			BeforeProcessingInitializeOnLoad (1849ms)
-			ProcessInitializeOnLoadAttributes (691ms)
-			ProcessInitializeOnLoadMethodAttributes (10660ms)
-			EditorAssembliesLoaded (44ms)
-	Serialization: 736ms
-		Read: 729ms, 3614659 bytes
-		Write: 6ms, 0 bytes
+			InitializePlatformSupportModulesInManaged (6ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (227ms)
+			ProcessInitializeOnLoadAttributes (188ms)
+			ProcessInitializeOnLoadMethodAttributes (1517ms)
+			EditorAssembliesLoaded (15ms)
+	Serialization: 224ms
+		Read: 221ms, 3614659 bytes
+		Write: 2ms, 0 bytes
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 ========================================================================
@@ -615,18 +615,18 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UI'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UI'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Linq.Expressions'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Linq.Expressions'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.Specialized'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.Specialized'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Runtime.Serialization.Formatters'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Runtime.Serialization.Formatters'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
 Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
@@ -648,8 +648,7 @@ This message has been deprecated now that the Built-In Render Pipeline is remove
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 62.81 ms, found 3 plugins.
-1 assembly load context(s) were not unloaded after a code reload. Objects that keep them alive can cause errors such as 'X cannot be cast to X'. Start the Editor with -enable-alc-leak-detection to report what keeps them alive.
+Refreshing native plugins compatible for Editor in 5.57 ms, found 3 plugins.
 OnRenderImage was found on LolaRetroEffect
 This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
@@ -668,7 +667,8 @@ Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
 
 [C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
 
-TypeManager.Initialize took: 141ms
+TypeManager.Initialize took: 76ms
+1 assembly load context(s) were not unloaded after a code reload. Objects that keep them alive can cause errors such as 'X cannot be cast to X'. Start the Editor with -enable-alc-leak-detection to report what keeps them alive.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -680,499 +680,54 @@ Missing types referenced from component UniversalRenderPipelineGlobalSettings on
 	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 30439ms
-	BeginReloadAssembly (21939ms)
-		DisableScriptedObjects (120ms)
-	RebuildNativeTypeToScriptingClass (40ms)
-	initialDomainReloadingComplete (505ms)
-	LoadAllAssembliesAndSetupDomain (641ms)
-		LoadAssemblies (16110ms)
-		TypeCache.Refresh (1555ms)
-			TypeCache.ScanAssembly (1530ms)
-		AnalyzeDomain (483ms)
-			BuildScriptInfoCaches (477ms)
+Code Reload Profiling: 9952ms
+	BeginReloadAssembly (3527ms)
+		DisableScriptedObjects (34ms)
+	RebuildNativeTypeToScriptingClass (21ms)
+	initialDomainReloadingComplete (981ms)
+	LoadAllAssembliesAndSetupDomain (297ms)
+		LoadAssemblies (484ms)
+		TypeCache.Refresh (1322ms)
+			TypeCache.ScanAssembly (1299ms)
+		AnalyzeDomain (224ms)
+			BuildScriptInfoCaches (219ms)
 			ResolveRequiredComponents (3ms)
-	FinalizeReload (7315ms)
+	FinalizeReload (5125ms)
 		SetupLoadedEditorAssemblies (0ms)
-			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (416ms)
-			ProcessInitializeOnLoadAttributes (1017ms)
-			ProcessInitializeOnLoadMethodAttributes (788ms)
-			AfterProcessingInitializeOnLoad (89ms)
-			EditorAssembliesLoaded (6ms)
-		AwakeInstancesAfterBackupRestoration (5ms)
-	Serialization: 2475ms
-		Read: 1780ms, 8032704 bytes
-		Write: 694ms, 148471 bytes
+			SetLoadedEditorAssemblies (14ms)
+			BeforeProcessingInitializeOnLoad (313ms)
+			ProcessInitializeOnLoadAttributes (1032ms)
+			ProcessInitializeOnLoadMethodAttributes (682ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (4ms)
+	Serialization: 1008ms
+		Read: 757ms, 8032704 bytes
+		Write: 250ms, 148471 bytes
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.13 seconds
-Refreshing native plugins compatible for Editor in 28.88 ms, found 3 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Refreshing native plugins compatible for Editor in 5.35 ms, found 3 plugins.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5852 unused Assets / (2.9 MB). Loaded Objects now: 6946.
-Memory consumption went from 211.2 MB to 208.3 MB.
-Total: 71.736600 ms (FindLiveObjects: 1.763500 ms CreateObjectMapping: 1.192500 ms MarkObjects: 64.288700 ms  DeleteObjects: 4.241500 ms)
+Unloading 5852 unused Assets / (5.3 MB). Loaded Objects now: 6946.
+Memory consumption went from 210.3 MB to 205.1 MB.
+Total: 121.766200 ms (FindLiveObjects: 2.750500 ms CreateObjectMapping: 1.491300 ms MarkObjects: 111.780900 ms  DeleteObjects: 5.207800 ms)
 
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-12T14:57:40.0340397Z
-  Time since last request: 185558.62382539999089 seconds.
-  importAddress: GUID: f2ff4eb7c8b3a7c45af5c93f803ba305 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7371.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f2ff4eb7c8b3a7c45af5c93f803ba305 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7371.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f2ff4eb7c8b3a7c45af5c93f803ba305' -> (Import Result ID: '7b8e6455bac2a5a84560ca033450b5a2') in 0.870 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4c79da92bb5b9cc189d0da237bffb87d DependenciesID=33e104d19d11827e096521b8c2a08e8a StaticDependenciesID=73af3dc59fb5d69ba3e6a6a926a72650 
+  Time of request: 2026-12-12T15:24:32.1317006Z
+  Time since last request: 187170.7214862999972 seconds.
+  importAddress: GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovement.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovement.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: d0c99e8344dbed0489b4883d230923d4' -> (Import Result ID: '48c07c399dec3f418e1e2dc1fe002697') in 0.434 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0701704793fa002aada46243e1708ef5 DependenciesID=5affd5d265faf30b7f26b1de1ef1d741 StaticDependenciesID=04124855cf739757fcbc273929c5d387 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
+Number of asset objects unloaded after import = 0
 ========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:41.0662724Z
-  Time since last request: 0.0656513 seconds.
-  importAddress: GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a9c676dd2a0cc064dac2273c0d15ca33' -> (Import Result ID: '853f3f79f6e69002ca1066e8af5b32d9') in 0.068 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f1ada5e42564fb8ca73914111c38140c DependenciesID=55ac2c8847559c28d79323fc0d9717f5 StaticDependenciesID=1ab877165b2132ef7bf4a2b1e779e910 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:41.2333673Z
-  Time since last request: 0.0091085 seconds.
-  importAddress: GUID: ce70a9c214654fb4ba238139dec53515 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7348.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: ce70a9c214654fb4ba238139dec53515 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7348.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: ce70a9c214654fb4ba238139dec53515' -> (Import Result ID: '17f16635f4f3846c736db146235db943') in 0.157 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b4a3f688a690d6e020eaf39ca03262eb DependenciesID=9dcb806d47b2042b6270fad585839c06 StaticDependenciesID=83c26bf230cdffa95070072004ebca35 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:41.5013263Z
-  Time since last request: 0.0443257 seconds.
-  importAddress: GUID: b9159e0496dcb7f48a16f0e1eaf548ed - Path: Assets/04_Textures/Fighters/Luka/IMG_7316.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b9159e0496dcb7f48a16f0e1eaf548ed - Path: Assets/04_Textures/Fighters/Luka/IMG_7316.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b9159e0496dcb7f48a16f0e1eaf548ed' -> (Import Result ID: '133747fe1043d786ff04b56c5378de80') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=81b37d0db3c795072e27314787e460d4 DependenciesID=1b1b3dab2fceceb35c439efb2087718a StaticDependenciesID=eacb6a46d93aad534721fb1c77fbedac 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:41.7649033Z
-  Time since last request: 0.0003382 seconds.
-  importAddress: GUID: d0bc3cbe51c483a4f82673d281f41cb3 - Path: Assets/04_Textures/Backdrops/hongkong.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d0bc3cbe51c483a4f82673d281f41cb3 - Path: Assets/04_Textures/Backdrops/hongkong.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d0bc3cbe51c483a4f82673d281f41cb3' -> (Import Result ID: '8652dabff1b904412489469a73d75980') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=722ca7502112661298462f5ac8a49ea3 DependenciesID=ebe71d172e04914408a4636888a3f5be StaticDependenciesID=9620d1d60f312c062940f3632fa4f534 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:41.8569474Z
-  Time since last request: 0.0015111 seconds.
-  importAddress: GUID: 3976acba9aee37c4b968eb7d5a088f5f - Path: Assets/04_Textures/Fighters/Luka/IMG_7312.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 3976acba9aee37c4b968eb7d5a088f5f - Path: Assets/04_Textures/Fighters/Luka/IMG_7312.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 3976acba9aee37c4b968eb7d5a088f5f' -> (Import Result ID: '178d2cb205601c66d609ce05096bb021') in 0.269 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=67914536a235b82b29e9cfffe00301ac DependenciesID=2004b79f46b418eaba6673e3442b4d67 StaticDependenciesID=b807a76c20f9b4c096c955ce71c362dc 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 26
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:42.2611463Z
-  Time since last request: 0.001641 seconds.
-  importAddress: GUID: a58fd3de51dbf6c4890675ddb1916228 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7369.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a58fd3de51dbf6c4890675ddb1916228 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7369.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a58fd3de51dbf6c4890675ddb1916228' -> (Import Result ID: '5b1501ed1ece67cbdf795918e91d90ab') in 0.081 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a9788f1708f7f90e7a23877d0fb4d5dd DependenciesID=63ce40135b1af9e51742048656891726 StaticDependenciesID=55d498a70b14150f49a3fd61890ae983 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:42.3741833Z
-  Time since last request: 0.0000365 seconds.
-  importAddress: GUID: 60c39cded06547d4283e1424fbdba929 - Path: Assets/04_Textures/Fighters/Luka/IMG_7321 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 60c39cded06547d4283e1424fbdba929 - Path: Assets/04_Textures/Fighters/Luka/IMG_7321 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 60c39cded06547d4283e1424fbdba929' -> (Import Result ID: 'abaf43e21a58504d6a8e20180d39c98d') in 0.079 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cead668338ff0795108a52a214293df3 DependenciesID=d28342dad93980b69bb1d1e2db713940 StaticDependenciesID=e63ba5fd62ef32da29a3fe89b08ef1e3 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:42.5297855Z
-  Time since last request: 0.0411377 seconds.
-  importAddress: GUID: 4da25a9ce10587f438323b8df6bf8f45 - Path: Assets/04_Textures/Backdrops/crowd.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4da25a9ce10587f438323b8df6bf8f45 - Path: Assets/04_Textures/Backdrops/crowd.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4da25a9ce10587f438323b8df6bf8f45' -> (Import Result ID: 'cd2031badda879bc1be14d0ea5f93045') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0808985c35c89619f78faff306169859 DependenciesID=63bccf22afdbf454e1d83f689892e039 StaticDependenciesID=a41ce523b0a4df39e61829840ad536b5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:42.6300117Z
-  Time since last request: 0.0030153 seconds.
-  importAddress: GUID: c8761a2e7d0a6694d933b09921856f4b - Path: Assets/04_Textures/Fighters/Jeung/IMG_7355.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c8761a2e7d0a6694d933b09921856f4b - Path: Assets/04_Textures/Fighters/Jeung/IMG_7355.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c8761a2e7d0a6694d933b09921856f4b' -> (Import Result ID: '8f947c1675ebfe4c688232b75ebf5405') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4f9d5018a7c46f0e77b695c077d7308c DependenciesID=ab673fd7da86b90d4b2987ab81c16efe StaticDependenciesID=086d13053ecbd5294e683fdec293bbf9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 25
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:42.7269636Z
-  Time since last request: 0.0017015 seconds.
-  importAddress: GUID: d2ad0e701cd7872429307634bf9b0c94 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7374.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d2ad0e701cd7872429307634bf9b0c94 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7374.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d2ad0e701cd7872429307634bf9b0c94' -> (Import Result ID: 'e9c7d7ade78219c43371c797e366f239') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bda9cfb76172cfdc3a7086480e37ba50 DependenciesID=cab80e6bdf25e779fc3df7b70b8c150f StaticDependenciesID=b02befcbbca3f0e9b8cd30baad622190 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:42.8093893Z
-  Time since last request: 0.0021411 seconds.
-  importAddress: GUID: 270551222b1519f4eae5c905fca69662 - Path: Assets/04_Textures/Fighters/Luka/IMG_7344.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 270551222b1519f4eae5c905fca69662 - Path: Assets/04_Textures/Fighters/Luka/IMG_7344.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 270551222b1519f4eae5c905fca69662' -> (Import Result ID: '0be71fc43d6c01daadb2e0c93ac5f261') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=249696892ad9b72b463fe0afc08800d7 DependenciesID=d7bb93c7663299e27b6147077c433c6b StaticDependenciesID=76ea9f4f0f977679af95951c963e1f03 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 38
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:42.9480131Z
-  Time since last request: 0.026249 seconds.
-  importAddress: GUID: 96d633699b3dec641b3acafab6958cba - Path: Assets/04_Textures/Fighters/Luka/IMG_7317.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 96d633699b3dec641b3acafab6958cba - Path: Assets/04_Textures/Fighters/Luka/IMG_7317.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 96d633699b3dec641b3acafab6958cba' -> (Import Result ID: '9e47808d27ce6976f878a5edb123e777') in 0.047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=265c78d3c06e1ee6290f665ffb7ac47f DependenciesID=b12535a5d1b40734ba898876dc518e30 StaticDependenciesID=f8c4fb431ddddfb188844c24ad5fd7d9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 16
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:43.0976244Z
-  Time since last request: 0.0018614 seconds.
-  importAddress: GUID: 9d19999b5a525a04999c43e857ad576f - Path: Assets/02_Scripts/Idiots/Jeung - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 9d19999b5a525a04999c43e857ad576f - Path: Assets/02_Scripts/Idiots/Jeung - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 9d19999b5a525a04999c43e857ad576f' -> (Import Result ID: 'e7ab153d6428ad9a7ba756488b5062f6') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1a9fa827f35f8858c735289ca26f5de2 DependenciesID=e58a32ea630dfed70bf6f3573067a19a StaticDependenciesID=031a9db059f41a0f731490e5258897ab 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:43.1644755Z
-  Time since last request: 0.0020749 seconds.
-  importAddress: GUID: 1335e0c7c0c1265499f79b598269240a - Path: Assets/04_Textures/Fighters/Luka/IMG_7329.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1335e0c7c0c1265499f79b598269240a - Path: Assets/04_Textures/Fighters/Luka/IMG_7329.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1335e0c7c0c1265499f79b598269240a' -> (Import Result ID: 'e032ae77368c7a8eff35f3422cc704ea') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f88def31aed28a059a70187539a5bd15 DependenciesID=6c7c71964495112713c0cb6836546220 StaticDependenciesID=dd6e343879adba4b9f4501880babea71 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 20
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:43.2666331Z
-  Time since last request: 0.0099563 seconds.
-  importAddress: GUID: abdb24de38c412e4e932e2d4e98b75be - Path: Assets/04_Textures/Fighters/Jeung/IMG_7398.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: abdb24de38c412e4e932e2d4e98b75be - Path: Assets/04_Textures/Fighters/Jeung/IMG_7398.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: abdb24de38c412e4e932e2d4e98b75be' -> (Import Result ID: 'aba43c2c6c6f0592b681703be295c226') in 0.119 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c6a4982265e82978e537c40e05c1a683 DependenciesID=4a27ba8772d16e15bf69a0af6695e244 StaticDependenciesID=df1545f519eeded192e5d8ea5ddba03a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 54
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:43.436876Z
-  Time since last request: 0.0015943 seconds.
-  importAddress: GUID: d5d847f3bdd03df4a8e0dd34bb87ab7d - Path: Assets/04_Textures/Sprites/grumobile.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d5d847f3bdd03df4a8e0dd34bb87ab7d - Path: Assets/04_Textures/Sprites/grumobile.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d5d847f3bdd03df4a8e0dd34bb87ab7d' -> (Import Result ID: 'd731e591320161c6e2097e474f195896') in 0.051 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0979c4d5e5c4652a8fe937a1579ef729 DependenciesID=c88d4cd6c438d768ffe5611a5f770e2f StaticDependenciesID=0af82c0718b18b9b009f65e6e5ff4b8f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:43.5406062Z
-  Time since last request: 0.0013025 seconds.
-  importAddress: GUID: 38f3b2c0df3d6334e97c4252e1553f96 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7370.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 38f3b2c0df3d6334e97c4252e1553f96 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7370.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 38f3b2c0df3d6334e97c4252e1553f96' -> (Import Result ID: '6851daf04a1f2a8d05e0701368ea3149') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=57faf0ac75bcbb4b4d275c1fffb234bc DependenciesID=2e78052813fdc191ec9de0c67f2ec684 StaticDependenciesID=5736c42fd8759b2b33aefdad8f3589e3 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:43.6135684Z
-  Time since last request: 0.0020756 seconds.
-  importAddress: GUID: 48cfc50ad8138eb4ba436825fe9f6085 - Path: Assets/04_Textures/Fighters/Luka/IMG_7330 3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 48cfc50ad8138eb4ba436825fe9f6085 - Path: Assets/04_Textures/Fighters/Luka/IMG_7330 3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 48cfc50ad8138eb4ba436825fe9f6085' -> (Import Result ID: '1e1d539f624217c1096e249fc2908e78') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad620344b45cb89c83a6029a8c83b8b9 DependenciesID=b9a11bfe44ce5e536127d28e8e9785c3 StaticDependenciesID=fabdb1e64ba16918afc6b5bcc33928a8 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:43.7408501Z
-  Time since last request: 0.0019306 seconds.
-  importAddress: GUID: 50d50d32c16ee52429c0ec455404cbb8 - Path: Assets/04_Textures/Fighters/Luka/IMG_7328.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 50d50d32c16ee52429c0ec455404cbb8 - Path: Assets/04_Textures/Fighters/Luka/IMG_7328.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 50d50d32c16ee52429c0ec455404cbb8' -> (Import Result ID: 'd1c00f9524b0e3e12ada42b4f5ab11ae') in 0.022 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cedd03e45bd7c11c80358ffe413afc98 DependenciesID=06864961c94e22da501e34f0efee1898 StaticDependenciesID=ed410831bb89d08cb285ac3237c92c17 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:43.8051198Z
-  Time since last request: 0.0012776 seconds.
-  importAddress: GUID: 98039fa6403d4f5499473eff500a5a4f - Path: Assets/04_Textures/Fighters/Jeung/IMG_7350.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 98039fa6403d4f5499473eff500a5a4f - Path: Assets/04_Textures/Fighters/Jeung/IMG_7350.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 98039fa6403d4f5499473eff500a5a4f' -> (Import Result ID: '4febbfd975c91b7acd67cf6ef5300c5a') in 0.056 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e73a7c60f91b6a32cc2823778e88620d DependenciesID=3e40bbddc7003436026f4d1e301a026e StaticDependenciesID=eb061b2561ab7d4ca692fdb4e74bf3b1 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:43.9031175Z
-  Time since last request: 0.0022491 seconds.
-  importAddress: GUID: 36770b83ebdc1f1499152c30e203c057 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7385.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 36770b83ebdc1f1499152c30e203c057 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7385.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 36770b83ebdc1f1499152c30e203c057' -> (Import Result ID: '4a373e2dd40cc49509c4683fe9c24f97') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d3a474e48a41a23f78dfbdec9d2b5fa DependenciesID=85258dd94855f17f1056fdbfae0ded59 StaticDependenciesID=4867d9780874f5307a51be9903df80c7 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:43.9666884Z
-  Time since last request: 0.0026613 seconds.
-  importAddress: GUID: 8ac9e8c04392ad948bcd0ee2b3bdd9ea - Path: Assets/04_Textures/Fighters/Jeung/IMG_7357.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 8ac9e8c04392ad948bcd0ee2b3bdd9ea - Path: Assets/04_Textures/Fighters/Jeung/IMG_7357.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 8ac9e8c04392ad948bcd0ee2b3bdd9ea' -> (Import Result ID: '97f401557de375f2f313ccdb77dc67f8') in 0.054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c4d3986e9308cd506bbf42ec4f0eb228 DependenciesID=c9fc9536b521fc77c9387e9822415756 StaticDependenciesID=b8eb9cd18daf35359f400560c2c21af0 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 17
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:44.0778447Z
-  Time since last request: 0.0116003 seconds.
-  importAddress: GUID: c3d62d03bc3d0da42b70902087b514ec - Path: Assets/04_Textures/Fighters/Jeung/IMG_7402.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c3d62d03bc3d0da42b70902087b514ec - Path: Assets/04_Textures/Fighters/Jeung/IMG_7402.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c3d62d03bc3d0da42b70902087b514ec' -> (Import Result ID: '069c5a7ed7d1f1c8f353bfa220916a1a') in 0.150 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0cd3e5e8c32a16e505fd679e6693203a DependenciesID=712089684d6c57b73c39012e9be4da95 StaticDependenciesID=21307137aace2c8557482285629eff60 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 74
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:44.2759356Z
-  Time since last request: 0.0012431 seconds.
-  importAddress: GUID: 57466fa195df87d4685d1db68e6d9573 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7352 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 57466fa195df87d4685d1db68e6d9573 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7352 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 57466fa195df87d4685d1db68e6d9573' -> (Import Result ID: '643ab89e166fece83fc35a07827f05b4') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=46af9495b0b41ca81206143f12c4d3d9 DependenciesID=a3f683dc2fa040d2ccb72714c2249130 StaticDependenciesID=8dac94cecaadb7362f82dfa239f30837 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:44.3442684Z
-  Time since last request: 0.0019023 seconds.
-  importAddress: GUID: 8fd351e3e39a7dd41b7417d0b0668548 - Path: Assets/04_Textures/Fighters/Luka/IMG_7341.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 8fd351e3e39a7dd41b7417d0b0668548 - Path: Assets/04_Textures/Fighters/Luka/IMG_7341.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 8fd351e3e39a7dd41b7417d0b0668548' -> (Import Result ID: 'ceeaaccc32e477c496f5636e36bfa4fe') in 0.222 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=59ba92058597c6934febebbfdb56ef1e DependenciesID=74b4e78d5926b4bf3ed2746e298133eb StaticDependenciesID=384e8bc45e4fcd8130788b205283b394 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 15
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:44.8358374Z
-  Time since last request: 0.0765779 seconds.
-  importAddress: GUID: 4486a8efd3322474d854520f2565e798 - Path: Assets/06_Fonts/bytebounce/ByteBounce SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4486a8efd3322474d854520f2565e798 - Path: Assets/06_Fonts/bytebounce/ByteBounce SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4486a8efd3322474d854520f2565e798' -> (Import Result ID: '5169f34d188ed71db5c6f75233cbf474') in 0.819 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1822be650fa0ef2a8e652866ffc7792b DependenciesID=f30734c522ab5b2d23f10ffa06cf1243 StaticDependenciesID=5eb1898ef659ad11476b9112ec7fc07d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:45.6997699Z
-  Time since last request: 0.0018949 seconds.
-  importAddress: GUID: 8607602bda6650540be8d994b19bdf26 - Path: Assets/04_Textures/Fighters/Luka/IMG_7336.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 8607602bda6650540be8d994b19bdf26 - Path: Assets/04_Textures/Fighters/Luka/IMG_7336.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 8607602bda6650540be8d994b19bdf26' -> (Import Result ID: '8d8e60b07726f6d0ead72f85b85272ef') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f2c6258998f142a36725ec984715b384 DependenciesID=d13296a1255b39111bd8756693ca0415 StaticDependenciesID=1cc207277c19bd360512ed5db440df0f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 13
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:45.8135151Z
-  Time since last request: 0.0021619 seconds.
-  importAddress: GUID: ea6a29a5169be444e9be69abd41b3846 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7367.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: ea6a29a5169be444e9be69abd41b3846 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7367.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: ea6a29a5169be444e9be69abd41b3846' -> (Import Result ID: '7c9d1851504c7baf49aefce6669bb7c6') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=60f73815e49e778729822eb0af514bdd DependenciesID=62f6786300b7ed09da46e61286722c11 StaticDependenciesID=a3eec1740b3717717a3bad7a0123db72 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:45.9095372Z
-  Time since last request: 0.0020346 seconds.
-  importAddress: GUID: d202fff6dea549b4fa582430fc61671c - Path: Assets/04_Textures/Fighters/Luka/IMG_7334 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d202fff6dea549b4fa582430fc61671c - Path: Assets/04_Textures/Fighters/Luka/IMG_7334 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d202fff6dea549b4fa582430fc61671c' -> (Import Result ID: 'b8f22177c01a316edb142e97d55cb079') in 0.036 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90e32dc302c139e05a298013d816d958 DependenciesID=14dd85207c8ad132fbf8909ce5958d50 StaticDependenciesID=6b23e60015fdfe440fc542b0cc76cfb0 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:46.0146929Z
-  Time since last request: 0.0045284 seconds.
-  importAddress: GUID: 526eecc6c6edb9d49a3cba24d51c0721 - Path: Assets/04_Textures/Fighters/Luka/IMG_7315.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 526eecc6c6edb9d49a3cba24d51c0721 - Path: Assets/04_Textures/Fighters/Luka/IMG_7315.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 526eecc6c6edb9d49a3cba24d51c0721' -> (Import Result ID: 'bf16d4f41c99401e5b298f0a51782aaf') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9e66a51653329be66c1a0baf488feef DependenciesID=89ba05f7207881f15ec47bf29859dba1 StaticDependenciesID=6da9b7895e4f20f881205465eeb08632 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 11
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:46.2886247Z
-  Time since last request: 0.1784358 seconds.
-  importAddress: GUID: dbc2ddbe5c5c0874b99df365f216ebe5 - Path: Assets/04_Textures/Sprites/bowCharging.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: dbc2ddbe5c5c0874b99df365f216ebe5 - Path: Assets/04_Textures/Sprites/bowCharging.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: dbc2ddbe5c5c0874b99df365f216ebe5' -> (Import Result ID: '9f07d252e1c6ffb5f0fdd08ea5c0449e') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e8d1fe6b9651355d8576cad60d79569a DependenciesID=414e9e4b359201c4df15b90edb146b69 StaticDependenciesID=94c3e22b49c418796844a25f7e335806 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:46.6188059Z
-  Time since last request: 0.0010762 seconds.
-  importAddress: GUID: 0d7ba9cbd077f5f4993543ac6c3deaaa - Path: Assets/04_Textures/Sprites/grandfatherClock.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 0d7ba9cbd077f5f4993543ac6c3deaaa - Path: Assets/04_Textures/Sprites/grandfatherClock.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0d7ba9cbd077f5f4993543ac6c3deaaa' -> (Import Result ID: 'b6603d4b477b65ab1bc7afbfbe36a466') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=10827dfc312bf4aa5ab851ebfb88d177 DependenciesID=bdc4a237cfcf162860fb79cbab5b9120 StaticDependenciesID=94be059ccf196eb7611d30c9bd4ed943 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:47.1883691Z
-  Time since last request: 0.0012089 seconds.
-  importAddress: GUID: 456dc83fe60bef14b996553e5d335bcf - Path: Assets/04_Textures/Fighters/Jeung/IMG_7356.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 456dc83fe60bef14b996553e5d335bcf - Path: Assets/04_Textures/Fighters/Jeung/IMG_7356.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 456dc83fe60bef14b996553e5d335bcf' -> (Import Result ID: '883fce7544a192fd08944e989a7d6aca') in 0.135 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb85613f7a49f4b3538bb114fad856b8 DependenciesID=dd772bb121d6495dd0b3e8ab891d7538 StaticDependenciesID=f81c68452a8ad77d34e3f11d143d99b6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:47.473579Z
-  Time since last request: 0.0013555 seconds.
-  importAddress: GUID: 6ae3c6f99ca5071469035095f60221bc - Path: Assets/04_Textures/Fighters/Luka/IMG_7334.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 6ae3c6f99ca5071469035095f60221bc - Path: Assets/04_Textures/Fighters/Luka/IMG_7334.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 6ae3c6f99ca5071469035095f60221bc' -> (Import Result ID: '0b28760d4d92ab264813281fd6ff0abc') in 0.090 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=414ff13ada635a15763770b30aa064b5 DependenciesID=84d8f026cef6b21268400332c01c5929 StaticDependenciesID=edfd0304d88c8de347e51b46228018e4 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:47.6717476Z
-  Time since last request: 0.0000374 seconds.
-  importAddress: GUID: 4347a123f0221fd4684622013db689f1 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7380.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4347a123f0221fd4684622013db689f1 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7380.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4347a123f0221fd4684622013db689f1' -> (Import Result ID: 'ad7033a566f5045bdd80a71f59c82946') in 0.068 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90353104d6e9e1feeaca8384c17a4487 DependenciesID=1e1b70240c06174a67181c6995437080 StaticDependenciesID=e3ea28b68849b5554afc02b5b2274cfa 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 22
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:47.8809899Z
-  Time since last request: 0.0077492 seconds.
-  importAddress: GUID: e50c2eaa74358014ba1c282069996d3b - Path: Assets/06_Fonts/brigends-expanded/Brigends Expanded SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e50c2eaa74358014ba1c282069996d3b - Path: Assets/06_Fonts/brigends-expanded/Brigends Expanded SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e50c2eaa74358014ba1c282069996d3b' -> (Import Result ID: '70f23f7ee086dc74bb6b3a25c76db572') in 0.188 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1444b825d7f46f8eb54f1ab3a5b0b7d7 DependenciesID=1ced4c54d057b4c580adfcb42c78e31d StaticDependenciesID=f565a7729038920b8c20cc2ffd86f3bd 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:48.2450123Z
-  Time since last request: 0.0013591 seconds.
-  importAddress: GUID: d20e05a428854c7499d792dd0effcec4 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7363.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d20e05a428854c7499d792dd0effcec4 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7363.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d20e05a428854c7499d792dd0effcec4' -> (Import Result ID: '6803e46e148e33bc2715d827093f3f49') in 0.083 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d5b13ca9ac1ca9ef40d63a77da3c13af DependenciesID=055d6a70a5e2048bc02f8915a6e23753 StaticDependenciesID=002812ccbdd3b297c8645eebe1ee093f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 15
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:48.4268164Z
-  Time since last request: 0.0000495 seconds.
-  importAddress: GUID: 4e11388e0afd38c40b67b221f3953f23 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7405.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4e11388e0afd38c40b67b221f3953f23 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7405.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4e11388e0afd38c40b67b221f3953f23' -> (Import Result ID: 'e190695c665cdfd651e8483d0f0ba926') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cde9e591f862fe67ff74e4fdb1bc45e3 DependenciesID=dd94bf04114ba53912e18987d33a630c StaticDependenciesID=7657fa00956f1a819432e4b71bea8f17 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 27
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:48.634888Z
-  Time since last request: 0.0000486 seconds.
-  importAddress: GUID: 1ea477929a8610f4688fa9ff3ebaaa3a - Path: Assets/04_Textures/Fighters/Jeung/IMG_7373.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1ea477929a8610f4688fa9ff3ebaaa3a - Path: Assets/04_Textures/Fighters/Jeung/IMG_7373.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1ea477929a8610f4688fa9ff3ebaaa3a' -> (Import Result ID: 'f6ea826efe72ce97f22ddad17c5f0eca') in 0.043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1166b6d5e14318b13262983f09b628cd DependenciesID=804f7ca1a965a5c62d99f1468c2d5daf StaticDependenciesID=4ce0ff8e670186aacbcae5597d2978c6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 18
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:48.7773769Z
-  Time since last request: 0.000226 seconds.
-  importAddress: GUID: 1c71c956ea145e6448a536291637ed1e - Path: Assets/04_Textures/Sprites/bowCharged.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1c71c956ea145e6448a536291637ed1e - Path: Assets/04_Textures/Sprites/bowCharged.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1c71c956ea145e6448a536291637ed1e' -> (Import Result ID: '753f4270951d4e330892ecddecd5c3d8') in 0.046 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b69b346083fd105e5fbd087e0ec29b72 DependenciesID=57edb5818d4a1e77f378118709543222 StaticDependenciesID=b11a2fecf17aad8f82130ff9e7886282 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:48.9798395Z
-  Time since last request: 0.0686913 seconds.
-  importAddress: GUID: 894a079e8f501924993d7a30adce2854 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7368.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 894a079e8f501924993d7a30adce2854 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7368.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 894a079e8f501924993d7a30adce2854' -> (Import Result ID: '8dcb4c25e1645488a37943b278f132fa') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c7e7e5e28f7f610a75cc55bad35540e2 DependenciesID=d20409ba7bef26381d9966d6bb2419ee StaticDependenciesID=b1f1ef14f323ec67ab9e676755d636ff 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:49.1549488Z
-  Time since last request: 0.0009654 seconds.
-  importAddress: GUID: 60e5e70a85b69114b8c80b3dd30ce215 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7415.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 60e5e70a85b69114b8c80b3dd30ce215 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7415.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 60e5e70a85b69114b8c80b3dd30ce215' -> (Import Result ID: '9af40a23010991b4aaa33dca61285a1b') in 0.195 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f9bbd8865a4816043495bad9a2a5fd90 DependenciesID=3388512324e30d0d3aec2341df3d1059 StaticDependenciesID=a70ede2d772de0a6b349b62a70c14e4c 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 62
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:49.4688196Z
-  Time since last request: 0.0000387 seconds.
-  importAddress: GUID: 739ecbed3a730844493830ca20a78b9b - Path: Assets/04_Textures/Fighters/Luka/IMG_7315 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 739ecbed3a730844493830ca20a78b9b - Path: Assets/04_Textures/Fighters/Luka/IMG_7315 2.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 739ecbed3a730844493830ca20a78b9b' -> (Import Result ID: 'c248b901dca15e2eb54553db46210bfd') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bc6f452e3a96bd0a1dcda59462fd610c DependenciesID=6cfd179d35684aa1105b138c0d5210e7 StaticDependenciesID=a206a434634306a0e0960cd89a5854a5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:49.6085671Z
-  Time since last request: 0.0000595 seconds.
-  importAddress: GUID: f74ed05f437f6e64db5f036436d102e4 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7381.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f74ed05f437f6e64db5f036436d102e4 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7381.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f74ed05f437f6e64db5f036436d102e4' -> (Import Result ID: '5b0e5005feaf85e6879f8bfa54c8a8a1') in 0.056 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=534f2afd3f9e94fcb64a060b6ae89b1d DependenciesID=9de2aa7f299e9f8991c1c4c02f99dd96 StaticDependenciesID=60cbe47100e0e2f6c2cab65f52e61435 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:49.7625291Z
-  Time since last request: 0.0003506 seconds.
-  importAddress: GUID: 4ce19546c2d6646419f2f5e3c965c2b2 - Path: Assets/04_Textures/PLACEHOLDER/companion.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4ce19546c2d6646419f2f5e3c965c2b2 - Path: Assets/04_Textures/PLACEHOLDER/companion.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4ce19546c2d6646419f2f5e3c965c2b2' -> (Import Result ID: '5dc5365fcf84b5acc395fe2b37a667c3') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5b1346fa927e6df919346525d23a847c DependenciesID=d18e933e90ec1f06636a1f8f2b5525e9 StaticDependenciesID=8919a081fdde54bc16549c454fe09feb 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:49.9071276Z
-  Time since last request: 0.0115071 seconds.
-  importAddress: GUID: 9a114b3398692484a8c851d309186a69 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7378.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 9a114b3398692484a8c851d309186a69 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7378.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 9a114b3398692484a8c851d309186a69' -> (Import Result ID: '2d27695cdd9fe0b4e650ea07676db10b') in 0.060 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=02c4d8cab2f8c37775bfe6d2d58c747b DependenciesID=bac1bc01c8dceeffe4df3310b62427a7 StaticDependenciesID=b90bee0e9c0dde658e532937bcad6eae 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 12
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:50.052054Z
-  Time since last request: 0.0014947 seconds.
-  importAddress: GUID: 75277a5c65c0fcb43abe9341c94b85d2 - Path: Assets/04_Textures/Sprites/wall.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 75277a5c65c0fcb43abe9341c94b85d2 - Path: Assets/04_Textures/Sprites/wall.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 75277a5c65c0fcb43abe9341c94b85d2' -> (Import Result ID: 'bfedd04c55e92c759f27858267effc08') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=65fa34b8820a5eaf15e816200b14df46 DependenciesID=26254ca2bc7b1bc83585c00576395881 StaticDependenciesID=a82cd2172480bd0977d13ab760549d5a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:50.1733713Z
-  Time since last request: 0.0007077 seconds.
-  importAddress: GUID: 8ead154ae0c261e4c9bf3b583fb24949 - Path: Assets/04_Textures/Sprites/bowIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 8ead154ae0c261e4c9bf3b583fb24949 - Path: Assets/04_Textures/Sprites/bowIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 8ead154ae0c261e4c9bf3b583fb24949' -> (Import Result ID: '062bbb0f279b523b1bfbcb7978c25101') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37dc65979f96b3305fba35c6cbe3121d DependenciesID=bd9e1862677f3147000b771b8abca5b5 StaticDependenciesID=b62a8837836557535458ff41e8227136 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:50.2584405Z
-  Time since last request: 0.0012398 seconds.
-  importAddress: GUID: 03e08961286a86e4bba225710ec3d489 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7375.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 03e08961286a86e4bba225710ec3d489 - Path: Assets/04_Textures/Fighters/Jeung/IMG_7375.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 03e08961286a86e4bba225710ec3d489' -> (Import Result ID: 'bc1c8f8e6231f369a4d9ac4857ffc44d') in 0.047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0819fd15948e76a88cf329847d2c6366 DependenciesID=d57cf256b0fe902f46da8457b0b2ee88 StaticDependenciesID=deaafe25476d8bfe3a13ca6c9b6bb2da 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 17
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-12T14:57:50.3828662Z
-  Time since last request: 0.0020722 seconds.
-  importAddress: GUID: 20c160a0ea56aec499765da8d21d3a17 - Path: Assets/04_Textures/Sprites/blueprint.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 20c160a0ea56aec499765da8d21d3a17 - Path: Assets/04_Textures/Sprites/blueprint.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 20c160a0ea56aec499765da8d21d3a17' -> (Import Result ID: '84c1d4cde7ecd05a31d15b628e2082f9') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ffd83c1b634d11b584b85d5cbc2315f2 DependenciesID=ad00f4f2b24f894e8905d590c0401d9f StaticDependenciesID=aff8fa8f8740161188026891cac77ae7 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-AssetImportWorker is now disconnected from the server
-Process exiting
-[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
+Refreshing native plugins compatible for Editor in 2.53 ms, found 3 plugins.
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 17 unused Assets / (2.7 MB). Loaded Objects now: 6948.
+Memory consumption went from 204.4 MB to 201.7 MB.
+Total: 35.485200 ms (FindLiveObjects: 0.932800 ms CreateObjectMapping: 0.486200 ms MarkObjects: 33.269900 ms  DeleteObjects: 0.528300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+Editor requested this worker to shutdown with reason: Editor is closing down

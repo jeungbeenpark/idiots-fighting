@@ -84,15 +84,18 @@ public class JeungMovement : MonoBehaviour
 
     void Awake()
     {
+        // get Rigidbody2D
         if (rb == null) rb = GetComponent<Rigidbody2D>();
         rb.gravityScale = gravityScale;
 
         if (groundCheck == null)
             Debug.LogError($"{name}: groundCheck is not assigned, jumping will not work.", this);
 
+        // used for crouch
         standingScaleY = transform.localScale.y;
         myCollider = GetComponent<Collider2D>();
 
+        // get opponent's collider and rigidbody
         if (opponent != null)
         {
             opponentCollider = opponent.GetComponent<Collider2D>();
@@ -139,6 +142,7 @@ public class JeungMovement : MonoBehaviour
         Vector2 velocity = rb.linearVelocity;
         bool onGround = grounded && velocity.y <= 0.1f;
 
+        // start dash cooldown
         if (currentState != State.Dash)
             dashCooldownTimer -= Time.fixedDeltaTime;
 
@@ -282,7 +286,7 @@ public class JeungMovement : MonoBehaviour
             return;
         }
 
-        // 2. In the air
+        // 2. In the air (what if is knocked down and is falling?)
         if (!onGround)
         {
             ChangeState(State.Jump);
