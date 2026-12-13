@@ -3,7 +3,7 @@ OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 16002 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-11T19:38:48Z
+Date: 2026-12-13T09:34:47Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\7000.0.0a22\Editor\Unity.exe
@@ -17,9 +17,9 @@ C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting
 -logFile
 Logs/AssetImportWorkerHW1.log
 -srvPort
-51951
+62009
 -parentPid
-17092
+17380
 -analyticsCloudUserId
 9072493769460
 -analyticsCloudProjectId
@@ -36,7 +36,7 @@ ee0bb06f71beab0b9383e82614308f2700d55b37
 LicenseClient-Jeungbeen
 -noDiagnosticSwitchPersistentStore
 -coreBusinessMetricsProcessGuid
-fce4b22f35ab73f429bf404e5102a49d
+094716ed136be2845bc2f61ac940d42f
 -job-worker-count
 11
 -background-job-worker-count
@@ -86,12 +86,12 @@ C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [38460]  Target information:
+Player connection [24776]  Target information:
 
-Player connection [38460]  * "[IP] 192.168.0.20 [Port] 0 [ProcessId] 38224 [Flags] 130 [Guid] 221988295 [EditorId] 221988295 [Version] 1048832 [Id] WindowsEditor(7,Chance) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [24776]  * "[IP] 192.168.0.20 [Port] 0 [ProcessId] 37880 [Flags] 130 [Guid] 4232290298 [EditorId] 4232290298 [Version] 1048832 [Id] WindowsEditor(7,Chance) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [38460] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [38460] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [24776] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [24776] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 11
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -100,13 +100,13 @@ Library Redirect Path: Library/
 Initialising UDS system complete:
   - System type: Client
   - Resource namespace: cd3c5bc746252d1f3ed83a720e343bac
-  - Shared memory size: 673185792
+  - Shared memory size: 336592896
   - Command buffer id: 1052584
   - Command buffer size: 8192
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
-Refreshing native plugins compatible for Editor in 5.76 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 257.92 ms, found 3 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -327,26 +327,26 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.BurstModu
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TypeRegistryModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ScriptingModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Scripting'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Diagnostics.TraceSource'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Diagnostics.TraceSource'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Http'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Http'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Diagnostics.TraceSource'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Diagnostics.TraceSource'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Primitives'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Http'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Http'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
 Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
@@ -365,8 +365,8 @@ Loaded Assemblies : Dependency graph REUSED
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 2
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.003406 seconds.
-TypeManager.Initialize took: 71ms
+Registered in 0.169887 seconds.
+TypeManager.Initialize took: 58ms
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -374,17 +374,17 @@ Package Manager log level set to [2]
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 [Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jeungbeen" at "2026-12-11T19:38:52.3939143Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 32872, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jeungbeen" at "2026-12-13T09:35:30.630042Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 2672, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              d6201272550c4391854035199f786560
-  Correlation Id:          98ae2afdee81547cb671fe9392a71a42
-  External correlation Id: 1740888792968037727
+  Session Id:              83acf1d5b8874de8898af76c6f7eba15
+  Correlation Id:          ebb304c8f627cd111f9011e0e8b14c58
+  External correlation Id: 740021800054312713
   Machine Id:              19xZBV+gvZ0YxyV0ecGAoA3rySM=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Jeungbeen" (connect: 0.00s, validation: 0.00s, handshake: 0.07s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jeungbeen-notifications" at "2026-12-11T19:38:52.4689092Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Jeungbeen" (connect: 0.00s, validation: 0.00s, handshake: 0.19s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jeungbeen-notifications" at "2026-12-13T09:35:30.8274639Z"
 [Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -398,26 +398,28 @@ ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
   Type: Assigned
   Expiration: Unlimited
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 3332ms
-	BeginReloadAssembly (1436ms)
-	RebuildNativeTypeToScriptingClass (17ms)
-	initialDomainReloadingComplete (178ms)
-	LoadAllAssembliesAndSetupDomain (73ms)
-		LoadAssemblies (76ms)
+Code Reload Profiling: 8544ms
+	BeginReloadAssembly (4622ms)
+		CreateAndSetChildDomain (3ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (281ms)
+	LoadAllAssembliesAndSetupDomain (88ms)
+		LoadAssemblies (82ms)
 		RebuildTransferFunctionScriptingTraits (6ms)
-		TypeCache.Refresh (834ms)
-			TypeCache.ScanAssembly (757ms)
+		TypeCache.Refresh (802ms)
+			TypeCache.ScanAssembly (717ms)
 		AnalyzeDomain (2ms)
-	FinalizeReload (1628ms)
+	FinalizeReload (3541ms)
 		SetupLoadedEditorAssemblies (0ms)
-			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (156ms)
-			ProcessInitializeOnLoadAttributes (125ms)
-			ProcessInitializeOnLoadMethodAttributes (637ms)
-			EditorAssembliesLoaded (3ms)
-	Serialization: 106ms
-		Read: 101ms, 3614059 bytes
-		Write: 5ms, 0 bytes
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (3ms)
+			BeforeProcessingInitializeOnLoad (139ms)
+			ProcessInitializeOnLoadAttributes (115ms)
+			ProcessInitializeOnLoadMethodAttributes (2162ms)
+			EditorAssembliesLoaded (4ms)
+	Serialization: 140ms
+		Read: 138ms, 3614059 bytes
+		Write: 2ms, 0 bytes
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -627,18 +629,18 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UI'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UI'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Runtime.Serialization.Formatters'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Runtime.Serialization.Formatters'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Runtime.Serialization.Formatters'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Runtime.Serialization.Formatters'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.Specialized'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.Specialized'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Linq.Expressions'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Linq.Expressions'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
 Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
@@ -678,12 +680,11 @@ Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
 
 [C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
 
-TypeManager.Initialize took: 9ms
+TypeManager.Initialize took: 7ms
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 Native extension for WindowsStandalone target not found
-1 assembly load context(s) were not unloaded after a code reload. Objects that keep them alive can cause errors such as 'X cannot be cast to X'. Start the Editor with -enable-alc-leak-detection to report what keeps them alive.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -691,36 +692,250 @@ Missing types referenced from component UniversalRenderPipelineGlobalSettings on
 	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 3427ms
-	BeginReloadAssembly (1671ms)
-		DisableScriptedObjects (11ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (114ms)
-	LoadAllAssembliesAndSetupDomain (143ms)
-		LoadAssemblies (257ms)
-		TypeCache.Refresh (430ms)
-			TypeCache.ScanAssembly (417ms)
-		AnalyzeDomain (114ms)
-			BuildScriptInfoCaches (109ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (1485ms)
+Code Reload Profiling: 9211ms
+	BeginReloadAssembly (7390ms)
+		DisableScriptedObjects (25ms)
+	RebuildNativeTypeToScriptingClass (4ms)
+	initialDomainReloadingComplete (53ms)
+	LoadAllAssembliesAndSetupDomain (107ms)
+		LoadAssemblies (6287ms)
+		TypeCache.Refresh (379ms)
+			TypeCache.ScanAssembly (371ms)
+		AnalyzeDomain (85ms)
+			BuildScriptInfoCaches (83ms)
+	FinalizeReload (1656ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (123ms)
-			ProcessInitializeOnLoadAttributes (518ms)
-			ProcessInitializeOnLoadMethodAttributes (193ms)
-			AfterProcessingInitializeOnLoad (9ms)
-		AwakeInstancesAfterBackupRestoration (3ms)
-	Serialization: 266ms
-		Read: 188ms, 8031529 bytes
-		Write: 78ms, 148559 bytes
+			BeforeProcessingInitializeOnLoad (93ms)
+			ProcessInitializeOnLoadAttributes (527ms)
+			ProcessInitializeOnLoadMethodAttributes (394ms)
+			AfterProcessingInitializeOnLoad (11ms)
+	Serialization: 508ms
+		Read: 426ms, 8031529 bytes
+		Write: 82ms, 148559 bytes
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
-Refreshing native plugins compatible for Editor in 3.85 ms, found 3 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Refreshing native plugins compatible for Editor in 2.44 ms, found 3 plugins.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5852 unused Assets / (7.2 MB). Loaded Objects now: 6948.
-Memory consumption went from 234.0 MB to 226.8 MB.
-Total: 23.548900 ms (FindLiveObjects: 0.938300 ms CreateObjectMapping: 0.271600 ms MarkObjects: 19.398500 ms  DeleteObjects: 2.674000 ms)
+Unloading 5852 unused Assets / (7.0 MB). Loaded Objects now: 6948.
+Memory consumption went from 233.9 MB to 226.9 MB.
+Total: 34.442600 ms (FindLiveObjects: 1.501100 ms CreateObjectMapping: 0.377800 ms MarkObjects: 28.853100 ms  DeleteObjects: 3.011300 ms)
 
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T09:35:58.5607156Z
+  Time since last request: 1353.31741600000009 seconds.
+  importAddress: GUID: bf428c0ce144a154b8d6902dda59cb43 - Path: Assets/04_Textures/Fighters/Jeung/idle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bf428c0ce144a154b8d6902dda59cb43 - Path: Assets/04_Textures/Fighters/Jeung/idle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bf428c0ce144a154b8d6902dda59cb43' -> (Import Result ID: '41bf9153eacc0ebd6ba3008b461a094c') in 0.158 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ec76e6a882ef4e146f03da4cfc3df97 DependenciesID=85cbb3472f436db30dd0045f8d81d661 StaticDependenciesID=9669179ecda9ada53f348dfbfaf95d87 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.6 MB). Loaded Objects now: 6950.
+Memory consumption went from 228.1 MB to 225.5 MB.
+Total: 15.189000 ms (FindLiveObjects: 0.389300 ms CreateObjectMapping: 0.089300 ms MarkObjects: 13.927800 ms  DeleteObjects: 0.631600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T09:36:35.1623601Z
+  Time since last request: 36.4262808 seconds.
+  importAddress: GUID: efd406ab1bc52274793d293ffeff01f5 - Path: Assets/03_Animations/Fighters/a/JeungIdle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: efd406ab1bc52274793d293ffeff01f5 - Path: Assets/03_Animations/Fighters/a/JeungIdle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: efd406ab1bc52274793d293ffeff01f5' -> (Import Result ID: 'd52162fc1299609494661f41a584bf7a') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69b6377dd7bf381f0bbc7e43e610c063 DependenciesID=1407a495bc9a23133792e7e738fe5396 StaticDependenciesID=643f25bd45bcd7cd46a9e8f0459a95c1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T09:36:35.1850667Z
+  Time since last request: 0.0016468 seconds.
+  importAddress: GUID: db93cc7e87ceabf4da62efe03d52d2f6 - Path: Assets/03_Animations/Fighters/a - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: db93cc7e87ceabf4da62efe03d52d2f6 - Path: Assets/03_Animations/Fighters/a - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: db93cc7e87ceabf4da62efe03d52d2f6' -> (Import Result ID: 'b45a1994a938a27e7ad73c4536fd8454') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=025e8cc84b39538a17c179764b7b39d2 DependenciesID=08822a5d2d80410839b8d7b348950078 StaticDependenciesID=24164720a9b66e60ed5624349ea3dc45 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.8 MB). Loaded Objects now: 6950.
+Memory consumption went from 228.2 MB to 225.5 MB.
+Total: 15.658900 ms (FindLiveObjects: 0.329800 ms CreateObjectMapping: 0.112300 ms MarkObjects: 14.602900 ms  DeleteObjects: 0.439300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.8 MB). Loaded Objects now: 6950.
+Memory consumption went from 230.9 MB to 228.1 MB.
+Total: 15.866500 ms (FindLiveObjects: 0.269600 ms CreateObjectMapping: 0.085300 ms MarkObjects: 14.895700 ms  DeleteObjects: 0.432700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6950.
+Memory consumption went from 233.6 MB to 230.9 MB.
+Total: 19.271900 ms (FindLiveObjects: 0.377700 ms CreateObjectMapping: 0.101900 ms MarkObjects: 18.318000 ms  DeleteObjects: 0.341300 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T09:57:50.7684237Z
+  Time since last request: 1275.56874360000006 seconds.
+  importAddress: GUID: ce70a9c214654fb4ba238139dec53515 - Path: Assets/04_Textures/Fighters/Jeung/walkforward.png - Importer: PreviewImporter
+Importing 'GUID: ce70a9c214654fb4ba238139dec53515 - Path: Assets/04_Textures/Fighters/Jeung/walkforward.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ce70a9c214654fb4ba238139dec53515' -> (Import Result ID: 'b562060021f1648c36c895c812d5f606') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=510900efdddd5cf2a0421136bfb387e2 DependenciesID=41696134b7559a8ae1c520bdb32c1a4e StaticDependenciesID=9d5b3fa8a28e64fb545e2d56bb898d66 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6965.
+Memory consumption went from 228.7 MB to 226.0 MB.
+Total: 14.415200 ms (FindLiveObjects: 0.405300 ms CreateObjectMapping: 0.091900 ms MarkObjects: 13.262100 ms  DeleteObjects: 0.505600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T09:58:13.9166634Z
+  Time since last request: 23.06459 seconds.
+  importAddress: GUID: f7904fde6fd01a44c8dd144a7f1ff45f - Path: Assets/03_Animations/Fighters/a/IMG_7348_1.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f7904fde6fd01a44c8dd144a7f1ff45f - Path: Assets/03_Animations/Fighters/a/IMG_7348_1.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f7904fde6fd01a44c8dd144a7f1ff45f' -> (Import Result ID: '0946cf91f69a7eda7fca4144bd66c540') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=66c8a0b4b308fa0376e197b76fc911f3 DependenciesID=7063880ac83ad9bec4ef776f35dad087 StaticDependenciesID=6b06c50b8b43e2cab4197cbf6b4e027f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6965.
+Memory consumption went from 231.4 MB to 228.7 MB.
+Total: 15.509800 ms (FindLiveObjects: 0.270900 ms CreateObjectMapping: 0.090700 ms MarkObjects: 14.414400 ms  DeleteObjects: 0.583700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T09:58:37.0636247Z
+  Time since last request: 23.1288801 seconds.
+  importAddress: GUID: 0daf59f8a58a984438f83e9056924a9c - Path: Assets/03_Animations/Fighters/a/JeungWalkBack.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0daf59f8a58a984438f83e9056924a9c - Path: Assets/03_Animations/Fighters/a/JeungWalkBack.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0daf59f8a58a984438f83e9056924a9c' -> (Import Result ID: '73934da4e4deef38660ad7602240a8fd') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9592b13a8cce1cbbc5c9c61ad8027f0d DependenciesID=2f72600f07f2c2accf57c257288fce64 StaticDependenciesID=48df2c29ccda4de0f4ed59b559a2fa86 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.8 MB). Loaded Objects now: 6965.
+Memory consumption went from 231.4 MB to 228.6 MB.
+Total: 15.203300 ms (FindLiveObjects: 0.309000 ms CreateObjectMapping: 0.095600 ms MarkObjects: 14.363800 ms  DeleteObjects: 0.311500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T09:59:00.3166016Z
+  Time since last request: 23.2376099 seconds.
+  importAddress: GUID: 871b4f4a5d5ad054f8e1d721663c7f08 - Path: Assets/03_Animations/Fighters/a/JeungDash.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 871b4f4a5d5ad054f8e1d721663c7f08 - Path: Assets/03_Animations/Fighters/a/JeungDash.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 871b4f4a5d5ad054f8e1d721663c7f08' -> (Import Result ID: 'ff6029e9f5a1e975fcdb52be5c565a72') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=55f09d8c5297da9e0bb91fd421d3d162 DependenciesID=6bcb6c6b7661259dfee0fd247442483e StaticDependenciesID=9855910d38422fe9a01eb09a8b3c1f35 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6965.
+Memory consumption went from 231.4 MB to 228.7 MB.
+Total: 15.546000 ms (FindLiveObjects: 0.258800 ms CreateObjectMapping: 0.079600 ms MarkObjects: 14.628200 ms  DeleteObjects: 0.460500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T09:59:28.1914159Z
+  Time since last request: 27.8517699 seconds.
+  importAddress: GUID: 7a4387fb3f2153a4dabd7ac962b61616 - Path: Assets/03_Animations/Fighters/a/IMG_7352 2_3.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7a4387fb3f2153a4dabd7ac962b61616 - Path: Assets/03_Animations/Fighters/a/IMG_7352 2_3.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7a4387fb3f2153a4dabd7ac962b61616' -> (Import Result ID: 'bf0430893d0cea5e72faafd1a603b790') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=70c1c119c5af8acd2d864ac90b84d0ce DependenciesID=3920aa7673bbf67ed87f337aef335862 StaticDependenciesID=5c6c258a32d9100daf7c421d589026a5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6965.
+Memory consumption went from 231.4 MB to 228.7 MB.
+Total: 17.505600 ms (FindLiveObjects: 0.488600 ms CreateObjectMapping: 0.110600 ms MarkObjects: 16.444900 ms  DeleteObjects: 0.321600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T10:01:06.8167529Z
+  Time since last request: 98.6101525 seconds.
+  importAddress: GUID: dee3fa02a8fe42845b19493ff96c8164 - Path: Assets/03_Animations/Fighters/a/IMG_7355_22.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: dee3fa02a8fe42845b19493ff96c8164 - Path: Assets/03_Animations/Fighters/a/IMG_7355_22.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: dee3fa02a8fe42845b19493ff96c8164' -> (Import Result ID: '8c4bc76cf9abbbb15022d032b8e57b16') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6566ad77c89009df643545bb36db9b84 DependenciesID=68122b9fe9128e7db7717ed72d124feb StaticDependenciesID=fdd212667d557e60604f2a75e03cfd79 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T10:01:23.5770389Z
+  Time since last request: 16.7449377 seconds.
+  importAddress: GUID: 408d64ba6a717cb4295048a328d91415 - Path: Assets/03_Animations/Fighters/a/JeungCrouchEnter.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 408d64ba6a717cb4295048a328d91415 - Path: Assets/03_Animations/Fighters/a/JeungCrouchEnter.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 408d64ba6a717cb4295048a328d91415' -> (Import Result ID: '31114f37af8f4d1dd7e4ef8136c7b70f') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b653291b6ee6b63bbee884c4425a70ec DependenciesID=a81a088fa2c26a3a7d747ede16879670 StaticDependenciesID=557e4eb1cb21e60fdbc2be9c6c5d1201 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T10:01:23.6048266Z
+  Time since last request: 0.0108928 seconds.
+  importAddress: GUID: f19f3fd9ee114d648b0da1f843ed8750 - Path: Assets/03_Animations/Fighters/a/JeungBackDash.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f19f3fd9ee114d648b0da1f843ed8750 - Path: Assets/03_Animations/Fighters/a/JeungBackDash.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f19f3fd9ee114d648b0da1f843ed8750' -> (Import Result ID: 'd05b3f1bfecce899112532a6ecb27c1b') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=99f74b297e8531d82678d74c87057e0c DependenciesID=889c63c94345e24c91a9f0049989bcac StaticDependenciesID=702489f6c60dd7d66dd2199456a28a4f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T10:01:23.6226496Z
+  Time since last request: 0.0028494 seconds.
+  importAddress: GUID: 4ace1150b2362164aa592993f822e349 - Path: Assets/03_Animations/Fighters/a/JeungCrouchEnter 1.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4ace1150b2362164aa592993f822e349 - Path: Assets/03_Animations/Fighters/a/JeungCrouchEnter 1.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4ace1150b2362164aa592993f822e349' -> (Import Result ID: '2e5485748cef2df940a5c74bb9f93828') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f1d06cbcfb83127ba0fc21ffbcb45db9 DependenciesID=419bbda9bbf62fe3e2ae0e18162493b7 StaticDependenciesID=ac6037ee93d8d9e383f91c4ec481959d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T10:01:23.6431679Z
+  Time since last request: 0.0014871 seconds.
+  importAddress: GUID: 871b4f4a5d5ad054f8e1d721663c7f08 - Path: Assets/03_Animations/Fighters/a/JeungDash.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 871b4f4a5d5ad054f8e1d721663c7f08 - Path: Assets/03_Animations/Fighters/a/JeungDash.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 871b4f4a5d5ad054f8e1d721663c7f08' -> (Import Result ID: 'd3830c9c6391acead18b1c839e7f470e') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebebcb4d94356fb5df063fb04d27c3ab DependenciesID=31a5716ad211a8e0ebe9b89676840516 StaticDependenciesID=9798c31c4fd8e8f975dcb061e87f4874 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T10:01:23.661907Z
+  Time since last request: 0.0023507 seconds.
+  importAddress: GUID: efd406ab1bc52274793d293ffeff01f5 - Path: Assets/03_Animations/Fighters/a/JeungIdle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: efd406ab1bc52274793d293ffeff01f5 - Path: Assets/03_Animations/Fighters/a/JeungIdle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: efd406ab1bc52274793d293ffeff01f5' -> (Import Result ID: '95146d160f9cf96c88eb974a4f1fa44b') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a77d61d048a7c20a12c4875bd979d1be DependenciesID=e53085f14d404e447e2633cc7bf46961 StaticDependenciesID=09c19721d30f72bab9c1b5625673e291 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-13T10:01:23.6785903Z
+  Time since last request: 0.0014444 seconds.
+  importAddress: GUID: 0daf59f8a58a984438f83e9056924a9c - Path: Assets/03_Animations/Fighters/a/JeungWalkBack.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0daf59f8a58a984438f83e9056924a9c - Path: Assets/03_Animations/Fighters/a/JeungWalkBack.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0daf59f8a58a984438f83e9056924a9c' -> (Import Result ID: '21bcc15b6c1c6ec9186286274eea0823') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8b17d48d85af30bba7df334d196b28d1 DependenciesID=81687b854df0ad041d3576f47198872e StaticDependenciesID=7c3b0613adef4cfa228b6954d55221d8 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server

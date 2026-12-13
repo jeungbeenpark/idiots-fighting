@@ -53,7 +53,7 @@ LightmapSettings:
     m_EnableBakedLightmaps: 0
     m_EnableRealtimeLightmaps: 0
   m_LightmapEditorSettings:
-    serializedVersion: 13
+    serializedVersion: 12
     m_Resolution: 2
     m_BakeResolution: 40
     m_AtlasSize: 1024
@@ -625,7 +625,7 @@ GameObject:
   - component: {fileID: 936122839}
   - component: {fileID: 936122838}
   m_Layer: 0
-  m_Name: Sub Camera
+  m_Name: Shader Camera
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -696,28 +696,28 @@ MonoBehaviour:
   settings:
     consoleTiming: 0
     tvStandard: 0
-    cable: 1
-    combFilter: 1
-    lumaTrap: 0.75
-    ditherBlend: 0
-    sharpness: 0
-    colour: 1
-    tint: 0
-    colourDecoder: 3
-    brightness: 0
-    contrast: 1
-    rfNoise: 0.3
-    noFlicker: 0
+    cable: 3
+    combFilter: 0
+    lumaTrap: 0.367
+    ditherBlend: 1
+    sharpness: 1
+    colour: 0.829
+    tint: 2.6
+    colourDecoder: 2
+    brightness: 0.003
+    contrast: 1.006
+    rfNoise: 0.098
+    noFlicker: 1
     tapeCopies: 2
-    antennaGhost: 0.03
-    beamWidthDark: 0.3
-    beamWidthWhite: 0.38
-    horizontalFocus: 0.35
+    antennaGhost: 0.0565
+    beamWidthDark: 0.198
+    beamWidthWhite: 0.358
+    horizontalFocus: 0.584
     tubeGamma: 2.8
-    phosphorAfterglow: 0.07
+    phosphorAfterglow: 0.076
     misconvergence: 0
-    mask: 1
-    maskStrength: 0.55
+    mask: 2
+    maskStrength: 0.336
     maskTriads: 790
     whitePoint: 9300
     phosphors: 4
@@ -745,7 +745,7 @@ MonoBehaviour:
     aroundTheTube: 0
     roomLight: 1
     screenLightOnCasing: 1
-    sceneSpeed: 1
+    sceneSpeed: 0.47
   appliedPreset: 5
   appliedFlat: 0
   shader: {fileID: 4800000, guid: 447737b72fb6ef4e887f3a4165d2a1ed, type: 3}
