@@ -4,7 +4,7 @@ using UnityEngine.SocialPlatforms;
 
 public class JeungMovement : MonoBehaviour
 {
-    // Everything Jeung can be doing right now. Jeung is ALWAYS in exactly one of these.
+    // all states -> is always in one of these
     private enum State
     {
         Idle,
@@ -102,7 +102,7 @@ public class JeungMovement : MonoBehaviour
     private float standingScaleY;
 
     // Opponent collision (we never push the opponent, and they never push us)
-    private Collider2D myCollider;
+    [SerializeField]private Collider2D myCollider;
     private Collider2D opponentCollider;
     private Rigidbody2D opponentRb;
     private const float OpponentSkin = 0.02f; // small gap kept between the fighters
@@ -120,7 +120,6 @@ public class JeungMovement : MonoBehaviour
 
         // used for crouch
         standingScaleY = transform.localScale.y;
-        myCollider = GetComponent<Collider2D>();
 
         // get opponent's collider and rigidbody
         if (opponent != null)
@@ -305,10 +304,6 @@ public class JeungMovement : MonoBehaviour
         }
     }
 
-    void LateUpdate()
-    {
-        Debug.Log(dashCooldownTimer);
-    }
     private Attacks pickAttack(int strength)
     {
         if(currentState == State.Dash || dashCooldownTimer > 0)
@@ -401,8 +396,8 @@ public class JeungMovement : MonoBehaviour
     // the first rule that matches wins.
     private void ChooseNextState(ref Vector2 velocity, bool onGround)
     {
-        // 1. Dash (on the ground, or in the air if allowed)
-        if (dashRequestDirection != 0 && dashCooldownTimer <= 0f && (onGround || canAirDash))
+        // 1. Dash (on the ground, or in the air if allowed) + no blocking
+        if (dashRequestDirection != 0 && dashCooldownTimer <= 0f && (onGround || canAirDash) && !(currentState == State.Block) && !(currentState == State.Crouch))
         {
             StartDash(dashRequestDirection);
             return;

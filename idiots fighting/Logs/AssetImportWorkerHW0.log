@@ -1,27 +1,27 @@
 Built from 'trunk' branch; Version is '7000.0.0a22 (dbac4d68c4de) revision 14396493'; Using compiler version '195136248'; Build Type 'Release'
-OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 16002 MB
+OS: 'Windows 11  (10.0.26200) Education' Language: 'en' Physical Memory: 7987 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-13T11:21:04Z
+Date: 2026-12-14T07:08:50Z
 
 COMMAND LINE ARGUMENTS:
-C:\Program Files\Unity\Hub\Editor\7000.0.0a22\Editor\Unity.exe
+C:\Program Files\Unity 7000.0.0a22\Editor\Unity.exe
 -adb2
 -batchMode
 -noUpm
 -name
 AssetImportWorkerHW0
 -projectPath
-C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting
+C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-58436
+56986
 -parentPid
-24760
+11576
 -analyticsCloudUserId
-9072493769460
+9072492476036
 -analyticsCloudProjectId
 82fdf810-00fe-4644-aec4-6301ea600bc1
 -analyticsLocalProjectId
@@ -29,24 +29,24 @@ Logs/AssetImportWorkerHW0.log
 -editorAnalyticsEnabled
 1
 -cbmEditorLicense
-ee0bb06f71beab0b9383e82614308f2700d55b37
+f79c63d7e7e10ab9c34b97cd58e23cebe05fc5ea
 -cbmMachineId
-19xZBV+gvZ0YxyV0ecGAoA3rySM=
+ra1moKSG0gTfqGNHd/Ydouoj3XQ=
 -licensingIpc
-LicenseClient-Jeungbeen
+LicenseClient-LukaZimmermannBilić
 -noDiagnosticSwitchPersistentStore
 -coreBusinessMetricsProcessGuid
-0fc020eeb531905498f4dc31744b2e34
+a707eebaaa1281d489e600f100603c46
 -job-worker-count
-11
+1
 -background-job-worker-count
 8
 -asset-garbage-collectors
 1
 -force-d3d12
 -import-worker-d3d12-device-filter
-Successfully changed project path to: C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting
-C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting
+Successfully changed project path to: C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting
+C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
     "memorysetup-temp-allocator-size-gi-baking-worker=262144"
@@ -86,26 +86,27 @@ C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [35596]  Target information:
+Player connection [16416]  Target information:
 
-Player connection [35596]  * "[IP] 192.168.178.125 [Port] 0 [ProcessId] 20048 [Flags] 130 [Guid] 3566144074 [EditorId] 3566144074 [Version] 1048832 [Id] WindowsEditor(7,Chance) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [16416]  * "[IP] 10.21.0.73 [Port] 0 [ProcessId] 12228 [Flags] 130 [Guid] 336121183 [EditorId] 336121183 [Version] 1048832 [Id] WindowsEditor(7,S-1201030BE2N00) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [35596] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [35596] Host joined alternative multi-casting on [225.0.0.222:34997]...
-JobSystem: Creating JobQueue using job-worker-count value 11
+Player connection [16416] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [16416] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 1
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
 Library Redirect Path: Library/
 Initialising UDS system complete:
   - System type: Client
-  - Resource namespace: cd3c5bc746252d1f3ed83a720e343bac
+  - Resource namespace: 7ce3ef6a525c91e28262253d419d462c
   - Shared memory size: 336592896
   - Command buffer id: 1052584
   - Command buffer size: 8192
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
+Refreshing native plugins compatible for Editor in 1098.43 ms, found 3 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -114,32 +115,32 @@ Initialising UDS system complete:
 [Physics::Module] Threading Mode: Multi-Threaded
 Initialize engine version: 7000.0.0a22 (dbac4d68c4de)
 [EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
-[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/Resources/UnitySubsystems
-[Subsystems] Discovering subsystems at path C:/Users/Jeungbeen/Desktop/idiots-fighting/idiots fighting/Assets
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity 7000.0.0a22/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_repository/idiots fighting/Assets
 Forcing GfxDevice: Direct3D 12
-[D3D12 Device Filter] Vendor Name: NVIDIA
-[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4070 Laptop GPU
-[D3D12 Device Filter] Driver Version: 32.0.15.9186
-[D3D12 Device Filter] Feature Level: 12.2
-[D3D12 Device Filter] Graphics Memory: 7948 MB
-[D3D12 Device Filter] Processor Count: 24
-[D3D12 Device Filter] Device Type: Discrete
+[D3D12 Device Filter] Vendor Name: Intel
+[D3D12 Device Filter] Device Name: Intel(R) UHD Graphics
+[D3D12 Device Filter] Driver Version: 31.0.101.5081
+[D3D12 Device Filter] Feature Level: 12.1
+[D3D12 Device Filter] Graphics Memory: 3993 MB
+[D3D12 Device Filter] Processor Count: 4
+[D3D12 Device Filter] Device Type: Integrated
+[D3D12 Device Filter] D3D12 API denied by user filter: {"Processor Count Comparator": Less Than Or Equal To"Processor Count": "4", "Device Type:": Do Not Care}
+Asset import worker: the D3D12 device filter rejected this GPU, ignoring -force-d3d12 and falling back.
 GfxDevice: creating device client; kGfxThreadingModeNonThreaded
-d3d12: failed to query info queue interface (0x80004002).
 Direct3D:
-    Version:         Direct3D 12 [level 12.2]
-    Renderer:        NVIDIA GeForce RTX 4070 Laptop GPU (ID=0x2860)
-    Vendor:          NVIDIA
-    VRAM:            7948 MB
-    App VRAM Budget: 7180 MB
-    Driver:          32.0.15.9186
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) UHD Graphics (ID=0x9a78)
+    Vendor:   Intel
+    VRAM:     3993 MB
+    Driver:   31.0.101.5081
 Initialize CoreCLR
 Initialized ClrProfiler
 CodeReloadManager initialized
 Registering Unity assembly bundles:
-	C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/Managed/UnityEngine/modules-assemblybundle.json
-	C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/assemblybundle.json
-	C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/modules-assemblybundle.json
+	C:/Program Files/Unity 7000.0.0a22/Editor/Data/Managed/UnityEngine/modules-assemblybundle.json
+	C:/Program Files/Unity 7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/assemblybundle.json
+	C:/Program Files/Unity 7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/modules-assemblybundle.json
 Begin MonoManager ReloadAssembly
 Loaded Assemblies : TypeCache.Refresh : performing complete scan for 1-st domain.
 Loaded Assemblies : TypeCache.Refresh : scanning 182 assemblies
@@ -326,26 +327,26 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.BurstModu
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TypeRegistryModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ScriptingModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Scripting'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Primitives'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Http'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Http'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Diagnostics.TraceSource'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Diagnostics.TraceSource'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
 Loaded Assemblies : TypeCache.Refresh : partial scan of changed assemblies
@@ -363,9 +364,9 @@ Loaded Assemblies : TypeCache.Refresh : initializing pseudo-attribute cache
 Loaded Assemblies : Dependency graph REUSED
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 2
 Registering precompiled unity dll's ...
-Register platform support module: C:/Program Files/Unity/Hub/Editor/7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.001289 seconds.
-TypeManager.Initialize took: 56ms
+Register platform support module: C:/Program Files/Unity 7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.320167 seconds.
+TypeManager.Initialize took: 153ms
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -373,61 +374,49 @@ Package Manager log level set to [2]
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 [Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jeungbeen" at "2026-12-13T11:21:06.6399798Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 23704, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić" at "2026-12-14T07:10:16.9336217Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 13244, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              fba1bbd6434a432083d147bb095bb64d
-  Correlation Id:          c38af624708890a1a2633514c0c45fa1
-  External correlation Id: 2079415730896928064
-  Machine Id:              19xZBV+gvZ0YxyV0ecGAoA3rySM=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Jeungbeen" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Jeungbeen-notifications" at "2026-12-13T11:21:06.6967367Z"
+  Session Id:              7c14095f772f42d5a3c1a521bb9115af
+  Correlation Id:          36307911e29bdeafe4a6dd04ff77c87c
+  External correlation Id: 6436038433236038070
+  Machine Id:              ra1moKSG0gTfqGNHd/Ydouoj3XQ=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-LukaZimmermannBilić" (connect: 0.00s, validation: 0.00s, handshake: 0.40s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić-notifications" at "2026-12-14T07:10:17.3381068Z"
 [Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
-  Id: F4-PEZU-D32U-CBX5-P6CS-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: Unlimited
-[Licensing::Module] License group:
-  Id: 9072493769460-UnityPersXXXX
+  Id: 9072492476036-UnityPersXXXX
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 1905ms
-	BeginReloadAssembly (907ms)
-	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (50ms)
-	LoadAllAssembliesAndSetupDomain (49ms)
-		LoadAssemblies (64ms)
-		RebuildTransferFunctionScriptingTraits (5ms)
-		TypeCache.Refresh (593ms)
-			TypeCache.ScanAssembly (543ms)
-		AnalyzeDomain (1ms)
-	FinalizeReload (889ms)
+Code Reload Profiling: 18365ms
+	BeginReloadAssembly (8852ms)
+		CreateAndSetChildDomain (10ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (526ms)
+	LoadAllAssembliesAndSetupDomain (123ms)
+		LoadAssemblies (201ms)
+		RebuildTransferFunctionScriptingTraits (13ms)
+		TypeCache.Refresh (2275ms)
+			TypeCache.ScanAssembly (2141ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (8846ms)
 		SetupLoadedEditorAssemblies (0ms)
-			SetLoadedEditorAssemblies (3ms)
-			BeforeProcessingInitializeOnLoad (94ms)
-			ProcessInitializeOnLoadAttributes (85ms)
-			ProcessInitializeOnLoadMethodAttributes (215ms)
-	Serialization: 71ms
-		Read: 69ms, 3614059 bytes
-		Write: 2ms, 0 bytes
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (6ms)
+			BeforeProcessingInitializeOnLoad (307ms)
+			ProcessInitializeOnLoadAttributes (256ms)
+			ProcessInitializeOnLoadMethodAttributes (6950ms)
+			EditorAssembliesLoaded (6ms)
+	Serialization: 179ms
+		Read: 173ms, 3614659 bytes
+		Write: 5ms, 0 bytes
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] License group:
-  Id: F4-PEZU-D32U-CBX5-P6CS-XXXX
-  Product: Unity Personal
-  Type: ULF
-  Expiration: Unlimited
-[Licensing::Module] License group:
-  Id: 9072493769460-UnityPersXXXX
-  Product: Unity Personal
-  Type: Assigned
-  Expiration: Unlimited
 ========================================================================
 Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
@@ -625,20 +614,21 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UI'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UI'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Linq.Expressions'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Linq.Expressions'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.Specialized'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.Specialized'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Runtime.Serialization.Formatters'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Runtime.Serialization.Formatters'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Linq.Expressions'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Linq.Expressions'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
+[Licensing::Client] Successfully resolved entitlement details
 Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
 Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
 Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
@@ -658,6 +648,7 @@ This message has been deprecated now that the Built-In Render Pipeline is remove
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 12.42 ms, found 3 plugins.
 OnRenderImage was found on LolaRetroEffect
 This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
@@ -676,7 +667,8 @@ Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
 
 [C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
 
-TypeManager.Initialize took: 9ms
+1 assembly load context(s) were not unloaded after a code reload. Objects that keep them alive can cause errors such as 'X cannot be cast to X'. Start the Editor with -enable-alc-leak-detection to report what keeps them alive.
+TypeManager.Initialize took: 303ms
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
@@ -688,331 +680,59 @@ Missing types referenced from component UniversalRenderPipelineGlobalSettings on
 	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 2076ms
-	BeginReloadAssembly (883ms)
-		DisableScriptedObjects (9ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (36ms)
-	LoadAllAssembliesAndSetupDomain (79ms)
-		LoadAssemblies (171ms)
-		TypeCache.Refresh (234ms)
-			TypeCache.ScanAssembly (228ms)
-		AnalyzeDomain (61ms)
-			BuildScriptInfoCaches (58ms)
-	FinalizeReload (1070ms)
+Code Reload Profiling: 93422ms
+	BeginReloadAssembly (72707ms)
+		DisableScriptedObjects (42ms)
+	RebuildNativeTypeToScriptingClass (58ms)
+	initialDomainReloadingComplete (645ms)
+	LoadAllAssembliesAndSetupDomain (826ms)
+		LoadAssemblies (67052ms)
+		RebuildTransferFunctionScriptingTraits (4ms)
+		TypeCache.Refresh (2939ms)
+			TypeCache.ScanAssembly (2843ms)
+		AnalyzeDomain (689ms)
+			BuildScriptInfoCaches (667ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (19187ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (92ms)
-			ProcessInitializeOnLoadAttributes (340ms)
-			ProcessInitializeOnLoadMethodAttributes (157ms)
-			AfterProcessingInitializeOnLoad (5ms)
-	Serialization: 230ms
-		Read: 176ms, 8031529 bytes
-		Write: 54ms, 148559 bytes
+			InitializePlatformSupportModulesInManaged (88ms)
+			SetLoadedEditorAssemblies (19ms)
+			BeforeProcessingInitializeOnLoad (4295ms)
+			ProcessInitializeOnLoadAttributes (6746ms)
+			ProcessInitializeOnLoadMethodAttributes (3261ms)
+			AfterProcessingInitializeOnLoad (32ms)
+			EditorAssembliesLoaded (9ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+	Serialization: 2837ms
+		Read: 2715ms, 8032704 bytes
+		Write: 122ms, 148471 bytes
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.70 seconds
+Refreshing native plugins compatible for Editor in 6.48 ms, found 3 plugins.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5852 unused Assets / (7.5 MB). Loaded Objects now: 6948.
-Memory consumption went from 234.0 MB to 226.6 MB.
-Total: 15.481900 ms (FindLiveObjects: 0.552800 ms CreateObjectMapping: 0.260800 ms MarkObjects: 13.236500 ms  DeleteObjects: 1.300500 ms)
+Unloading 5852 unused Assets / (5.0 MB). Loaded Objects now: 6946.
+Memory consumption went from 210.9 MB to 205.9 MB.
+Total: 120.741600 ms (FindLiveObjects: 4.548000 ms CreateObjectMapping: 1.780500 ms MarkObjects: 105.466800 ms  DeleteObjects: 8.656400 ms)
 
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-13T11:21:09.8779001Z
-  Time since last request: 386.63431739999999 seconds.
-  importAddress: GUID: fc6b53210e1fe1641a4dc39826df449e - Path: Assets/03_Animations/Fighters/Luka/LukaAttackRangedIdle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: fc6b53210e1fe1641a4dc39826df449e - Path: Assets/03_Animations/Fighters/Luka/LukaAttackRangedIdle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: fc6b53210e1fe1641a4dc39826df449e' -> (Import Result ID: '1f82de6155daadaf07cfe1b94d4754d9') in 0.086 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ed190dd991c9386b6825fc3c5541e853 DependenciesID=c20be55e352afae59909d3da96888df3 StaticDependenciesID=3d9f6dba4650d321be7abdc4d791c39a 
+  Time of request: 2026-12-14T07:12:37.4386388Z
+  Time since last request: 330455.62685930001317 seconds.
+  importAddress: GUID: e50c2eaa74358014ba1c282069996d3b - Path: Assets/06_Fonts/brigends-expanded/Brigends Expanded SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e50c2eaa74358014ba1c282069996d3b - Path: Assets/06_Fonts/brigends-expanded/Brigends Expanded SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e50c2eaa74358014ba1c282069996d3b' -> (Import Result ID: '1c05a4b2ba10b5db8edf3eaf8a479c0a') in 1.385 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a8743b5169382ddb872e4635d9f5a788 DependenciesID=db85142af0831a4d87237e94ee9c10ee StaticDependenciesID=4233fd6f948a0f2da6c16b00cc39c762 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-14T07:12:39.0678892Z
+  Time since last request: 0.0000411 seconds.
+  importAddress: GUID: 397ea6713be72774c88f52e777f6ba2b - Path: Assets/06_Fonts/Dela_Gothic_One/DelaGothicOne-Regular SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 397ea6713be72774c88f52e777f6ba2b - Path: Assets/06_Fonts/Dela_Gothic_One/DelaGothicOne-Regular SDF.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 397ea6713be72774c88f52e777f6ba2b' -> (Import Result ID: '3918db5ba5c3d9be7313b0d8d2566acb') in 0.163 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d04852940462db1dca06c969f3b2b69e DependenciesID=1a85b98673e11992c3b64294635dce9f StaticDependenciesID=2577cce10c4b4fdd194ead71a1b2904b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
 Curl error 23: Failure writing output to destination, passed 293 returned 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.8 MB). Loaded Objects now: 6950.
-Memory consumption went from 228.4 MB to 225.6 MB.
-Total: 18.000100 ms (FindLiveObjects: 0.447300 ms CreateObjectMapping: 0.123500 ms MarkObjects: 16.923400 ms  DeleteObjects: 0.347200 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:24:29.3099665Z
-  Time since last request: 199.3329846 seconds.
-  importAddress: GUID: 491706e30b784c64cba3daa9efa530bb - Path: Assets/03_Animations/Fighters/Luka/LukaAttackDashHeavy.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 491706e30b784c64cba3daa9efa530bb - Path: Assets/03_Animations/Fighters/Luka/LukaAttackDashHeavy.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 491706e30b784c64cba3daa9efa530bb' -> (Import Result ID: '124514d5c93b76fa7e0d98bb8339342e') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb071ec0261990bd32d9fd029a9a3fb0 DependenciesID=fb1a79c10bbffb71d3606912d87296e5 StaticDependenciesID=9fdb38cc46272564505ccfe21a520bb8 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:24:57.8215415Z
-  Time since last request: 28.4943307 seconds.
-  importAddress: GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaGrapple.anim - Importer: PreviewImporter
-Importing 'GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaGrapple.anim - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 07e893e43e8c34a409318c967cae8527' -> (Import Result ID: '00b851f5241c205a94da275521749481') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6eaa088fda91e34922ac5a79f4a15b5 DependenciesID=5f1a0b46fc7aec412664c15b24b7f798 StaticDependenciesID=1871e73140c1bcd04848f444658c3383 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:25:06.564385Z
-  Time since last request: 8.7152087 seconds.
-  importAddress: GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaCrouchAttackHeavy.anim - Importer: PreviewImporter
-Importing 'GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaCrouchAttackHeavy.anim - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 07e893e43e8c34a409318c967cae8527' -> (Import Result ID: 'fb7af43d6f6bd87b15cae8937f4eb39c') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6eaa088fda91e34922ac5a79f4a15b5 DependenciesID=4c029482493677f8c2339fe6dfbeeb7b StaticDependenciesID=110eb803f933fa5ef1ea100c1060fd6a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:25:07.3963584Z
-  Time since last request: 0.8181429 seconds.
-  importAddress: GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaCrouchAttackHeavy.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaCrouchAttackHeavy.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 07e893e43e8c34a409318c967cae8527' -> (Import Result ID: 'b27bee730a9307d76de139b8ca14cee0') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=769c622c0bcb1ed899928f3a3cc49e2b DependenciesID=8e1b4057ecca1857cb165c988bb07935 StaticDependenciesID=5da30fa279d184157b451414b74472ee 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:25:17.185252Z
-  Time since last request: 9.7742031 seconds.
-  importAddress: GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaattackCrouchHeavy.anim - Importer: PreviewImporter
-Importing 'GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaattackCrouchHeavy.anim - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 07e893e43e8c34a409318c967cae8527' -> (Import Result ID: 'f26f2175ed2f120e13a8fdbaf1ae5382') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6eaa088fda91e34922ac5a79f4a15b5 DependenciesID=306f831de17ac73272e99c92d37fffbf StaticDependenciesID=1b59d3c25bd5854cc93d69a499da058b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:25:18.1383134Z
-  Time since last request: 0.9397397 seconds.
-  importAddress: GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaattackCrouchHeavy.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaattackCrouchHeavy.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 07e893e43e8c34a409318c967cae8527' -> (Import Result ID: '089b6a051726b50815943e4269dbd7d5') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=463c5c42fbf8051bc91395abbac64ebb DependenciesID=3b01285b17e0f2f3ce1b973d64ee2eaa StaticDependenciesID=1b321cd067b8d34f112da9de9e7c62e6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:25:23.1549994Z
-  Time since last request: 5.0013859 seconds.
-  importAddress: GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaAttackCrouchHeavy.anim - Importer: PreviewImporter
-Importing 'GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaAttackCrouchHeavy.anim - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 07e893e43e8c34a409318c967cae8527' -> (Import Result ID: '1953c843e0c8dd78481ee757b9383240') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6eaa088fda91e34922ac5a79f4a15b5 DependenciesID=0b8136e2d27a5d3a13d21ce6607112c9 StaticDependenciesID=7f2137e8d594b4789fa0d852b5155af5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:25:24.1429936Z
-  Time since last request: 0.9748008 seconds.
-  importAddress: GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaAttackCrouchHeavy.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 07e893e43e8c34a409318c967cae8527 - Path: Assets/03_Animations/Fighters/Luka/LukaAttackCrouchHeavy.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 07e893e43e8c34a409318c967cae8527' -> (Import Result ID: '72072328472a5a7db80aadebe3d06a3c') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a423f6dc7c7da82e715396e7018a390d DependenciesID=8e1e050d1073fbcaac11111f4dec4777 StaticDependenciesID=1ea7e714f41c56cd235a8f9331e3182f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:26:22.0744105Z
-  Time since last request: 57.916614 seconds.
-  importAddress: GUID: 6abe4ea0dc743364fa5d29a8f93a63e0 - Path: Assets/04_Textures/Fighters/Luka/attackdashlight.png - Importer: PreviewImporter
-Importing 'GUID: 6abe4ea0dc743364fa5d29a8f93a63e0 - Path: Assets/04_Textures/Fighters/Luka/attackdashlight.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 6abe4ea0dc743364fa5d29a8f93a63e0' -> (Import Result ID: '5b812973e8beae82d03b325c110f8018') in 0.142 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce21213c5e22caa20aee1ce15e50c49c DependenciesID=b208e7fbe82652e621d1555a9ccea31f StaticDependenciesID=6a48e72d84b5afff7d09e9816f724c13 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:26:23.0574851Z
-  Time since last request: 0.8258596 seconds.
-  importAddress: GUID: 6abe4ea0dc743364fa5d29a8f93a63e0 - Path: Assets/04_Textures/Fighters/Luka/attackdashlight.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 6abe4ea0dc743364fa5d29a8f93a63e0 - Path: Assets/04_Textures/Fighters/Luka/attackdashlight.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 6abe4ea0dc743364fa5d29a8f93a63e0' -> (Import Result ID: 'ddaef48a46c71b55aadcb048ab45175e') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d7fe1592e0a6d1bdbdf649720b51a333 DependenciesID=ff44d11154cc94d4716ed9c24bc38a92 StaticDependenciesID=620c322b94c02a2cf71170fc9cd73077 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6979.
-Memory consumption went from 229.1 MB to 226.3 MB.
-Total: 17.479500 ms (FindLiveObjects: 0.319600 ms CreateObjectMapping: 0.148200 ms MarkObjects: 16.429000 ms  DeleteObjects: 0.427100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:26:41.7804684Z
-  Time since last request: 18.6770048 seconds.
-  importAddress: GUID: 4609fbd04747575429d2af0ee8fec409 - Path: Assets/03_Animations/Fighters/Luka/LukaAttackDashLight.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4609fbd04747575429d2af0ee8fec409 - Path: Assets/03_Animations/Fighters/Luka/LukaAttackDashLight.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4609fbd04747575429d2af0ee8fec409' -> (Import Result ID: '513ffb545b161db4f069b5bdd15f410d') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4021ab673bb548f741e0374e9a84706c DependenciesID=787750b2da24a4601c2bc09e98dd0383 StaticDependenciesID=a77906320d389ce9822e5105e2ecf9fb 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:26:48.1385302Z
-  Time since last request: 6.3418612 seconds.
-  importAddress: GUID: 6bdc557b6b42ae948b21a668efeffe8d - Path: Assets/03_Animations/Fighters/Luka/IMG_7331_11.controller - Importer: PreviewImporter
-Importing 'GUID: 6bdc557b6b42ae948b21a668efeffe8d - Path: Assets/03_Animations/Fighters/Luka/IMG_7331_11.controller - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 6bdc557b6b42ae948b21a668efeffe8d' -> (Import Result ID: '40772e6595718d00e802ceb682eb4f53') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=77b994e51301a17c77e1a84b32f9f6e2 DependenciesID=85a94936043c02d55ba82c1a801f77df StaticDependenciesID=dff25417096cd94ec395d4f75decbe11 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.8 MB). Loaded Objects now: 6979.
-Memory consumption went from 229.1 MB to 226.3 MB.
-Total: 13.605200 ms (FindLiveObjects: 0.312400 ms CreateObjectMapping: 0.096300 ms MarkObjects: 12.772400 ms  DeleteObjects: 0.304600 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:26:50.5660741Z
-  Time since last request: 2.4121243 seconds.
-  importAddress: GUID: c7574b773e61e854186ff88e052877ec - Path: Assets/03_Animations/Fighters/Luka/LukaAttackJumpLight.anim - Importer: PreviewImporter
-Importing 'GUID: c7574b773e61e854186ff88e052877ec - Path: Assets/03_Animations/Fighters/Luka/LukaAttackJumpLight.anim - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: c7574b773e61e854186ff88e052877ec' -> (Import Result ID: '8cc86e7aa649c594be3048d3d86c8f35') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5850f315e064bf2281ad9045ce2854f9 DependenciesID=8d112e63a926c617c97b0cdb175986f9 StaticDependenciesID=4c1b35d0de362e4ebdf04706dc3a6d49 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:26:51.3611758Z
-  Time since last request: 0.7801138 seconds.
-  importAddress: GUID: 4609fbd04747575429d2af0ee8fec409 - Path: Assets/03_Animations/Fighters/Luka/LukaAttackDashLight.anim - Importer: PreviewImporter
-Importing 'GUID: 4609fbd04747575429d2af0ee8fec409 - Path: Assets/03_Animations/Fighters/Luka/LukaAttackDashLight.anim - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 4609fbd04747575429d2af0ee8fec409' -> (Import Result ID: '9f4db255158322034bb7c4927fe01f16') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5232bea077f80ed4c3cf6371c3735908 DependenciesID=d97d414f96b8dd251346e63f77ce9d91 StaticDependenciesID=1e44e7f513844331d5809b1165d432ca 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:28:39.4872308Z
-  Time since last request: 108.11175179999999 seconds.
-  importAddress: GUID: 599bdab12280dd9439866b3d98c7a471 - Path: Assets/04_Textures/Fighters/Luka/attackdashheavy.png - Importer: PreviewImporter
-Importing 'GUID: 599bdab12280dd9439866b3d98c7a471 - Path: Assets/04_Textures/Fighters/Luka/attackdashheavy.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 599bdab12280dd9439866b3d98c7a471' -> (Import Result ID: '22afacd670c8d9a517894108c1b2b79c') in 0.290 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2441d5caa9e05365f8d794c674d639bf DependenciesID=59fc3d9414cbe2d4e2df61016010f8b4 StaticDependenciesID=54b5e9476548105663cc021eaaa88fa0 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 53
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:28:40.4720477Z
-  Time since last request: 0.6807673 seconds.
-  importAddress: GUID: 599bdab12280dd9439866b3d98c7a471 - Path: Assets/04_Textures/Fighters/Luka/attackdashheavy.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 599bdab12280dd9439866b3d98c7a471 - Path: Assets/04_Textures/Fighters/Luka/attackdashheavy.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 599bdab12280dd9439866b3d98c7a471' -> (Import Result ID: 'd2e29f806f3c22dcea6dbd0b60dfb631') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=af208bbdb198c9baa7ea4ef0f9dc53c3 DependenciesID=8f6ab696866b6bf6652ef46878a5b95c StaticDependenciesID=8156cae7e0e79310ecfce561f8536677 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 53
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:28:48.4670208Z
-  Time since last request: 7.9650011 seconds.
-  importAddress: GUID: d202fff6dea549b4fa582430fc61671c - Path: Assets/04_Textures/Fighters/Luka/attackcrouchheavy.png - Importer: PreviewImporter
-Importing 'GUID: d202fff6dea549b4fa582430fc61671c - Path: Assets/04_Textures/Fighters/Luka/attackcrouchheavy.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: d202fff6dea549b4fa582430fc61671c' -> (Import Result ID: '77463b9fcf8c85f7199ef69910ef1640') in 0.070 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=440c7e34686801d7dfecd1134c6f1a9d DependenciesID=c099847afaa2cdd0bfa9fb8a8ac0739c StaticDependenciesID=04479816b651868a1a701f70c8071852 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:28:49.4524752Z
-  Time since last request: 0.9034013 seconds.
-  importAddress: GUID: d202fff6dea549b4fa582430fc61671c - Path: Assets/04_Textures/Fighters/Luka/attackcrouchheavy.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d202fff6dea549b4fa582430fc61671c - Path: Assets/04_Textures/Fighters/Luka/attackcrouchheavy.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d202fff6dea549b4fa582430fc61671c' -> (Import Result ID: 'ba5c5d3409ea73e39819515bca6861aa') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ddd19d6709e0c1352c4126f40a58efb9 DependenciesID=ae77d96b130b65988276dc46c024964e StaticDependenciesID=bd88e783bd0d34423d8dbb10710c2e7c 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 10
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:28:57.7658425Z
-  Time since last request: 8.2929081 seconds.
-  importAddress: GUID: b0881156acb211c4b90c8d6c6bca5808 - Path: Assets/04_Textures/Fighters/Luka/grapple.png - Importer: PreviewImporter
-Importing 'GUID: b0881156acb211c4b90c8d6c6bca5808 - Path: Assets/04_Textures/Fighters/Luka/grapple.png - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: b0881156acb211c4b90c8d6c6bca5808' -> (Import Result ID: 'e87669a112996d50b00c7d62df849112') in 0.155 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4210177c9d884ef8521632771a8f0d69 DependenciesID=f317945486420225004c218d6a1a65cc StaticDependenciesID=0648ab7ca7e907a39962b435c2a94869 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 26
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:28:58.7486973Z
-  Time since last request: 0.816251 seconds.
-  importAddress: GUID: b0881156acb211c4b90c8d6c6bca5808 - Path: Assets/04_Textures/Fighters/Luka/grapple.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b0881156acb211c4b90c8d6c6bca5808 - Path: Assets/04_Textures/Fighters/Luka/grapple.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b0881156acb211c4b90c8d6c6bca5808' -> (Import Result ID: '31b56f391e45047901ec46be0e5c0b52') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c12f004406a05fc12de15b17b9ce9ca DependenciesID=858ed7ca21828976ea0e43ea65344b5a StaticDependenciesID=0418c2b06400a68888eaf74c6a640c81 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 26
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 7058.
-Memory consumption went from 229.8 MB to 227.1 MB.
-Total: 14.625800 ms (FindLiveObjects: 0.425000 ms CreateObjectMapping: 0.111400 ms MarkObjects: 13.629100 ms  DeleteObjects: 0.314100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:29:07.9126819Z
-  Time since last request: 9.1358256 seconds.
-  importAddress: GUID: d4b28fe783815cd499174839ba70d167 - Path: Assets/03_Animations/Fighters/Luka/IMG_7337_23.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d4b28fe783815cd499174839ba70d167 - Path: Assets/03_Animations/Fighters/Luka/IMG_7337_23.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d4b28fe783815cd499174839ba70d167' -> (Import Result ID: '969bfc0fbc17f60529d6e50aab0db194') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=62c0013e0f6860ed3e115d7ca32d8faf DependenciesID=8b8d9770145e8ee801f2b18de906f24d StaticDependenciesID=67fde138a04ab0dc3890545055de7a9d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:29:10.8705473Z
-  Time since last request: 2.9405338 seconds.
-  importAddress: GUID: d4b28fe783815cd499174839ba70d167 - Path: Assets/03_Animations/Fighters/Luka/IMG_7337_23.controller - Importer: PreviewImporter
-Importing 'GUID: d4b28fe783815cd499174839ba70d167 - Path: Assets/03_Animations/Fighters/Luka/IMG_7337_23.controller - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: d4b28fe783815cd499174839ba70d167' -> (Import Result ID: '3b07a1250cc4ed1fcc4ffffb77939327') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6e32f43893734be0a4d515499a9a596b DependenciesID=388fba30b1e8617523de1e60b3ab8967 StaticDependenciesID=9f8ffa110c127794ad7a67c93f4b4617 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 7058.
-Memory consumption went from 229.8 MB to 227.1 MB.
-Total: 13.978400 ms (FindLiveObjects: 0.280400 ms CreateObjectMapping: 0.112600 ms MarkObjects: 13.127700 ms  DeleteObjects: 0.323100 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:29:14.9304974Z
-  Time since last request: 4.0459813 seconds.
-  importAddress: GUID: 2b1d87f55c97c05479c98f0558eb1008 - Path: Assets/03_Animations/Fighters/Luka/LukaGrapple.anim - Importer: PreviewImporter
-Importing 'GUID: 2b1d87f55c97c05479c98f0558eb1008 - Path: Assets/03_Animations/Fighters/Luka/LukaGrapple.anim - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 2b1d87f55c97c05479c98f0558eb1008' -> (Import Result ID: '5b510c8a1c0d56ccd5efc2f8e55ea0f2') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25567429c905c9ee35c7bb8748dff640 DependenciesID=19ca6372ada7f7c17e0a32d36663b007 StaticDependenciesID=bc123961230c207860fe10a3bde63919 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:34:29.580322Z
-  Time since last request: 314.63537480000002 seconds.
-  importAddress: GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a9c676dd2a0cc064dac2273c0d15ca33 - Path: Assets/01_Scenes/Stage.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a9c676dd2a0cc064dac2273c0d15ca33' -> (Import Result ID: 'c24dd0a961b71a08aa4391f23588b252') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fd789b1b5911a284bfbcdee9aa8057c6 DependenciesID=300f0646d04ccecf42510aec46553261 StaticDependenciesID=97fe002ac0dfb7bd7ddf26347226f962 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:34:29.6091293Z
-  Time since last request: 0.0018708 seconds.
-  importAddress: GUID: 2ecf5bf637e578148bb7890f7ef24c1d - Path: Assets/03_Animations/Fighters/Luka/LukaAttackRangedExit.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 2ecf5bf637e578148bb7890f7ef24c1d - Path: Assets/03_Animations/Fighters/Luka/LukaAttackRangedExit.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 2ecf5bf637e578148bb7890f7ef24c1d' -> (Import Result ID: '4b5cbdf627b441144e7ea329f57125ff') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3403e41a3955cd473636b803128be510 DependenciesID=ff9fa66ea288512b4719767971de49d1 StaticDependenciesID=2f14078bb41aac71013325721b26a3a8 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:34:29.6349436Z
-  Time since last request: 0.0020034 seconds.
-  importAddress: GUID: a5f61026b402b5d4384fd4a700092d71 - Path: Assets/03_Animations/Fighters/Luka/LukaAttackRangedEnter.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a5f61026b402b5d4384fd4a700092d71 - Path: Assets/03_Animations/Fighters/Luka/LukaAttackRangedEnter.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a5f61026b402b5d4384fd4a700092d71' -> (Import Result ID: '694b59207be19acd58ebadddbab58c95') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cfac70b480f503ddd5b7c398db4f867d DependenciesID=39d3fc40716fa98c28c4f7b4daf54645 StaticDependenciesID=24d2068fc58625cb292ee05e5b49b108 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-13T11:34:29.6538817Z
-  Time since last request: 0.001448 seconds.
-  importAddress: GUID: 2b1d87f55c97c05479c98f0558eb1008 - Path: Assets/03_Animations/Fighters/Luka/LukaGrapple.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 2b1d87f55c97c05479c98f0558eb1008 - Path: Assets/03_Animations/Fighters/Luka/LukaGrapple.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 2b1d87f55c97c05479c98f0558eb1008' -> (Import Result ID: 'd90c421ff3254f179a45a80c934a9169') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=661508d8f33678c7cf796154add7a95d DependenciesID=662f1b1646e6147377ca72374d3d0d17 StaticDependenciesID=e00c0df8e011864bef29cc9973387e3e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
 Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server

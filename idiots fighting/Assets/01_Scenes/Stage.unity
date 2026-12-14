@@ -161,7 +161,7 @@ CapsuleCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 235743675}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Density: 1
   m_Material: {fileID: 6200000, guid: 2765447a49eb27b468130758944d5a80, type: 2}
@@ -252,6 +252,7 @@ MonoBehaviour:
   crouchHeightMultiplier: 0.6
   spriteFacesRight: 1
   currentState: 0
+  myCollider: {fileID: 671767829}
   animator: {fileID: 671767828}
 --- !u!1 &238066716
 GameObject:
@@ -1232,6 +1233,7 @@ MonoBehaviour:
   crouchHeightMultiplier: 0.6
   spriteFacesRight: 1
   currentState: 0
+  myCollider: {fileID: 0}
   animator: {fileID: 0}
 --- !u!1 &1592757200
 GameObject:
