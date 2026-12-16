@@ -31,6 +31,14 @@ public class JeungMovement : MonoBehaviour
         Special, Ultimate
     }
 
+    private enum Extra
+    {
+        None,
+        Taunt,
+        Win,
+        Enter
+    }
+
     [Header("References")]
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Transform groundCheck; // used to determine when Jeung can jump
