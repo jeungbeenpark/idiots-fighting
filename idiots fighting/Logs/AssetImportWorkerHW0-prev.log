@@ -3,7 +3,7 @@ OS: 'Windows 11  (10.0.26200) Education' Language: 'en' Physical Memory: 7987 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-14T19:11:47Z
+Date: 2026-12-16T12:46:51Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity 7000.0.0a22\Editor\Unity.exe
@@ -17,9 +17,9 @@ C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-55536
+64747
 -parentPid
-17328
+6200
 -analyticsCloudUserId
 9072492476036
 -analyticsCloudProjectId
@@ -36,7 +36,7 @@ ra1moKSG0gTfqGNHd/Ydouoj3XQ=
 LicenseClient-LukaZimmermannBilić
 -noDiagnosticSwitchPersistentStore
 -coreBusinessMetricsProcessGuid
-f9a3f1ded7752ff4aa19a1edf41a1845
+a389fe11a78babe458aa2992ed21b48d
 -job-worker-count
 1
 -background-job-worker-count
@@ -86,12 +86,12 @@ C:/Users/LukaZimmermannBilić/Documents/Programming/unity_games/idiots_fighting_
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [3132]  Target information:
+Player connection [18152]  Target information:
 
-Player connection [3132]  * "[IP] 192.168.178.118 [Port] 0 [ProcessId] 4244 [Flags] 130 [Guid] 1393565898 [EditorId] 1393565898 [Version] 1048832 [Id] WindowsEditor(7,S-1201030BE2N00) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [18152]  * "[IP] 192.168.178.118 [Port] 0 [ProcessId] 6468 [Flags] 130 [Guid] 3884967569 [EditorId] 3884967569 [Version] 1048832 [Id] WindowsEditor(7,S-1201030BE2N00) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [3132] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [3132] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [18152] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [18152] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 1
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -106,7 +106,7 @@ Initialising UDS system complete:
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
-Refreshing native plugins compatible for Editor in 8.88 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 346.53 ms, found 3 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -327,24 +327,24 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.BurstModu
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.TypeRegistryModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.ScriptingModule'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.Scripting'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Http'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Http'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Primitives'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Bee.BeeDriver2'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Http'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Http'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'ExCSS.Unity'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Net.Sockets'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Diagnostics.TraceSource'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Diagnostics.TraceSource'
 Loaded Assemblies : Dependency graph rebuilt
@@ -365,8 +365,8 @@ Loaded Assemblies : Dependency graph REUSED
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 2
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity 7000.0.0a22/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.003855 seconds.
-TypeManager.Initialize took: 129ms
+Registered in 0.140441 seconds.
+TypeManager.Initialize took: 89ms
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -374,17 +374,17 @@ Package Manager log level set to [2]
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 [Licensing::Module] Connecting to the Unity Licensing Client...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić" at "2026-12-14T19:11:55.9643307Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22524, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić" at "2026-12-16T12:47:35.2446022Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 4920, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              080d33e8a2474b13a82d0959e4894c5e
-  Correlation Id:          055dca39414f85998cf03b3c43a09c95
-  External correlation Id: 8423155487962003795
+  Session Id:              af31d35163094be4b82ecda6bc404392
+  Correlation Id:          052ca4c501696b6ead658866ab0a97d4
+  External correlation Id: 3441032394309283617
   Machine Id:              ra1moKSG0gTfqGNHd/Ydouoj3XQ=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-LukaZimmermannBilić" (connect: 0.00s, validation: 0.00s, handshake: 0.28s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić-notifications" at "2026-12-14T19:11:56.248957Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-LukaZimmermannBilić" (connect: 0.01s, validation: 0.00s, handshake: 0.27s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LukaZimmermannBilić-notifications" at "2026-12-16T12:47:35.5156116Z"
 [Licensing::Module] The re-connection attempt was successful.
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -393,28 +393,29 @@ ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
   Type: Assigned
   Expiration: Unlimited
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 7939ms
-	BeginReloadAssembly (3789ms)
+Code Reload Profiling: 11549ms
+	BeginReloadAssembly (5570ms)
 		CreateAndSetChildDomain (3ms)
-	RebuildNativeTypeToScriptingClass (18ms)
-	initialDomainReloadingComplete (189ms)
-	LoadAllAssembliesAndSetupDomain (287ms)
-		LoadAssemblies (260ms)
-		RebuildTransferFunctionScriptingTraits (9ms)
-		TypeCache.Refresh (2173ms)
-			TypeCache.ScanAssembly (2047ms)
-		AnalyzeDomain (4ms)
-	FinalizeReload (3657ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (361ms)
+	LoadAllAssembliesAndSetupDomain (100ms)
+		LoadAssemblies (216ms)
+		RebuildTransferFunctionScriptingTraits (10ms)
+		TypeCache.Refresh (1552ms)
+			TypeCache.ScanAssembly (1424ms)
+		AnalyzeDomain (6ms)
+			BuildScriptInfoCaches (4ms)
+	FinalizeReload (5503ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (4ms)
-			SetLoadedEditorAssemblies (6ms)
-			BeforeProcessingInitializeOnLoad (249ms)
-			ProcessInitializeOnLoadAttributes (184ms)
-			ProcessInitializeOnLoadMethodAttributes (1920ms)
-			EditorAssembliesLoaded (7ms)
-	Serialization: 183ms
-		Read: 179ms, 3614659 bytes
-		Write: 4ms, 0 bytes
+			InitializePlatformSupportModulesInManaged (3ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (174ms)
+			ProcessInitializeOnLoadAttributes (149ms)
+			ProcessInitializeOnLoadMethodAttributes (4302ms)
+			EditorAssembliesLoaded (4ms)
+	Serialization: 123ms
+		Read: 120ms, 3614659 bytes
+		Write: 2ms, 0 bytes
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 ========================================================================
@@ -614,18 +615,18 @@ Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Assembly-CSharp'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'Unity.InputSystem'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEditor.UI'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'UnityEngine.UI'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
-Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Linq.Expressions'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Linq.Expressions'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.TypeConverter'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.ComponentModel.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Private.CoreLib'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.NonGeneric'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Runtime.Serialization.Formatters'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Runtime.Serialization.Formatters'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Sockets'
 Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Collections.Specialized'
 Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Collections.Specialized'
-Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Net.Primitives'
+Loaded Assemblies : TypeCache.Refresh : creating new Records for additional assembly 'System.Linq.Expressions'
+Loaded Assemblies : TypeCache.Refresh : scanning assembly 'System.Linq.Expressions'
 Loaded Assemblies : Dependency graph rebuilt
 Loaded Assemblies : TypeCache.Refresh : DONE! age = 0
 Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
@@ -647,7 +648,7 @@ This message has been deprecated now that the Built-In Render Pipeline is remove
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 5.65 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 4.75 ms, found 3 plugins.
 OnRenderImage was found on LolaRetroEffect
 This message has been deprecated now that the Built-In Render Pipeline is removed. Unity will stop calling it in a later version.
 To create custom fullscreen effects, use a ScriptableRenderPass in the Universal Render Pipeline or a Fullscreen Custom Pass in the High Definition Render Pipeline instead
@@ -666,7 +667,7 @@ Unity.Private.Scripting.CodeReload.CodeReloadManager.InternalEndReload()
 
 [C:\build\output\unity\unity\Runtime\Mono\MonoScriptCache.cpp line 343]
 
-TypeManager.Initialize took: 40ms
+TypeManager.Initialize took: 25ms
 1 assembly load context(s) were not unloaded after a code reload. Objects that keep them alive can cause errors such as 'X cannot be cast to X'. Start the Editor with -enable-alc-leak-detection to report what keeps them alive.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -679,55 +680,91 @@ Missing types referenced from component UniversalRenderPipelineGlobalSettings on
 	UnityEngine.Rendering.DynamicAmbientProbeResources, Unity.DynamicAmbientProbe.Runtime (1 object)
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-Code Reload Profiling: 12261ms
-	BeginReloadAssembly (3686ms)
-		DisableScriptedObjects (29ms)
-	RebuildNativeTypeToScriptingClass (45ms)
-	initialDomainReloadingComplete (286ms)
-	LoadAllAssembliesAndSetupDomain (252ms)
-		LoadAssemblies (535ms)
-		TypeCache.Refresh (1154ms)
-			TypeCache.ScanAssembly (1129ms)
-		AnalyzeDomain (191ms)
-			BuildScriptInfoCaches (186ms)
-			ResolveRequiredComponents (3ms)
-	FinalizeReload (7991ms)
+Code Reload Profiling: 14732ms
+	BeginReloadAssembly (10962ms)
+		DisableScriptedObjects (30ms)
+	RebuildNativeTypeToScriptingClass (19ms)
+	initialDomainReloadingComplete (293ms)
+	LoadAllAssembliesAndSetupDomain (289ms)
+		LoadAssemblies (9137ms)
+		TypeCache.Refresh (630ms)
+			TypeCache.ScanAssembly (617ms)
+		AnalyzeDomain (245ms)
+			BuildScriptInfoCaches (240ms)
+	FinalizeReload (3169ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (4ms)
-			SetLoadedEditorAssemblies (36ms)
-			BeforeProcessingInitializeOnLoad (712ms)
-			ProcessInitializeOnLoadAttributes (2084ms)
-			ProcessInitializeOnLoadMethodAttributes (832ms)
-			AfterProcessingInitializeOnLoad (14ms)
-		AwakeInstancesAfterBackupRestoration (9ms)
-	Serialization: 1329ms
-		Read: 1164ms, 8032704 bytes
-		Write: 165ms, 148471 bytes
+			SetLoadedEditorAssemblies (5ms)
+			BeforeProcessingInitializeOnLoad (119ms)
+			ProcessInitializeOnLoadAttributes (731ms)
+			ProcessInitializeOnLoadMethodAttributes (549ms)
+			AfterProcessingInitializeOnLoad (9ms)
+		AwakeInstancesAfterBackupRestoration (3ms)
+	Serialization: 722ms
+		Read: 547ms, 8032704 bytes
+		Write: 174ms, 148471 bytes
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.10 seconds
-Refreshing native plugins compatible for Editor in 7.31 ms, found 3 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.09 seconds
+Refreshing native plugins compatible for Editor in 85.47 ms, found 3 plugins.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 5852 unused Assets / (6.0 MB). Loaded Objects now: 6946.
-Memory consumption went from 210.3 MB to 204.3 MB.
-Total: 89.805700 ms (FindLiveObjects: 2.981600 ms CreateObjectMapping: 8.032700 ms MarkObjects: 63.837200 ms  DeleteObjects: 13.916300 ms)
+Unloading 5852 unused Assets / (6.6 MB). Loaded Objects now: 6946.
+Memory consumption went from 210.5 MB to 203.9 MB.
+Total: 55.697300 ms (FindLiveObjects: 1.765000 ms CreateObjectMapping: 1.230300 ms MarkObjects: 47.494500 ms  DeleteObjects: 4.631500 ms)
 
 ========================================================================
 Received Import Request.
-  Time of request: 2026-12-14T19:12:15.830463Z
-  Time since last request: 373637.91207369999029 seconds.
-  importAddress: GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovement.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d0c99e8344dbed0489b4883d230923d4 - Path: Assets/02_Scripts/Idiots/JeungMovement.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d0c99e8344dbed0489b4883d230923d4' -> (Import Result ID: 'f6a367d4659af90924b157b55a22910a') in 0.302 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d992e89904f1cb321dffad657f911946 DependenciesID=e90f4d19d5969242c695b07dd9204588 StaticDependenciesID=85dd3b1e49833a5c53e8e07a840a9152 
+  Time of request: 2026-12-16T12:48:12.1403881Z
+  Time since last request: 523394.84068470000057 seconds.
+  importAddress: GUID: 739ecbed3a730844493830ca20a78b9b - Path: Assets/04_Textures/Fighters/Luka/walkback.png - Importer: PreviewImporter
+Importing 'GUID: 739ecbed3a730844493830ca20a78b9b - Path: Assets/04_Textures/Fighters/Luka/walkback.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Curl error 23: Failure writing output to destination, passed 293 returned 0
+Imported 'GUID: 739ecbed3a730844493830ca20a78b9b' -> (Import Result ID: 'c24e7f466ae24c2f0ef00e54cf8af9ea') in 0.222 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=47fd9aaa95eb68164847bc2eeb851ee3 DependenciesID=a9029ef860c5b73f1f7b6353ee7b974b StaticDependenciesID=ee1ea9c67885918d3b213d56c8810c62 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+Curl error 23: Failure writing output to destination, passed 293 returned 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T13:36:52.3429921Z
+  Time since last request: 2919.93903170000021 seconds.
+  importAddress: GUID: 2765447a49eb27b468130758944d5a80 - Path: Assets/08_Materials/NoFriction.physicsMaterial2D - Importer: PreviewImporter
+Importing 'GUID: 2765447a49eb27b468130758944d5a80 - Path: Assets/08_Materials/NoFriction.physicsMaterial2D - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2765447a49eb27b468130758944d5a80' -> (Import Result ID: 'cab099705575a14e078c88f9971bce7b') in 0.097 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a41c049537ba0ca87846c0c144b7f632 DependenciesID=ba6ff6321b8f04f63c31a9a067f5a54e StaticDependenciesID=fcb9e3a1ca0fa0d35079bc6faa2b1148 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T13:53:15.6773334Z
+  Time since last request: 982.81501679999997 seconds.
+  importAddress: GUID: b63366ada09df5746a0e96a9140d503d - Path: Assets/03_Animations/Fighters - Importer: PreviewImporter
+Importing 'GUID: b63366ada09df5746a0e96a9140d503d - Path: Assets/03_Animations/Fighters - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b63366ada09df5746a0e96a9140d503d' -> (Import Result ID: 'b7d6136645369e919e1c4a22a8caa5bf') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b1fa24d765511eaaa41ee23987e7b93c DependenciesID=ba8b1cd4a2f240396eabd00d37e25649 StaticDependenciesID=7acbc4558bfdac7279a1c7a9b864e2d9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T13:53:16.254178Z
+  Time since last request: 0.5281086 seconds.
+  importAddress: GUID: db93cc7e87ceabf4da62efe03d52d2f6 - Path: Assets/03_Animations/Fighters/a - Importer: PreviewImporter
+Importing 'GUID: db93cc7e87ceabf4da62efe03d52d2f6 - Path: Assets/03_Animations/Fighters/a - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: db93cc7e87ceabf4da62efe03d52d2f6' -> (Import Result ID: '10510b338c9604525bc031b347e3b3aa') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c64fb1f4986acd54a9c012e8d81511b9 DependenciesID=89dcfcdef1d0f66cca339f77de395b4d StaticDependenciesID=05b962751a9af448eebca83019fb224a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-16T13:53:16.7185525Z
+  Time since last request: 0.4219366 seconds.
+  importAddress: GUID: 66fc7062531f35a49bb0b9d1afaa42a6 - Path: Assets/03_Animations/Fighters/Luka - Importer: PreviewImporter
+Importing 'GUID: 66fc7062531f35a49bb0b9d1afaa42a6 - Path: Assets/03_Animations/Fighters/Luka - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 66fc7062531f35a49bb0b9d1afaa42a6' -> (Import Result ID: '7527349a02a642165134be9218ce5ef3') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a517a8c8d0162a0e4edfc94c6e776876 DependenciesID=7ed2014dc8aab040d12b4abbf18f3d8f StaticDependenciesID=7d5a6b10e2dbf63bf947a45d5943ad79 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
-Refreshing native plugins compatible for Editor in 92.75 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 4.32 ms, found 3 plugins.
 Unloading 16 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 17 unused Assets / (2.7 MB). Loaded Objects now: 6948.
-Memory consumption went from 204.4 MB to 201.8 MB.
-Total: 230.705200 ms (FindLiveObjects: 2.843800 ms CreateObjectMapping: 1.304500 ms MarkObjects: 224.149200 ms  DeleteObjects: 1.988800 ms)
+Unloading 16 unused Assets / (2.7 MB). Loaded Objects now: 6965.
+Memory consumption went from 205.2 MB to 202.5 MB.
+Total: 331.646900 ms (FindLiveObjects: 8.658800 ms CreateObjectMapping: 1.786000 ms MarkObjects: 319.542400 ms  DeleteObjects: 1.126300 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Editor is closing down
