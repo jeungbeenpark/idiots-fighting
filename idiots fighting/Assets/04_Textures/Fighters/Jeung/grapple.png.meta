@@ -138,12 +138,12 @@ TextureImporter:
       name: IMG_7381_0
       rect:
         serializedVersion: 2
-        x: 39
-        y: 460
-        width: 140
-        height: 202
+        x: 0
+        y: 447
+        width: 174
+        height: 238
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -161,11 +161,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 269
-        y: 460
+        y: 445
         width: 99
-        height: 216
+        height: 242
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -183,11 +183,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 497
-        y: 460
+        y: 444
         width: 82
-        height: 219
+        height: 245
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -205,11 +205,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 724
-        y: 460
+        y: 445
         width: 85
-        height: 218
+        height: 242
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -227,11 +227,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 954
-        y: 460
+        y: 444
         width: 86
-        height: 218
+        height: 242
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -249,11 +249,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1185
-        y: 460
+        y: 447
         width: 86
-        height: 219
+        height: 238
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -271,11 +271,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 1417
-        y: 460
+        y: 449
         width: 87
-        height: 223
+        height: 236
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -292,12 +292,12 @@ TextureImporter:
       name: IMG_7381_7
       rect:
         serializedVersion: 2
-        x: 1650
-        y: 460
-        width: 96
-        height: 226
+        x: 1639
+        y: 447
+        width: 107
+        height: 239
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -314,12 +314,12 @@ TextureImporter:
       name: IMG_7381_8
       rect:
         serializedVersion: 2
-        x: 36
-        y: 76
-        width: 118
-        height: 219
+        x: 3
+        y: 63
+        width: 151
+        height: 232
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -336,12 +336,12 @@ TextureImporter:
       name: IMG_7381_9
       rect:
         serializedVersion: 2
-        x: 269
-        y: 76
-        width: 134
-        height: 204
+        x: 222
+        y: 63
+        width: 181
+        height: 234
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -358,12 +358,12 @@ TextureImporter:
       name: IMG_7381_10
       rect:
         serializedVersion: 2
-        x: 503
-        y: 76
-        width: 140
-        height: 202
+        x: 450
+        y: 63
+        width: 193
+        height: 235
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -380,12 +380,12 @@ TextureImporter:
       name: IMG_7381_11
       rect:
         serializedVersion: 2
-        x: 734
-        y: 76
-        width: 142
-        height: 202
+        x: 677
+        y: 63
+        width: 199
+        height: 234
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -402,7 +402,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: bf45072a33584b048bfc454aca9240c1
     internalID: 0
     vertices: []
     indices: 

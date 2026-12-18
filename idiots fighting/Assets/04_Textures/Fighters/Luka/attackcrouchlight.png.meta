@@ -172,7 +172,7 @@ TextureImporter:
         serializedVersion: 2
         x: 502
         y: 73
-        width: 134
+        width: 172
         height: 236
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -194,7 +194,7 @@ TextureImporter:
         serializedVersion: 2
         x: 736
         y: 79
-        width: 131
+        width: 172
         height: 229
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -216,7 +216,7 @@ TextureImporter:
         serializedVersion: 2
         x: 975
         y: 79
-        width: 145
+        width: 170
         height: 227
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -238,7 +238,7 @@ TextureImporter:
         serializedVersion: 2
         x: 1235
         y: 77
-        width: 103
+        width: 119
         height: 231
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -260,7 +260,7 @@ TextureImporter:
         serializedVersion: 2
         x: 1482
         y: 79
-        width: 94
+        width: 103
         height: 229
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
