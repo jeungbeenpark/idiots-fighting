@@ -55,9 +55,10 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
         public float hitEnd;          // when the hitbox switches OFF
         public float forwardSpeed;    // how fast Jeung slides forward during the attack
         public bool inAir;            // true = jump attack: keeps air momentum and ends on landing
+        public bool spawnsChessPiece; // true = drops a chess piece on the opponent (Luka's special attack)
 
         public AttackData(string animationName, string hitboxName, HitStrength strength,
-                          float hitStart, float hitEnd, float forwardSpeed = 0f, bool inAir = false)
+                          float hitStart, float hitEnd, float forwardSpeed = 0f, bool inAir = false, bool spawnsChessPiece = false)
         {
             this.animationName = animationName;
             this.hitboxName = hitboxName;
@@ -66,6 +67,7 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
             this.hitEnd = hitEnd;
             this.forwardSpeed = forwardSpeed;
             this.inAir = inAir;
+            this.spawnsChessPiece = spawnsChessPiece;
         }
     }
 
@@ -121,6 +123,16 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
     [SerializeField] private float knockbackDecay = 20f;
     [Tooltip("How long Jeung lies on the ground before getting up")]
     [SerializeField] private float downTime = 0.6f;
+
+    [Header("Special attack (chess piece)")]
+    [Tooltip("The chess piece prefab (a GameObject with the FallingChessPiece script)")]
+    [SerializeField] private FallingChessPiece chessPiecePrefab;
+    [Tooltip("The camera the game is actually shown with (Main Camera or Game Camera). Used to find the top and bottom of the screen.")]
+    [SerializeField] private Camera viewCamera;
+    [Tooltip("How far above the top edge of the screen the piece appears")]
+    [SerializeField] private float spawnMarginAboveScreen = 2f;
+    [Tooltip("The dead zone starts this far below the bottom edge of the screen. Pieces are removed there.")]
+    [SerializeField] private float despawnMarginBelowScreen = 2f;
 
     [Header("Health and block meter")]
     [SerializeField] private float maxHealth = 130f;
@@ -198,6 +210,7 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
     private float attackDuration = 0.5f;
     private bool hitboxIsActive;
     private bool attackHasHit;
+    private bool chessPieceSpawned;
     private Dictionary<Attacks, AttackData> attackTable;
     private Dictionary<Attacks, Collider2D> hitboxes = new Dictionary<Attacks, Collider2D>();
     private List<Collider2D> overlapResults = new List<Collider2D>();
@@ -807,10 +820,11 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
             { Attacks.JumpHeavy,   new AttackData("LukaAttackJumpHeavy",   "LukaAttackJumpHeavyHB",   HitStrength.Medium, 0.30f, 0.75f, 0f, true) },
             { Attacks.DashLight,   new AttackData("LukaAttackDashLight",   "LukaAttackDashLightHB",   HitStrength.Light,  0.20f, 0.50f, 6f) },
             { Attacks.DashHeavy,   new AttackData("LukaAttackDashHeavy",   "LukaAttackDashHeavyHB",   HitStrength.Medium, 0.30f, 0.60f, 5f) },
-            // These three have no hitbox object yet. They play their animation but can't hit anything.
-            // Create a hitbox with exactly the name below and they start hitting.
+            // Ranged and Ultimate have no hitbox object yet. They play their animation but can't hit anything.
+            // Create a hitbox with exactly the name given here and they start hitting.
+            // Special has no melee hitbox (name = null): it drops a chess piece instead, see SpawnChessPiece().
             { Attacks.Ranged,      new AttackData("LukaAttackRangedIdle",  "LukaAttackRangedHB",      HitStrength.Medium, 0.30f, 0.60f) },
-            { Attacks.Special,     new AttackData("LukaAttackSpecial",     "LukaAttackSpecialHB",     HitStrength.Launch, 0.30f, 0.60f) },
+            { Attacks.Special,     new AttackData("LukaAttackSpecial",     null,                      HitStrength.Launch, 0.30f, 0.60f, 0f, false, true) },
             { Attacks.Ultimate,    new AttackData("LukaAttackUlt",         "LukaAttackUltimateHB",    HitStrength.Ultimate, 0.40f, 0.70f) },
         };
     }
@@ -823,6 +837,8 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
 
         foreach (var pair in attackTable)
         {
+            if (string.IsNullOrEmpty(pair.Value.hitboxName)) continue; // this attack has no hitbox on purpose
+
             Collider2D found = null;
             foreach (Collider2D c in allColliders)
             {
@@ -866,6 +882,7 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
         hitboxes.TryGetValue(attack, out currentHitbox); // stays null if this attack has no hitbox (yet)
         hitboxIsActive = false;
         attackHasHit = false;
+        chessPieceSpawned = false;
 
         attackDuration = Mathf.Max(0.05f, GetClipLength(currentAttackData.animationName, 0.5f));
         attackTimer = attackDuration;
@@ -883,6 +900,13 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
         bool shouldBeActive = progress >= currentAttackData.hitStart && progress < currentAttackData.hitEnd;
         SetHitboxActive(shouldBeActive);
 
+        // Special attack: the chess piece is dropped when the "active" part of the animation starts
+        if (currentAttackData.spawnsChessPiece && !chessPieceSpawned && progress >= currentAttackData.hitStart)
+        {
+            chessPieceSpawned = true;
+            SpawnChessPiece();
+        }
+
         // One attack can only hit once
         if (hitboxIsActive && !attackHasHit)
             CheckForHit();
@@ -899,6 +923,44 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
 
         currentHitbox.gameObject.SetActive(active);
         hitboxIsActive = active;
+    }
+
+    // Spawns a random chess piece directly above the opponent, above the top edge of the screen.
+    // The piece falls by itself (see FallingChessPiece) and removes itself in the dead zone below the screen.
+    private void SpawnChessPiece()
+    {
+        if (opponent == null) return;
+
+        if (chessPiecePrefab == null)
+        {
+            Debug.LogWarning($"{name}: no chess piece prefab assigned (see 'Special attack' in the Inspector).", this);
+            return;
+        }
+
+        float x = opponentCollider != null ? opponentCollider.bounds.center.x : opponent.position.x;
+        float z = opponent.position.z;
+
+        // Top and bottom edge of what the camera shows
+        float spawnY;
+        float despawnY;
+        Camera cam = viewCamera != null ? viewCamera : Camera.main;
+        if (cam != null)
+        {
+            float depth = Mathf.Abs(cam.transform.position.z - z);
+            float topY = cam.ViewportToWorldPoint(new Vector3(0.5f, 1f, depth)).y;
+            float bottomY = cam.ViewportToWorldPoint(new Vector3(0.5f, 0f, depth)).y;
+            spawnY = topY + spawnMarginAboveScreen;
+            despawnY = bottomY - despawnMarginBelowScreen;
+        }
+        else
+        {
+            Debug.LogWarning($"{name}: no camera found for the chess piece, using fixed heights. Assign 'View Camera'.", this);
+            spawnY = opponent.position.y + 15f;
+            despawnY = opponent.position.y - 15f;
+        }
+
+        FallingChessPiece piece = Instantiate(chessPiecePrefab, new Vector3(x, spawnY, z), Quaternion.identity);
+        piece.Launch(transform, despawnY);
     }
 
     // Asks the physics engine: is the (active) hitbox touching the opponent right now?
@@ -930,7 +992,7 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
         // Can't be hit when already defeated, while lying on the ground, or while flying through the air
         if (isDefeated) return;
         if (currentState == State.Down) return;
-        //if (currentState == State.Hurt && hurtType == HurtType.Fling) return;
+        if (currentState == State.Hurt && hurtType == HurtType.Fling) return;
 
         // Blocking
         bool guardBroken = false;

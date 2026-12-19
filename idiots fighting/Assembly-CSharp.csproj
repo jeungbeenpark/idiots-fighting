@@ -63,6 +63,7 @@
     <Compile Include="Assets\02_Scripts\Misc\DestroyObjectOnLoad.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonRegister.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\TrainingDummyScript.cs" />
+    <Compile Include="Assets\FallingChessPiece.cs" />
     <Compile Include="Assets\02_Scripts\Sounds\AudioFade.cs" />
     <Compile Include="Assets\02_Scripts\UI\BackgroundParallax.cs" />
     <Compile Include="Assets\02_Scripts\Scene\SceneTransition.cs" />
