@@ -2,7 +2,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class JeungMovement : MonoBehaviour, IHittable
+public class JeungMovement : MonoBehaviour, IHittable, IWinner
 {
     // all states -> is always in one of these
     private enum State
@@ -43,7 +43,7 @@ public class JeungMovement : MonoBehaviour, IHittable
     private enum AttackButton { None, Light, Heavy, Special, Ultimate }
 
     // which reaction is playing while we are in the Hurt state
-    private enum HurtType { Light, Medium, Air, Fling }
+    private enum HurtType { Light, Medium, Air, Fling, BlockBreak }
 
     // Everything we need to know about ONE attack. The numbers live in BuildAttackTable().
     private class AttackData
@@ -122,6 +122,24 @@ public class JeungMovement : MonoBehaviour, IHittable
     [Tooltip("How long Jeung lies on the ground before getting up")]
     [SerializeField] private float downTime = 0.6f;
 
+    [Header("Health and block meter")]
+    [SerializeField] private float maxHealth = 130f;
+    [SerializeField] private float maxBlockMeter = 100f;
+    [Tooltip("Block meter points refilled per second while NOT blocking and NOT attacking")]
+    [SerializeField] private float blockRegenPerSecond = 30f;
+
+    [Header("Damage taken (health)")]
+    [SerializeField] private float lightDamage = 7f;
+    [SerializeField] private float mediumDamage = 12f;
+    [SerializeField] private float flingDamage = 15f;
+    [SerializeField] private float ultimateDamage = 30f;
+
+    [Header("Block meter cost of a blocked hit")]
+    [Tooltip("Ultimates are not listed here: they always drain the whole meter and connect anyway")]
+    [SerializeField] private float lightBlockCost = 30f;
+    [SerializeField] private float mediumBlockCost = 40f;
+    [SerializeField] private float flingBlockCost = 70f;
+
     [Header("Animation names (must match the state names in the Animator window)")]
     [Tooltip("The standing idle state. After an attack/hit the Animator restarts here and your bool transitions take over.")]
     [SerializeField] private string idleAnimation = "LukaIdle";
@@ -131,6 +149,8 @@ public class JeungMovement : MonoBehaviour, IHittable
     [SerializeField] private string flingAnimation = "LukaFling";
     [SerializeField] private string downAnimation = "LukaDown";
     [SerializeField] private string recoverAnimation = "LukaRecover";
+    [SerializeField] private string blockBreakAnimation = "LukaHurtBlock";
+    [SerializeField] private string winAnimation = "LukaWin";
 
     [Header("Facing")]
     [Tooltip("Tick this if your sprite artwork faces right by default.")]
@@ -139,6 +159,8 @@ public class JeungMovement : MonoBehaviour, IHittable
     [Header("Debug")]
     [Tooltip("Just for watching in Play Mode. Don't change it by hand.")]
     [SerializeField] private State currentState = State.Idle;
+    [SerializeField] private float health;
+    [SerializeField] private float blockMeter;
 
     // Facing
     private bool isFacingRight = true;
@@ -190,6 +212,13 @@ public class JeungMovement : MonoBehaviour, IHittable
     private bool gettingUp;
     private bool onGroundNow;
 
+    // Fight state
+    private bool isDefeated;        // health reached 0: stays down for good
+    private bool winPending;        // the opponent was defeated: play the win animation soon
+    private Extra currentExtra = Extra.None;
+    private float extraTimer;
+    private HitFlash hitFlash;
+
     // Animation
     private bool animatedByCode; // true while an animation that CODE started is playing (attack, hurt...)
     private Dictionary<string, float> clipLengths = new Dictionary<string, float>();
@@ -199,6 +228,7 @@ public class JeungMovement : MonoBehaviour, IHittable
     private Collider2D opponentCollider;
     private Rigidbody2D opponentRb;
     private IHittable opponentHittable;
+    private IWinner opponentWinner;
     private const float OpponentSkin = 0.02f; // small gap kept between the fighters
 
     [SerializeField]private Animator animator;
@@ -218,9 +248,10 @@ public class JeungMovement : MonoBehaviour, IHittable
         // get opponent's collider and rigidbody
         if (opponent != null)
         {
-            opponentCollider = opponent.GetComponent<Collider2D>();
+            opponentCollider = FindBodyCollider(opponent);
             opponentRb = opponent.GetComponent<Rigidbody2D>();
             opponentHittable = opponent.GetComponent<IHittable>();
+            opponentWinner = opponent.GetComponent<IWinner>();
 
             if (opponentCollider == null || myCollider == null)
                 Debug.LogWarning($"{name}: both fighters need a Collider2D on the same object as this script's Rigidbody2D, otherwise the no-pushing check is skipped.", this);
@@ -241,6 +272,12 @@ public class JeungMovement : MonoBehaviour, IHittable
         SetUpHitboxes();
         hitFilter = new ContactFilter2D();
         hitFilter.NoFilter();
+
+        // health, block meter and the white glow when hit
+        health = maxHealth;
+        blockMeter = maxBlockMeter;
+        hitFlash = GetComponent<HitFlash>();
+        if (hitFlash == null) hitFlash = gameObject.AddComponent<HitFlash>();
 
         // Start out facing the opponent if there is one
         bool startFacingRight = isFacingRight;
@@ -298,6 +335,10 @@ public class JeungMovement : MonoBehaviour, IHittable
             dashCooldownTimer -= Time.fixedDeltaTime;
             dashAttackTimer -= Time.fixedDeltaTime;
         }
+
+        // The block meter refills while we are neither blocking nor attacking
+        if (currentState != State.Block && currentState != State.Attack)
+            blockMeter = Mathf.Min(maxBlockMeter, blockMeter + blockRegenPerSecond * Time.fixedDeltaTime);
 
         // STEP 1: should we switch to a different state?
         UpdateState(ref velocity, onGround);
@@ -433,6 +474,10 @@ public class JeungMovement : MonoBehaviour, IHittable
             case State.Down:
                 BeginDown();
                 break;
+
+            case State.Extra:
+                BeginExtra();
+                break;
         }
 
         // Later, once we have animations:
@@ -547,9 +592,9 @@ public class JeungMovement : MonoBehaviour, IHittable
 
             case State.Hurt:
                 hurtTimer -= Time.fixedDeltaTime;
-                if (hurtType == HurtType.Fling)
+                if (hurtType == HurtType.Fling || isDefeated)
                 {
-                    // Flying: we are done when we land (after a short minimum time)
+                    // Flying (or defeated): we are done when we land (after a short minimum time)
                     if (hurtTimer <= 0f && onGround)
                         ChangeState(State.Down);
                 }
@@ -559,7 +604,20 @@ public class JeungMovement : MonoBehaviour, IHittable
                 }
                 break;
 
+            case State.Extra:
+                // e.g. the win animation: nothing else is possible until it is finished
+                extraTimer -= Time.fixedDeltaTime;
+                if (extraTimer <= 0f)
+                {
+                    currentExtra = Extra.None;
+                    ChooseNextState(ref velocity, onGround);
+                }
+                break;
+
             case State.Down:
+                // A defeated fighter stays down for good
+                if (isDefeated) break;
+
                 // first lying on the ground, then getting up
                 downTimer -= Time.fixedDeltaTime;
                 if (downTimer <= 0f)
@@ -583,7 +641,16 @@ public class JeungMovement : MonoBehaviour, IHittable
     // the first rule that matches wins.
     private void ChooseNextState(ref Vector2 velocity, bool onGround)
     {
-        // Attack: checked first, so jump attacks can start in the air and crouch attacks while crouching
+        // Won the round? Celebrate first (waits until we are standing on the ground)
+        if (winPending && onGround)
+        {
+            winPending = false;
+            currentExtra = Extra.Win;
+            ChangeState(State.Extra, true);
+            return;
+        }
+
+        // Attack: checked before the movement rules, so jump attacks can start in the air and crouch attacks while crouching
         if (attackBufferTimer > 0f)
         {
             Attacks attack = PickAttack(bufferedButton, onGround);
@@ -707,6 +774,12 @@ public class JeungMovement : MonoBehaviour, IHittable
                 }
                 break;
 
+            case State.Extra:
+                velocity.x = 0f;
+                jumpBufferTimer = 0f;
+                attackBufferTimer = 0f;
+                break;
+
             case State.Down:
                 velocity.x = 0f;
                 jumpBufferTimer = 0f;
@@ -738,7 +811,7 @@ public class JeungMovement : MonoBehaviour, IHittable
             // Create a hitbox with exactly the name below and they start hitting.
             { Attacks.Ranged,      new AttackData("LukaAttackRangedIdle",  "LukaAttackRangedHB",      HitStrength.Medium, 0.30f, 0.60f) },
             { Attacks.Special,     new AttackData("LukaAttackSpecial",     "LukaAttackSpecialHB",     HitStrength.Launch, 0.30f, 0.60f) },
-            { Attacks.Ultimate,    new AttackData("LukaAttackUlt",         "LukaAttackUltimateHB",    HitStrength.Launch, 0.40f, 0.70f) },
+            { Attacks.Ultimate,    new AttackData("LukaAttackUlt",         "LukaAttackUltimateHB",    HitStrength.Ultimate, 0.40f, 0.70f) },
         };
     }
 
@@ -854,27 +927,58 @@ public class JeungMovement : MonoBehaviour, IHittable
     // Called by the attacker (IHittable). Decides how Jeung reacts to the hit.
     public void ReceiveHit(HitInfo hit)
     {
-        // Can't be hit while lying on the ground, getting up, or flying through the air
+        // Can't be hit when already defeated, while lying on the ground, or while flying through the air
+        if (isDefeated) return;
         if (currentState == State.Down) return;
         if (currentState == State.Hurt && hurtType == HurtType.Fling) return;
 
-        // Blocking: no hit-stun. (Guard meter and block break come later.)
-        if (currentState == State.Block) return;
+        // Blocking
+        bool guardBroken = false;
+        if (currentState == State.Block)
+        {
+            if (hit.strength == HitStrength.Ultimate)
+            {
+                // Ultimates drain the whole block meter and connect anyway (the code below handles the hit)
+                blockMeter = 0f;
+            }
+            else
+            {
+                float cost = BlockCostFor(hit.strength);
+                if (blockMeter - cost >= 0f)
+                {
+                    // Blocked: no damage and no hit-stun, only the block meter goes down
+                    blockMeter -= cost;
+                    return;
+                }
+
+                // The hit would push the meter below 0: block break
+                blockMeter = 0f;
+                guardBroken = true;
+            }
+        }
 
         bool inAir = !onGroundNow;
 
-        // Which reaction? (Light: Hurt Light / Hurt Air. Medium: Hurt Medium / Fling in the air. Launch: always Fling.)
-        switch (hit.strength)
+        // Which reaction? (Light: Hurt Light / Hurt Air. Medium: Hurt Medium / Fling in the air.
+        // Launch and Ultimate: always Fling. A broken guard: Block Break.)
+        if (guardBroken)
         {
-            case HitStrength.Light:
-                hurtType = inAir ? HurtType.Air : HurtType.Light;
-                break;
-            case HitStrength.Medium:
-                hurtType = inAir ? HurtType.Fling : HurtType.Medium;
-                break;
-            default:
-                hurtType = HurtType.Fling;
-                break;
+            hurtType = HurtType.BlockBreak;
+        }
+        else
+        {
+            switch (hit.strength)
+            {
+                case HitStrength.Light:
+                    hurtType = inAir ? HurtType.Air : HurtType.Light;
+                    break;
+                case HitStrength.Medium:
+                    hurtType = inAir ? HurtType.Fling : HurtType.Medium;
+                    break;
+                default:
+                    hurtType = HurtType.Fling;
+                    break;
+            }
         }
 
         switch (hurtType)
@@ -884,6 +988,7 @@ public class JeungMovement : MonoBehaviour, IHittable
                 knockbackVelocityX = hit.pushDirection * lightKnockback;
                 break;
             case HurtType.Medium:
+            case HurtType.BlockBreak:
                 knockbackVelocityX = hit.pushDirection * mediumKnockback;
                 break;
             case HurtType.Fling:
@@ -892,7 +997,54 @@ public class JeungMovement : MonoBehaviour, IHittable
                 break;
         }
 
+        // Health: a broken guard costs no health, every other hit that connects does
+        if (!guardBroken)
+            health = Mathf.Max(0f, health - DamageFor(hit.strength));
+
+        hitFlash.Flash();
         ChangeState(State.Hurt, true);
+
+        if (health <= 0f)
+            Defeat();
+    }
+
+    // How much health a hit takes (depends on the strength of the ATTACK)
+    private float DamageFor(HitStrength strength)
+    {
+        switch (strength)
+        {
+            case HitStrength.Light: return lightDamage;
+            case HitStrength.Medium: return mediumDamage;
+            case HitStrength.Launch: return flingDamage;
+            default: return ultimateDamage;
+        }
+    }
+
+    // How much block meter a blocked hit takes
+    private float BlockCostFor(HitStrength strength)
+    {
+        switch (strength)
+        {
+            case HitStrength.Light: return lightBlockCost;
+            case HitStrength.Medium: return mediumBlockCost;
+            default: return flingBlockCost; // Launch (ultimates never get here)
+        }
+    }
+
+    // Health reached 0: this fighter stays down for good, and the opponent wins.
+    private void Defeat()
+    {
+        isDefeated = true;
+        if (opponentWinner != null)
+            opponentWinner.Win();
+    }
+
+    // Called by the opponent when he is defeated (IWinner). The win animation starts as soon as we are
+    // standing on the ground and not in the middle of something that can't be interrupted.
+    public void Win()
+    {
+        if (isDefeated) return;
+        winPending = true;
     }
 
     // Runs when we enter the Hurt state
@@ -904,6 +1056,7 @@ public class JeungMovement : MonoBehaviour, IHittable
             case HurtType.Light: animationName = hurtLightAnimation; break;
             case HurtType.Medium: animationName = hurtMediumAnimation; break;
             case HurtType.Air: animationName = hurtAirAnimation; break;
+            case HurtType.BlockBreak: animationName = blockBreakAnimation; break;
             default: animationName = flingAnimation; break;
         }
 
@@ -919,6 +1072,25 @@ public class JeungMovement : MonoBehaviour, IHittable
         PlayOneShot(downAnimation);
         downTimer = downTime;
         gettingUp = false;
+    }
+
+    // Runs when we enter the Extra state (win animation, later taunt and so on)
+    private void BeginExtra()
+    {
+        string animationName = null;
+        switch (currentExtra)
+        {
+            case Extra.Win: animationName = winAnimation; break;
+        }
+
+        if (animationName == null)
+        {
+            extraTimer = 0f;
+            return;
+        }
+
+        PlayOneShot(animationName);
+        extraTimer = GetClipLength(animationName, 2f);
     }
 
     // ------------------------------------------------------------ Animation
@@ -1038,6 +1210,25 @@ public class JeungMovement : MonoBehaviour, IHittable
     }
 
     // -------------------------------------------------------------- Helpers
+
+    // For a health bar / block bar later
+    public float Health => health;
+    public float MaxHealth => maxHealth;
+    public float BlockMeter => blockMeter;
+    public float MaxBlockMeter => maxBlockMeter;
+    public bool IsDefeated => isDefeated;
+
+    // Finds the "body" collider of a fighter: the first collider that is switched on and is not a trigger.
+    // (A fighter's root object can have a switched-off capsule while the real one sits on a child.)
+    private Collider2D FindBodyCollider(Transform root)
+    {
+        foreach (Collider2D c in root.GetComponentsInChildren<Collider2D>())
+        {
+            if (c.enabled && !c.isTrigger)
+                return c;
+        }
+        return null;
+    }
 
     private bool IsOnGround()
     {

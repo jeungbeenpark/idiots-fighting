@@ -7,12 +7,6 @@ public class TrainingDummy : MonoBehaviour, IHittable
     [SerializeField] private SpriteRenderer sprite;
     [SerializeField] private float flashTime = 0.15f;
 
-    [Header("Getting hit")]
-    [SerializeField] private float lightPush = 3f;
-    [SerializeField] private float mediumPush = 5f;
-    [SerializeField] private float launchPush = 8f;
-    [SerializeField] private float launchUp = 8f;
-
     private Rigidbody2D rb;
     private float flashTimer;
 
@@ -40,11 +34,9 @@ public class TrainingDummy : MonoBehaviour, IHittable
 
         if (rb != null)
         {
-            float push = hit.strength == HitStrength.Launch ? launchPush
-                    : hit.strength == HitStrength.Medium ? mediumPush
-                    : lightPush;
-            float up = hit.strength == HitStrength.Launch ? launchUp : 0f;
-            rb.linearVelocity = new Vector2(hit.pushDirection * push, up);
+            bool launch = hit.strength == HitStrength.Launch || hit.strength == HitStrength.Ultimate;
+            float push = launch ? 8f : (hit.strength == HitStrength.Medium ? 5f : 3f);
+            rb.linearVelocity = new Vector2(hit.pushDirection * push, launch ? 8f : 0f);
         }
     }
 }
