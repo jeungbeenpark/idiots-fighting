@@ -930,7 +930,7 @@ public class JeungMovement : MonoBehaviour, IHittable, IWinner
         // Can't be hit when already defeated, while lying on the ground, or while flying through the air
         if (isDefeated) return;
         if (currentState == State.Down) return;
-        if (currentState == State.Hurt && hurtType == HurtType.Fling) return;
+        //if (currentState == State.Hurt && hurtType == HurtType.Fling) return;
 
         // Blocking
         bool guardBroken = false;
