@@ -451,11 +451,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         if (IsKeyPressed(tauntKey)) tauntRequested = true;
     }
 
-    private void ReadTauntInput()
-    {
-        if (IsKeyPressed(Key.Z)) tauntRequested = true;
-    }
-
     private void ReadDashInput()
     {
         if (IsKeyPressed(leftKey)) RegisterTap(leftKey, -1);
