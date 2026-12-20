@@ -43,7 +43,7 @@
     <UnityVersion>7000.0.0a22</UnityVersion>
   </PropertyGroup>
   <ItemGroup>
-    <Analyzer Include="C:\Users\Jeungbeen\.vscode\extensions\visualstudiotoolsforunity.vstuc-1.3.2\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="C:\Users\Jeungbeen\.vscode\extensions\visualstudiotoolsforunity.vstuc-1.3.3\Analyzers\Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\7000.0.0a22\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\7000.0.0a22\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\7000.0.0a22\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
@@ -59,32 +59,48 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\02_Scripts\Scene\SceneChange.cs" />
-    <Compile Include="Assets\02_Scripts\Idiots\JeungMovement.cs" />
+    <Compile Include="Assets\02_Scripts\Scene\FighterController.cs" />
     <Compile Include="Assets\02_Scripts\Misc\DestroyObjectOnLoad.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\Timer.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\HitInfo.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonRegister.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\TrainingDummyScript.cs" />
+    <Compile Include="Assets\02_Scripts\Camera\CameraTrackPlayers.cs" />
+    <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonOpenURL.cs" />
     <Compile Include="Assets\02_Scripts\Sounds\AudioFade.cs" />
     <Compile Include="Assets\02_Scripts\UI\BackgroundParallax.cs" />
     <Compile Include="Assets\02_Scripts\Scene\SceneTransition.cs" />
     <Compile Include="Assets\02_Scripts\Scene\Entrypoint.cs" />
-    <Compile Include="Assets\HitInfo.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\HealthInfo.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\HitFlash.cs" />
+    <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonChangeFighter.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\PlayerSpawner.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\PlayerJeungMovement.cs" />
     <Compile Include="Assets\02_Scripts\Scene\MusicClass.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\PlayerLukaMovement.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonLoadScene.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonController.cs" />
+    <Compile Include="Assets\02_Scripts\UI\HPDisplay.cs" />
+    <Compile Include="Assets\02_Scripts\UI\MusicDisplay.cs" />
     <Compile Include="Assets\02_Scripts\Camera\CameraController.cs" />
     <Compile Include="Assets\02_Scripts\Camera\CameraPanWithMouse.cs" />
-    <Compile Include="Assets\02_Scripts\Misc\MusicDisplay.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\Luka\FallingChessPiece.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\SimpleShadow.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\crt-hdr.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\lola-retro-params.hlsl" />
+    <None Include="Assets\04_Textures\Effects\pixel-burst-vfx-free\LICENSE.txt" />
+    <None Include="Assets\SpriteWhiteFlash.shader" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\glow-v.hlsl" />
+    <None Include="Assets\04_Textures\Effects\Pixel Art VFX Impacts - FREE Version\Thank you!.txt" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\show-lines.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\lola-retro-source.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Resources\LolaRetro.shader" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\lola-retro-unity.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\crt.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\glow-h.hlsl" />
+    <None Include="Assets\04_Textures\Effects\pixel-burst-vfx-free\README.txt" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\lola-retro-output-hdr.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\decode.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\encode.hlsl" />

@@ -1,0 +1,3115 @@
+fileFormatVersion: 2
+guid: 5aa32d1022f58a6409b2de27650cd80c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7170106667142204480
+    second: Explosion_Crystals_Green-sheet_0
+  - first:
+      213: 5892895542650969807
+    second: Explosion_Crystals_Green-sheet_1
+  - first:
+      213: 768808174839756838
+    second: Explosion_Crystals_Green-sheet_2
+  - first:
+      213: 1457921247836329684
+    second: Explosion_Crystals_Green-sheet_3
+  - first:
+      213: -8710316896008915756
+    second: Explosion_Crystals_Green-sheet_4
+  - first:
+      213: -6388041845283163239
+    second: Explosion_Crystals_Green-sheet_5
+  - first:
+      213: -4121717486645624755
+    second: Explosion_Crystals_Green-sheet_6
+  - first:
+      213: -268812944903784959
+    second: Explosion_Crystals_Green-sheet_7
+  - first:
+      213: -8830616451299669147
+    second: Explosion_Crystals_Green-sheet_8
+  - first:
+      213: -294694054469083051
+    second: Explosion_Crystals_Green-sheet_9
+  - first:
+      213: -6627031366110632781
+    second: Explosion_Crystals_Green-sheet_10
+  - first:
+      213: -264082339032641519
+    second: Explosion_Crystals_Green-sheet_11
+  - first:
+      213: 4086381845831694802
+    second: Explosion_Crystals_Green-sheet_12
+  - first:
+      213: 282387052827510130
+    second: Explosion_Crystals_Green-sheet_13
+  - first:
+      213: -3269781514985478083
+    second: Explosion_Crystals_Green-sheet_14
+  - first:
+      213: 6549998483441781791
+    second: Explosion_Crystals_Green-sheet_15
+  - first:
+      213: 1924545163437769080
+    second: Explosion_Crystals_Green-sheet_16
+  - first:
+      213: 5698342155042556827
+    second: Explosion_Crystals_Green-sheet_17
+  - first:
+      213: -3157871871044348996
+    second: Explosion_Crystals_Green-sheet_18
+  - first:
+      213: 7277195970237685518
+    second: Explosion_Crystals_Green-sheet_19
+  - first:
+      213: 3666816120820481759
+    second: Explosion_Crystals_Green-sheet_20
+  - first:
+      213: -2589363340552415969
+    second: Explosion_Crystals_Green-sheet_21
+  - first:
+      213: -5403767182180826066
+    second: Explosion_Crystals_Green-sheet_22
+  - first:
+      213: 1038511316184168517
+    second: Explosion_Crystals_Green-sheet_23
+  - first:
+      213: 5047667152453968638
+    second: Explosion_Crystals_Green-sheet_24
+  - first:
+      213: 7694559283115713100
+    second: Explosion_Crystals_Green-sheet_25
+  - first:
+      213: -1470259042289016129
+    second: Explosion_Crystals_Green-sheet_26
+  - first:
+      213: -6505140406262752013
+    second: Explosion_Crystals_Green-sheet_27
+  - first:
+      213: -8405017273110987298
+    second: Explosion_Crystals_Green-sheet_28
+  - first:
+      213: -8214629398179327957
+    second: Explosion_Crystals_Green-sheet_29
+  - first:
+      213: -6210307304660525065
+    second: Explosion_Crystals_Green-sheet_30
+  - first:
+      213: 2780560056168676887
+    second: Explosion_Crystals_Green-sheet_31
+  - first:
+      213: 769620223122879519
+    second: Explosion_Crystals_Green-sheet_32
+  - first:
+      213: -280814420733380986
+    second: Explosion_Crystals_Green-sheet_33
+  - first:
+      213: 225273689643109255
+    second: Explosion_Crystals_Green-sheet_34
+  - first:
+      213: -5922548585360093871
+    second: Explosion_Crystals_Green-sheet_35
+  - first:
+      213: -1395294529990903530
+    second: Explosion_Crystals_Green-sheet_36
+  - first:
+      213: -5971722224277259345
+    second: Explosion_Crystals_Green-sheet_37
+  - first:
+      213: -8519221791727502150
+    second: Explosion_Crystals_Green-sheet_38
+  - first:
+      213: -5605090006339633976
+    second: Explosion_Crystals_Green-sheet_39
+  - first:
+      213: 4276050108067425895
+    second: Explosion_Crystals_Green-sheet_40
+  - first:
+      213: -2872111554939946091
+    second: Explosion_Crystals_Green-sheet_41
+  - first:
+      213: -3534172867170788625
+    second: Explosion_Crystals_Green-sheet_42
+  - first:
+      213: -8078944761402050794
+    second: Explosion_Crystals_Green-sheet_43
+  - first:
+      213: -6433606522630103099
+    second: Explosion_Crystals_Green-sheet_44
+  - first:
+      213: -8752838013365858018
+    second: Explosion_Crystals_Green-sheet_45
+  - first:
+      213: -6672608947188813064
+    second: Explosion_Crystals_Green-sheet_46
+  - first:
+      213: 4828034996897509746
+    second: Explosion_Crystals_Green-sheet_47
+  - first:
+      213: 871485820243997448
+    second: Explosion_Crystals_Green-sheet_48
+  - first:
+      213: 6479458978483658713
+    second: Explosion_Crystals_Green-sheet_49
+  - first:
+      213: 975412464626400235
+    second: Explosion_Crystals_Green-sheet_50
+  - first:
+      213: 2571053587048894411
+    second: Explosion_Crystals_Green-sheet_51
+  - first:
+      213: 8554188976790374262
+    second: Explosion_Crystals_Green-sheet_52
+  - first:
+      213: -3063619819316118935
+    second: Explosion_Crystals_Green-sheet_53
+  - first:
+      213: 7740326870120728818
+    second: Explosion_Crystals_Green-sheet_54
+  - first:
+      213: -4377517378163296938
+    second: Explosion_Crystals_Green-sheet_55
+  - first:
+      213: 4215796671148168869
+    second: Explosion_Crystals_Green-sheet_56
+  - first:
+      213: 6844276688000602942
+    second: Explosion_Crystals_Green-sheet_57
+  - first:
+      213: -8784309035961248359
+    second: Explosion_Crystals_Green-sheet_58
+  - first:
+      213: 2677928136533255919
+    second: Explosion_Crystals_Green-sheet_59
+  - first:
+      213: -8095608606808810976
+    second: Explosion_Crystals_Green-sheet_60
+  - first:
+      213: 754068417459468816
+    second: Explosion_Crystals_Green-sheet_61
+  - first:
+      213: -2343019492547040025
+    second: Explosion_Crystals_Green-sheet_62
+  - first:
+      213: 6513303743472276897
+    second: Explosion_Crystals_Green-sheet_63
+  - first:
+      213: 9027995917022586570
+    second: Explosion_Crystals_Green-sheet_64
+  - first:
+      213: -1152113513144500112
+    second: Explosion_Crystals_Green-sheet_65
+  - first:
+      213: -2718787261563709803
+    second: Explosion_Crystals_Green-sheet_66
+  - first:
+      213: -5948690192137129511
+    second: Explosion_Crystals_Green-sheet_67
+  - first:
+      213: 2195813390284754562
+    second: Explosion_Crystals_Green-sheet_68
+  - first:
+      213: -575418259413734957
+    second: Explosion_Crystals_Green-sheet_69
+  - first:
+      213: -5774215568444453994
+    second: Explosion_Crystals_Green-sheet_70
+  - first:
+      213: -7706900706695450453
+    second: Explosion_Crystals_Green-sheet_71
+  - first:
+      213: 3974958632203188261
+    second: Explosion_Crystals_Green-sheet_72
+  - first:
+      213: 5065663590027174699
+    second: Explosion_Crystals_Green-sheet_73
+  - first:
+      213: -4272870960243029043
+    second: Explosion_Crystals_Green-sheet_74
+  - first:
+      213: 657884818370532063
+    second: Explosion_Crystals_Green-sheet_75
+  - first:
+      213: 5739060011815205896
+    second: Explosion_Crystals_Green-sheet_76
+  - first:
+      213: 5658714734142065975
+    second: Explosion_Crystals_Green-sheet_77
+  - first:
+      213: -1845152344280810954
+    second: Explosion_Crystals_Green-sheet_78
+  - first:
+      213: 3576409392672971220
+    second: Explosion_Crystals_Green-sheet_79
+  - first:
+      213: -4650907553813863862
+    second: Explosion_Crystals_Green-sheet_80
+  - first:
+      213: 2492425940017425672
+    second: Explosion_Crystals_Green-sheet_81
+  - first:
+      213: 2154961523777075893
+    second: Explosion_Crystals_Green-sheet_82
+  - first:
+      213: 1158985845076298956
+    second: Explosion_Crystals_Green-sheet_83
+  - first:
+      213: 5046403438745101697
+    second: Explosion_Crystals_Green-sheet_84
+  - first:
+      213: -7305750960008273971
+    second: Explosion_Crystals_Green-sheet_85
+  - first:
+      213: -683014055806068715
+    second: Explosion_Crystals_Green-sheet_86
+  - first:
+      213: -7570309023105967437
+    second: Explosion_Crystals_Green-sheet_87
+  - first:
+      213: 8282148535468908726
+    second: Explosion_Crystals_Green-sheet_88
+  - first:
+      213: -1189084572950435135
+    second: Explosion_Crystals_Green-sheet_89
+  - first:
+      213: -888874459504536697
+    second: Explosion_Crystals_Green-sheet_90
+  - first:
+      213: 2155200393005935018
+    second: Explosion_Crystals_Green-sheet_91
+  - first:
+      213: 1409818647465576305
+    second: Explosion_Crystals_Green-sheet_92
+  - first:
+      213: 3027926137446092485
+    second: Explosion_Crystals_Green-sheet_93
+  - first:
+      213: -2500041417244673018
+    second: Explosion_Crystals_Green-sheet_94
+  - first:
+      213: -95409238274081571
+    second: Explosion_Crystals_Green-sheet_95
+  - first:
+      213: 5754590650701582443
+    second: Explosion_Crystals_Green-sheet_96
+  - first:
+      213: 2123007857813884411
+    second: Explosion_Crystals_Green-sheet_97
+  - first:
+      213: -6779531479158679208
+    second: Explosion_Crystals_Green-sheet_98
+  - first:
+      213: -3715697971366164699
+    second: Explosion_Crystals_Green-sheet_99
+  - first:
+      213: -466482790523316280
+    second: Explosion_Crystals_Green-sheet_100
+  - first:
+      213: -7513271619346930063
+    second: Explosion_Crystals_Green-sheet_101
+  - first:
+      213: 4882298376975007713
+    second: Explosion_Crystals_Green-sheet_102
+  - first:
+      213: 8565958572851109329
+    second: Explosion_Crystals_Green-sheet_103
+  - first:
+      213: -7795321199173951518
+    second: Explosion_Crystals_Green-sheet_104
+  - first:
+      213: -7977925482344454949
+    second: Explosion_Crystals_Green-sheet_105
+  - first:
+      213: -6370845115267006811
+    second: Explosion_Crystals_Green-sheet_106
+  - first:
+      213: 576894245847133
+    second: Explosion_Crystals_Green-sheet_107
+  - first:
+      213: -1513392887224953836
+    second: Explosion_Crystals_Green-sheet_108
+  - first:
+      213: -5693340263373061196
+    second: Explosion_Crystals_Green-sheet_109
+  - first:
+      213: 2816290364989590677
+    second: Explosion_Crystals_Green-sheet_110
+  - first:
+      213: 1039661026766328280
+    second: Explosion_Crystals_Green-sheet_111
+  - first:
+      213: 1544791341735875071
+    second: Explosion_Crystals_Green-sheet_112
+  - first:
+      213: 6913127115864929524
+    second: Explosion_Crystals_Green-sheet_113
+  - first:
+      213: -380940383434066627
+    second: Explosion_Crystals_Green-sheet_114
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 44
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ccba06606518360800000000000000
+      internalID: 7170106667142204480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_1
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 43
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce913e2645c7c150800000000000000
+      internalID: 5892895542650969807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_2
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 42
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6287db136fa5baa00800000000000000
+      internalID: 768808174839756838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_3
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 42
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d657c786a39b3410800000000000000
+      internalID: 1457921247836329684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_4
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 41
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d43e4caeecbe1780800000000000000
+      internalID: -8710316896008915756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_5
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 40
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993f09979cd1957a0800000000000000
+      internalID: -6388041845283163239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_6
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 40
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40c8ff98c7bcc6c0800000000000000
+      internalID: -4121717486645624755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_7
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 39
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106bbf30d0cf44cf0800000000000000
+      internalID: -268812944903784959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_8
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 38
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b0098cf19537580800000000000000
+      internalID: -8830616451299669147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_9
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 38
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55063fd915909ebf0800000000000000
+      internalID: -294694054469083051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_10
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 37
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4aa93851e0804a0800000000000000
+      internalID: -6627031366110632781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_11
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 36
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1105186038ac55cf0800000000000000
+      internalID: -264082339032641519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_12
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 35
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9376163aeb5b830800000000000000
+      internalID: 4086381845831694802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_13
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 35
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27504f4478d3be300800000000000000
+      internalID: 282387052827510130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_14
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 34
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38e62249076f92d0800000000000000
+      internalID: -3269781514985478083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_15
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 33
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c05e4dae446ea50800000000000000
+      internalID: 6549998483441781791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 32
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87187e421ab55ba10800000000000000
+      internalID: 1924545163437769080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 32
+        width: 29
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b02f7bff3941f40800000000000000
+      internalID: 5698342155042556827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 31
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb31430b34cfc24d0800000000000000
+      internalID: -3157871871044348996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1605
+        y: 32
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fdbeebd2bcdf460800000000000000
+      internalID: 7277195970237685518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_20
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde3e2295d523e230800000000000000
+      internalID: 3666816120820481759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_21
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 31
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1554f3c2cbb01cd0800000000000000
+      internalID: -2589363340552415969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_22
+      rect:
+        serializedVersion: 2
+        x: 1698
+        y: 29
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24c231d066f105b0800000000000000
+      internalID: -5403767182180826066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_23
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 29
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54871603a88896e00800000000000000
+      internalID: 1038511316184168517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_24
+      rect:
+        serializedVersion: 2
+        x: 1789
+        y: 38
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef22d6e088aec0640800000000000000
+      internalID: 5047667152453968638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_25
+      rect:
+        serializedVersion: 2
+        x: 1793
+        y: 49
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42eb4586e098ca60800000000000000
+      internalID: 7694559283115713100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_26
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 28
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2ae88d037989be0800000000000000
+      internalID: -1470259042289016129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_27
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 39
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc1ba6244919b5a0800000000000000
+      internalID: -6505140406262752013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 42
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd723162516b5b80800000000000000
+      internalID: -8405017273110987298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 27
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b205a08d516cffd80800000000000000
+      internalID: -8214629398179327957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 37
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff12b7f86e80d9a0800000000000000
+      internalID: -6210307304660525065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 50
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ef29893a8869620800000000000000
+      internalID: 2780560056168676887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_32
+      rect:
+        serializedVersion: 2
+        x: 2017
+        y: 36
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14323be38d3eaa00800000000000000
+      internalID: 769620223122879519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_33
+      rect:
+        serializedVersion: 2
+        x: 2022
+        y: 26
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686316ca5c85a1cf0800000000000000
+      internalID: -280814420733380986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_34
+      rect:
+        serializedVersion: 2
+        x: 2032
+        y: 49
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b4b682a35502300800000000000000
+      internalID: 225273689643109255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_35
+      rect:
+        serializedVersion: 2
+        x: 2039
+        y: 36
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d8e9cc071eecda0800000000000000
+      internalID: -5922548585360093871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_36
+      rect:
+        serializedVersion: 2
+        x: 2040
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619b8de740be2ace0800000000000000
+      internalID: -1395294529990903530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_37
+      rect:
+        serializedVersion: 2
+        x: 2043
+        y: 45
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabf5acc64e202da0800000000000000
+      internalID: -5971722224277259345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_38
+      rect:
+        serializedVersion: 2
+        x: 2099
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abcb05dcae4a5c980800000000000000
+      internalID: -8519221791727502150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_39
+      rect:
+        serializedVersion: 2
+        x: 2100
+        y: 36
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccb8061658b632b0800000000000000
+      internalID: -5605090006339633976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_40
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 49
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e2125fae4975b30800000000000000
+      internalID: 4276050108067425895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_41
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 32
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b728402c53428d0800000000000000
+      internalID: -2872111554939946091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_42
+      rect:
+        serializedVersion: 2
+        x: 2113
+        y: 26
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea167d808814fec0800000000000000
+      internalID: -3534172867170788625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_43
+      rect:
+        serializedVersion: 2
+        x: 2119
+        y: 45
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617b0a82b82d1ef80800000000000000
+      internalID: -8078944761402050794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_44
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 36
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cf1ff154fc37b6a0800000000000000
+      internalID: -6433606522630103099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_45
+      rect:
+        serializedVersion: 2
+        x: 2123
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11dacc833ca78680800000000000000
+      internalID: -8752838013365858018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_46
+      rect:
+        serializedVersion: 2
+        x: 2131
+        y: 38
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2b7b9f3812663a0800000000000000
+      internalID: -6672608947188813064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_47
+      rect:
+        serializedVersion: 2
+        x: 2181
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271fa39ef30a00340800000000000000
+      internalID: 4828034996897509746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_48
+      rect:
+        serializedVersion: 2
+        x: 2183
+        y: 35
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803fe667cb3281c00800000000000000
+      internalID: 871485820243997448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_49
+      rect:
+        serializedVersion: 2
+        x: 2187
+        y: 51
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfdb3d7c99abe950800000000000000
+      internalID: 6479458978483658713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_50
+      rect:
+        serializedVersion: 2
+        x: 2189
+        y: 31
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb7b87f77c598d00800000000000000
+      internalID: 975412464626400235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_51
+      rect:
+        serializedVersion: 2
+        x: 2195
+        y: 25
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf0b8a8d973ea320800000000000000
+      internalID: 2571053587048894411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_52
+      rect:
+        serializedVersion: 2
+        x: 2196
+        y: 49
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67707276d8596b670800000000000000
+      internalID: 8554188976790374262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_53
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 45
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96af0de8106db75d0800000000000000
+      internalID: -3063619819316118935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_54
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 27
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f805f2474a2b6b60800000000000000
+      internalID: 7740326870120728818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_55
+      rect:
+        serializedVersion: 2
+        x: 2205
+        y: 35
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6553a7c332fef33c0800000000000000
+      internalID: -4377517378163296938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_56
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 43
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a69f057cb4818a30800000000000000
+      internalID: 4215796671148168869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_57
+      rect:
+        serializedVersion: 2
+        x: 2215
+        y: 38
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3353cc9261cbfe50800000000000000
+      internalID: 6844276688000602942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_58
+      rect:
+        serializedVersion: 2
+        x: 2264
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 995964a197dd71680800000000000000
+      internalID: -8784309035961248359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_59
+      rect:
+        serializedVersion: 2
+        x: 2265
+        y: 35
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe6a610b379e92520800000000000000
+      internalID: 2677928136533255919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_60
+      rect:
+        serializedVersion: 2
+        x: 2270
+        y: 49
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ad09e4dde96af80800000000000000
+      internalID: -8095608606808810976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_61
+      rect:
+        serializedVersion: 2
+        x: 2270
+        y: 31
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a330ffa3df67a00800000000000000
+      internalID: 754068417459468816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_62
+      rect:
+        serializedVersion: 2
+        x: 2274
+        y: 46
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eceae47f2ceb7fd0800000000000000
+      internalID: -2343019492547040025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_63
+      rect:
+        serializedVersion: 2
+        x: 2278
+        y: 24
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a513e7ee37e36a50800000000000000
+      internalID: 6513303743472276897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_64
+      rect:
+        serializedVersion: 2
+        x: 2289
+        y: 35
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6eec34472e94d70800000000000000
+      internalID: 9027995917022586570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_65
+      rect:
+        serializedVersion: 2
+        x: 2346
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070481c2dded200f0800000000000000
+      internalID: -1152113513144500112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_66
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 34
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59653aee36de44ad0800000000000000
+      internalID: -2718787261563709803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_67
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 38
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1f0daa9c1027da0800000000000000
+      internalID: -5948690192137129511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_68
+      rect:
+        serializedVersion: 2
+        x: 2353
+        y: 23
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e08f005a8197e10800000000000000
+      internalID: 2195813390284754562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_69
+      rect:
+        serializedVersion: 2
+        x: 2372
+        y: 35
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9ee5a4424b308f0800000000000000
+      internalID: -575418259413734957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_70
+      rect:
+        serializedVersion: 2
+        x: 2373
+        y: 42
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b865a988ddddfa0800000000000000
+      internalID: -5774215568444453994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_71
+      rect:
+        serializedVersion: 2
+        x: 2428
+        y: 41
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0f532e3a69b0590800000000000000
+      internalID: -7706900706695450453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_72
+      rect:
+        serializedVersion: 2
+        x: 2430
+        y: 34
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528f755d0d3e92730800000000000000
+      internalID: 3974958632203188261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_73
+      rect:
+        serializedVersion: 2
+        x: 2434
+        y: 39
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b232333323adc4640800000000000000
+      internalID: 5065663590027174699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_74
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 34
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcbc1a31086b3b4c0800000000000000
+      internalID: -4272870960243029043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_75
+      rect:
+        serializedVersion: 2
+        x: 2438
+        y: 30
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd21916b1c6412900800000000000000
+      internalID: 657884818370532063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_76
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 46
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cf4e48cac35af40800000000000000
+      internalID: 5739060011815205896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_77
+      rect:
+        serializedVersion: 2
+        x: 2444
+        y: 22
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d8ecdc11bc78e40800000000000000
+      internalID: 5658714734142065975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_78
+      rect:
+        serializedVersion: 2
+        x: 2455
+        y: 34
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ab9aa08b3b466e0800000000000000
+      internalID: -1845152344280810954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_79
+      rect:
+        serializedVersion: 2
+        x: 2456
+        y: 42
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d994add465f1a130800000000000000
+      internalID: 3576409392672971220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_80
+      rect:
+        serializedVersion: 2
+        x: 2511
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a426ebba838a47fb0800000000000000
+      internalID: -4650907553813863862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_81
+      rect:
+        serializedVersion: 2
+        x: 2512
+        y: 33
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d25bfdf20e69220800000000000000
+      internalID: 2492425940017425672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_82
+      rect:
+        serializedVersion: 2
+        x: 2518
+        y: 37
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bafd51a616f7ed10800000000000000
+      internalID: 2154961523777075893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_83
+      rect:
+        serializedVersion: 2
+        x: 2521
+        y: 22
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc8a7b4c7b851010800000000000000
+      internalID: 1158985845076298956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_84
+      rect:
+        serializedVersion: 2
+        x: 2538
+        y: 34
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18526b7c03d680640800000000000000
+      internalID: 5046403438745101697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_85
+      rect:
+        serializedVersion: 2
+        x: 2539
+        y: 42
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcfdc3b9532cc9a90800000000000000
+      internalID: -7305750960008273971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_86
+      rect:
+        serializedVersion: 2
+        x: 2593
+        y: 21
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5189413c5527586f0800000000000000
+      internalID: -683014055806068715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_87
+      rect:
+        serializedVersion: 2
+        x: 2595
+        y: 33
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba95dd7d0cd0f690800000000000000
+      internalID: -7570309023105967437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_88
+      rect:
+        serializedVersion: 2
+        x: 2604
+        y: 28
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b065a9563a10f270800000000000000
+      internalID: 8282148535468908726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_89
+      rect:
+        serializedVersion: 2
+        x: 2622
+        y: 33
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca646581e58f7fe0800000000000000
+      internalID: -1189084572950435135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_90
+      rect:
+        serializedVersion: 2
+        x: 2675
+        y: 40
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783905773651aa3f0800000000000000
+      internalID: -888874459504536697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_91
+      rect:
+        serializedVersion: 2
+        x: 2677
+        y: 33
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9a6e4b65fc8ed10800000000000000
+      internalID: 2155200393005935018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_92
+      rect:
+        serializedVersion: 2
+        x: 2682
+        y: 20
+        width: 42
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17748ef179ea09310800000000000000
+      internalID: 1409818647465576305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_93
+      rect:
+        serializedVersion: 2
+        x: 2687
+        y: 30
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce489487ca550a20800000000000000
+      internalID: 3027926137446092485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_94
+      rect:
+        serializedVersion: 2
+        x: 2705
+        y: 33
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cfd59a3911e4dd0800000000000000
+      internalID: -2500041417244673018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_95
+      rect:
+        serializedVersion: 2
+        x: 2758
+        y: 32
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddcf164adc90daef0800000000000000
+      internalID: -95409238274081571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_96
+      rect:
+        serializedVersion: 2
+        x: 2764
+        y: 33
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b601ada25b96cdf40800000000000000
+      internalID: 5754590650701582443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_97
+      rect:
+        serializedVersion: 2
+        x: 2769
+        y: 27
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd0c540660767d10800000000000000
+      internalID: 2123007857813884411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_98
+      rect:
+        serializedVersion: 2
+        x: 2775
+        y: 19
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8591b290a044ae1a0800000000000000
+      internalID: -6779531479158679208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_99
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 18
+        width: 51
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5278414b1603f6cc0800000000000000
+      internalID: -3715697971366164699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_100
+      rect:
+        serializedVersion: 2
+        x: 2843
+        y: 32
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c75601af58b689f0800000000000000
+      internalID: -466482790523316280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_101
+      rect:
+        serializedVersion: 2
+        x: 2922
+        y: 17
+        width: 53
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1766dcbe44f7bb790800000000000000
+      internalID: -7513271619346930063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_102
+      rect:
+        serializedVersion: 2
+        x: 3004
+        y: 16
+        width: 54
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efbf0f918861c340800000000000000
+      internalID: 4882298376975007713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_103
+      rect:
+        serializedVersion: 2
+        x: 3010
+        y: 31
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd908700f560e670800000000000000
+      internalID: 8565958572851109329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_104
+      rect:
+        serializedVersion: 2
+        x: 3087
+        y: 15
+        width: 139
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef1a25bba471d390800000000000000
+      internalID: -7795321199173951518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_105
+      rect:
+        serializedVersion: 2
+        x: 3251
+        y: 5
+        width: 1225
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4625cea07b84190800000000000000
+      internalID: -7977925482344454949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_106
+      rect:
+        serializedVersion: 2
+        x: 4486
+        y: 5
+        width: 322
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae3a713f163697a0800000000000000
+      internalID: -6370845115267006811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_107
+      rect:
+        serializedVersion: 2
+        x: 4815
+        y: 0
+        width: 76
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50c898aeac020000800000000000000
+      internalID: 576894245847133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_108
+      rect:
+        serializedVersion: 2
+        x: 4904
+        y: 0
+        width: 70
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4149a57ff295ffae0800000000000000
+      internalID: -1513392887224953836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_109
+      rect:
+        serializedVersion: 2
+        x: 4980
+        y: 0
+        width: 77
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b34830f1313df0b0800000000000000
+      internalID: -5693340263373061196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_110
+      rect:
+        serializedVersion: 2
+        x: 5063
+        y: 0
+        width: 77
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c4f856a29751720800000000000000
+      internalID: 2816290364989590677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_111
+      rect:
+        serializedVersion: 2
+        x: 5145
+        y: 0
+        width: 76
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1993b023e9d6e00800000000000000
+      internalID: 1039661026766328280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_112
+      rect:
+        serializedVersion: 2
+        x: 5228
+        y: 0
+        width: 94
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff114486a83307510800000000000000
+      internalID: 1544791341735875071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_113
+      rect:
+        serializedVersion: 2
+        x: 5252
+        y: 21
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4ff3c0c7c50ff50800000000000000
+      internalID: 6913127115864929524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Explosion_Crystals_Green-sheet_114
+      rect:
+        serializedVersion: 2
+        x: 5322
+        y: 7
+        width: 1356
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35bfc45db0a6baf0800000000000000
+      internalID: -380940383434066627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Explosion_Crystals_Green-sheet_0: 7170106667142204480
+      Explosion_Crystals_Green-sheet_1: 5892895542650969807
+      Explosion_Crystals_Green-sheet_10: -6627031366110632781
+      Explosion_Crystals_Green-sheet_100: -466482790523316280
+      Explosion_Crystals_Green-sheet_101: -7513271619346930063
+      Explosion_Crystals_Green-sheet_102: 4882298376975007713
+      Explosion_Crystals_Green-sheet_103: 8565958572851109329
+      Explosion_Crystals_Green-sheet_104: -7795321199173951518
+      Explosion_Crystals_Green-sheet_105: -7977925482344454949
+      Explosion_Crystals_Green-sheet_106: -6370845115267006811
+      Explosion_Crystals_Green-sheet_107: 576894245847133
+      Explosion_Crystals_Green-sheet_108: -1513392887224953836
+      Explosion_Crystals_Green-sheet_109: -5693340263373061196
+      Explosion_Crystals_Green-sheet_11: -264082339032641519
+      Explosion_Crystals_Green-sheet_110: 2816290364989590677
+      Explosion_Crystals_Green-sheet_111: 1039661026766328280
+      Explosion_Crystals_Green-sheet_112: 1544791341735875071
+      Explosion_Crystals_Green-sheet_113: 6913127115864929524
+      Explosion_Crystals_Green-sheet_114: -380940383434066627
+      Explosion_Crystals_Green-sheet_12: 4086381845831694802
+      Explosion_Crystals_Green-sheet_13: 282387052827510130
+      Explosion_Crystals_Green-sheet_14: -3269781514985478083
+      Explosion_Crystals_Green-sheet_15: 6549998483441781791
+      Explosion_Crystals_Green-sheet_16: 1924545163437769080
+      Explosion_Crystals_Green-sheet_17: 5698342155042556827
+      Explosion_Crystals_Green-sheet_18: -3157871871044348996
+      Explosion_Crystals_Green-sheet_19: 7277195970237685518
+      Explosion_Crystals_Green-sheet_2: 768808174839756838
+      Explosion_Crystals_Green-sheet_20: 3666816120820481759
+      Explosion_Crystals_Green-sheet_21: -2589363340552415969
+      Explosion_Crystals_Green-sheet_22: -5403767182180826066
+      Explosion_Crystals_Green-sheet_23: 1038511316184168517
+      Explosion_Crystals_Green-sheet_24: 5047667152453968638
+      Explosion_Crystals_Green-sheet_25: 7694559283115713100
+      Explosion_Crystals_Green-sheet_26: -1470259042289016129
+      Explosion_Crystals_Green-sheet_27: -6505140406262752013
+      Explosion_Crystals_Green-sheet_28: -8405017273110987298
+      Explosion_Crystals_Green-sheet_29: -8214629398179327957
+      Explosion_Crystals_Green-sheet_3: 1457921247836329684
+      Explosion_Crystals_Green-sheet_30: -6210307304660525065
+      Explosion_Crystals_Green-sheet_31: 2780560056168676887
+      Explosion_Crystals_Green-sheet_32: 769620223122879519
+      Explosion_Crystals_Green-sheet_33: -280814420733380986
+      Explosion_Crystals_Green-sheet_34: 225273689643109255
+      Explosion_Crystals_Green-sheet_35: -5922548585360093871
+      Explosion_Crystals_Green-sheet_36: -1395294529990903530
+      Explosion_Crystals_Green-sheet_37: -5971722224277259345
+      Explosion_Crystals_Green-sheet_38: -8519221791727502150
+      Explosion_Crystals_Green-sheet_39: -5605090006339633976
+      Explosion_Crystals_Green-sheet_4: -8710316896008915756
+      Explosion_Crystals_Green-sheet_40: 4276050108067425895
+      Explosion_Crystals_Green-sheet_41: -2872111554939946091
+      Explosion_Crystals_Green-sheet_42: -3534172867170788625
+      Explosion_Crystals_Green-sheet_43: -8078944761402050794
+      Explosion_Crystals_Green-sheet_44: -6433606522630103099
+      Explosion_Crystals_Green-sheet_45: -8752838013365858018
+      Explosion_Crystals_Green-sheet_46: -6672608947188813064
+      Explosion_Crystals_Green-sheet_47: 4828034996897509746
+      Explosion_Crystals_Green-sheet_48: 871485820243997448
+      Explosion_Crystals_Green-sheet_49: 6479458978483658713
+      Explosion_Crystals_Green-sheet_5: -6388041845283163239
+      Explosion_Crystals_Green-sheet_50: 975412464626400235
+      Explosion_Crystals_Green-sheet_51: 2571053587048894411
+      Explosion_Crystals_Green-sheet_52: 8554188976790374262
+      Explosion_Crystals_Green-sheet_53: -3063619819316118935
+      Explosion_Crystals_Green-sheet_54: 7740326870120728818
+      Explosion_Crystals_Green-sheet_55: -4377517378163296938
+      Explosion_Crystals_Green-sheet_56: 4215796671148168869
+      Explosion_Crystals_Green-sheet_57: 6844276688000602942
+      Explosion_Crystals_Green-sheet_58: -8784309035961248359
+      Explosion_Crystals_Green-sheet_59: 2677928136533255919
+      Explosion_Crystals_Green-sheet_6: -4121717486645624755
+      Explosion_Crystals_Green-sheet_60: -8095608606808810976
+      Explosion_Crystals_Green-sheet_61: 754068417459468816
+      Explosion_Crystals_Green-sheet_62: -2343019492547040025
+      Explosion_Crystals_Green-sheet_63: 6513303743472276897
+      Explosion_Crystals_Green-sheet_64: 9027995917022586570
+      Explosion_Crystals_Green-sheet_65: -1152113513144500112
+      Explosion_Crystals_Green-sheet_66: -2718787261563709803
+      Explosion_Crystals_Green-sheet_67: -5948690192137129511
+      Explosion_Crystals_Green-sheet_68: 2195813390284754562
+      Explosion_Crystals_Green-sheet_69: -575418259413734957
+      Explosion_Crystals_Green-sheet_7: -268812944903784959
+      Explosion_Crystals_Green-sheet_70: -5774215568444453994
+      Explosion_Crystals_Green-sheet_71: -7706900706695450453
+      Explosion_Crystals_Green-sheet_72: 3974958632203188261
+      Explosion_Crystals_Green-sheet_73: 5065663590027174699
+      Explosion_Crystals_Green-sheet_74: -4272870960243029043
+      Explosion_Crystals_Green-sheet_75: 657884818370532063
+      Explosion_Crystals_Green-sheet_76: 5739060011815205896
+      Explosion_Crystals_Green-sheet_77: 5658714734142065975
+      Explosion_Crystals_Green-sheet_78: -1845152344280810954
+      Explosion_Crystals_Green-sheet_79: 3576409392672971220
+      Explosion_Crystals_Green-sheet_8: -8830616451299669147
+      Explosion_Crystals_Green-sheet_80: -4650907553813863862
+      Explosion_Crystals_Green-sheet_81: 2492425940017425672
+      Explosion_Crystals_Green-sheet_82: 2154961523777075893
+      Explosion_Crystals_Green-sheet_83: 1158985845076298956
+      Explosion_Crystals_Green-sheet_84: 5046403438745101697
+      Explosion_Crystals_Green-sheet_85: -7305750960008273971
+      Explosion_Crystals_Green-sheet_86: -683014055806068715
+      Explosion_Crystals_Green-sheet_87: -7570309023105967437
+      Explosion_Crystals_Green-sheet_88: 8282148535468908726
+      Explosion_Crystals_Green-sheet_89: -1189084572950435135
+      Explosion_Crystals_Green-sheet_9: -294694054469083051
+      Explosion_Crystals_Green-sheet_90: -888874459504536697
+      Explosion_Crystals_Green-sheet_91: 2155200393005935018
+      Explosion_Crystals_Green-sheet_92: 1409818647465576305
+      Explosion_Crystals_Green-sheet_93: 3027926137446092485
+      Explosion_Crystals_Green-sheet_94: -2500041417244673018
+      Explosion_Crystals_Green-sheet_95: -95409238274081571
+      Explosion_Crystals_Green-sheet_96: 5754590650701582443
+      Explosion_Crystals_Green-sheet_97: 2123007857813884411
+      Explosion_Crystals_Green-sheet_98: -6779531479158679208
+      Explosion_Crystals_Green-sheet_99: -3715697971366164699
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
+  blockCollection:
+    blocks: []
+  references:
+    version: 2
+    RefIds: []

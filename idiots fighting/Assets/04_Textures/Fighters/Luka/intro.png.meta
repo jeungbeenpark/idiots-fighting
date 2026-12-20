@@ -210,10 +210,10 @@ TextureImporter:
       name: IMG_7344_9
       rect:
         serializedVersion: 2
-        x: 690
-        y: 1279
-        width: 30
-        height: 153
+        x: 587
+        y: 1229
+        width: 133
+        height: 240
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -232,10 +232,10 @@ TextureImporter:
       name: IMG_7344_11
       rect:
         serializedVersion: 2
-        x: 1145
-        y: 1248
-        width: 36
-        height: 199
+        x: 1054
+        y: 1232
+        width: 127
+        height: 237
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -254,10 +254,10 @@ TextureImporter:
       name: IMG_7344_12
       rect:
         serializedVersion: 2
-        x: 1368
-        y: 1245
-        width: 49
-        height: 216
+        x: 1283
+        y: 1230
+        width: 134
+        height: 239
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -276,10 +276,10 @@ TextureImporter:
       name: IMG_7344_13
       rect:
         serializedVersion: 2
-        x: 1588
-        y: 1230
-        width: 65
-        height: 231
+        x: 1520
+        y: 1228
+        width: 133
+        height: 243
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -298,10 +298,10 @@ TextureImporter:
       name: IMG_7344_14
       rect:
         serializedVersion: 2
-        x: 1812
+        x: 1755
         y: 1227
-        width: 76
-        height: 229
+        width: 133
+        height: 247
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -320,10 +320,10 @@ TextureImporter:
       name: IMG_7344_15
       rect:
         serializedVersion: 2
-        x: 914
-        y: 1268
-        width: 31
-        height: 172
+        x: 814
+        y: 1229
+        width: 131
+        height: 240
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -342,10 +342,10 @@ TextureImporter:
       name: IMG_7344_16
       rect:
         serializedVersion: 2
-        x: 161
-        y: 843
-        width: 76
-        height: 231
+        x: 104
+        y: 834
+        width: 133
+        height: 242
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -364,9 +364,9 @@ TextureImporter:
       name: IMG_7344_17
       rect:
         serializedVersion: 2
-        x: 396
+        x: 340
         y: 835
-        width: 77
+        width: 133
         height: 243
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -386,9 +386,9 @@ TextureImporter:
       name: IMG_7344_18
       rect:
         serializedVersion: 2
-        x: 635
+        x: 577
         y: 834
-        width: 74
+        width: 132
         height: 244
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
@@ -408,9 +408,9 @@ TextureImporter:
       name: IMG_7344_19
       rect:
         serializedVersion: 2
-        x: 864
+        x: 824
         y: 831
-        width: 57
+        width: 132
         height: 246
       alignment: 0
       pivot: {x: 0.5, y: 0.5}

@@ -1,0 +1,90 @@
+{
+ "pack": "Pixel Burst VFX FREE",
+ "version": "1.0",
+ "effects": [
+  {
+   "id": "explosion",
+   "name": "Explosion",
+   "category": "impact",
+   "palette": "fire",
+   "frame_width": 48,
+   "frame_height": 48,
+   "frames": 12,
+   "fps": 12,
+   "loop": false,
+   "pivot": "center",
+   "sheet": "sheets/1x/explosion.png",
+   "godot": "godot/explosion.tres"
+  },
+  {
+   "id": "hit_spark",
+   "name": "Hit spark",
+   "category": "impact",
+   "palette": "holy",
+   "frame_width": 32,
+   "frame_height": 32,
+   "frames": 6,
+   "fps": 12,
+   "loop": false,
+   "pivot": "center",
+   "sheet": "sheets/1x/hit_spark.png",
+   "godot": "godot/hit_spark.tres"
+  },
+  {
+   "id": "slash",
+   "name": "Slash",
+   "category": "impact",
+   "palette": "ice",
+   "frame_width": 48,
+   "frame_height": 48,
+   "frames": 8,
+   "fps": 12,
+   "loop": false,
+   "pivot": "center",
+   "sheet": "sheets/1x/slash.png",
+   "godot": "godot/slash.tres"
+  },
+  {
+   "id": "fireball",
+   "name": "Fireball",
+   "category": "elemental",
+   "palette": "fire",
+   "frame_width": 32,
+   "frame_height": 32,
+   "frames": 6,
+   "fps": 12,
+   "loop": true,
+   "pivot": "center",
+   "sheet": "sheets/1x/fireball.png",
+   "godot": "godot/fireball.tres"
+  },
+  {
+   "id": "heal_loop",
+   "name": "Heal (loop)",
+   "category": "buff",
+   "palette": "life",
+   "frame_width": 48,
+   "frame_height": 48,
+   "frames": 12,
+   "fps": 12,
+   "loop": true,
+   "pivot": "center",
+   "sheet": "sheets/1x/heal_loop.png",
+   "godot": "godot/heal_loop.tres"
+  },
+  {
+   "id": "pickup_sparkle",
+   "name": "Pickup sparkle",
+   "category": "misc",
+   "palette": "holy",
+   "frame_width": 32,
+   "frame_height": 32,
+   "frames": 8,
+   "fps": 12,
+   "loop": false,
+   "pivot": "center",
+   "sheet": "sheets/1x/pickup_sparkle.png",
+   "godot": "godot/pickup_sparkle.tres"
+  }
+ ]
+}

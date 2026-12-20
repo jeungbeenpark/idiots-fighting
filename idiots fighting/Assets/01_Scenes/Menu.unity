@@ -3045,6 +3045,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1694420920}
   - component: {fileID: 1694420922}
+  - component: {fileID: 1694420926}
   - component: {fileID: 1694420925}
   - component: {fileID: 1694420921}
   - component: {fileID: 1694420924}
@@ -3232,6 +3233,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5db5961b16c5aa4a9465d55b1dc27b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonRegister
+--- !u!114 &1694420926
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1694420919}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 239e7e4b1e090cd41b56ca1c40af5317, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonLoadScene
+  sceneToLoad: Lobby
 --- !u!1 &1745688103
 GameObject:
   m_ObjectHideFlags: 0
@@ -3426,6 +3440,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1859950308}
   - component: {fileID: 1859950309}
+  - component: {fileID: 1859950310}
   m_Layer: 0
   m_Name: UI
   m_TagString: Untagged
@@ -3469,6 +3484,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneChange
   NextScene: 1
+--- !u!114 &1859950310
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1859950307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 287ae079c71a03843ba1969deb6f8cf3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MusicDisplay
+  musicDisplay: {fileID: 356166129}
 --- !u!1 &1862922443
 GameObject:
   m_ObjectHideFlags: 0

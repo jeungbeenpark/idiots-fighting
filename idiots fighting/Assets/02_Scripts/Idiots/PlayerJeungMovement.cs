@@ -1,8 +1,11 @@
+using System;
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.UI;
 
-public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
+public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 {
     // all states -> is always in one of these
     private enum State
@@ -70,11 +73,11 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
     }
 
     [Header("References")]
-    [SerializeField] private Rigidbody2D rb;
+    private Rigidbody2D rb;
     [SerializeField] private Transform groundCheck; // used to determine when Jeung can jump
     [SerializeField] private LayerMask groundLayer; // used to define ground as the ground
-    [Tooltip("Used to determine what way Jeung is facing")]
-    [SerializeField] private Transform opponent;
+
+    private Transform opponent;
 
     [Header("Controls")]
     [SerializeField] private Key leftKey = Key.LeftArrow;
@@ -83,7 +86,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
     [SerializeField] private Key crouchKey = Key.DownArrow;
     [SerializeField] private Key lightKey = Key.RightCtrl;
     [SerializeField] private Key heavyKey = Key.RightAlt;      // = the Alt Gr key
-    [Tooltip("Special attack. Held together with the crouch key it becomes the ranged attack.")]
+
     [SerializeField] private Key specialKey = Key.Enter;       // NOT in your list, see chat
     [SerializeField] private Key ultimateKey = Key.Slash;      // NOT in your list, see chat
     [SerializeField] private Key blockKey = Key.RightShift;    // NOT in your list, see chat
@@ -94,32 +97,29 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
 
     [Header("Jump")]
     public float jumpPower = 10f;
-    [Tooltip("How long a jump press is remembered while still in the air")]
+
     [SerializeField] private float jumpBufferTime = 0.15f; // used to remember input
-    [Tooltip("Upward velocity is multiplied by this when W is released early -> short jump")]
+
     [SerializeField] private float jumpCutMultiplier = 0.5f; // used to cut jumps
     [SerializeField] private float groundCheckRadius = 0.2f;
 
     [Header("Dash")]
-    [Tooltip("Max time between the two taps of a movement key")]
     [SerializeField] private float doubleTapWindow = 0.25f;
     [SerializeField] private float forwardDashSpeed = 14f;
     [SerializeField] private float forwardDashDuration = 0.22f;
     [SerializeField] private float backDashSpeed = 11f;
     [SerializeField] private float backDashDuration = 0.18f;
-    [Tooltip("Pause after a dash ends before another one can start.")]
+
     [SerializeField] private float dashCooldown = 0.1f;
     [SerializeField] private bool canAirDash = false;
 
     [Header("Crouch")]
-    [Tooltip("Height while crouching as a fraction of the standing height (0.6 = 60%)")]
+
     [Range(0.2f, 1f)]
     [SerializeField] private float crouchHeightMultiplier = 0.6f;
 
     [Header("Attack")]
-    [Tooltip("How long an attack press is remembered (same idea as the jump buffer)")]
     [SerializeField] private float attackBufferTime = 0.12f;
-    [Tooltip("After a FORWARD dash ends, how long you can still press attack to get a dash attack")]
     [SerializeField] private float dashAttackWindow = 0.2f;
 
     [Header("Getting hit")]
@@ -127,17 +127,17 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
     [SerializeField] private float mediumKnockback = 5f;
     [SerializeField] private float flingKnockback = 8f;
     [SerializeField] private float flingLaunchSpeed = 12f;
-    [Tooltip("Minimum time a fling lasts, so it isn't ended while we still touch the ground")]
+
     [SerializeField] private float flingMinAirTime = 0.2f;
-    [Tooltip("How fast the knockback slows down on the ground")]
+
     [SerializeField] private float knockbackDecay = 20f;
-    [Tooltip("How long Jeung lies on the ground before getting up")]
+
     [SerializeField] private float downTime = 0.6f;
 
     [Header("Health and block meter")]
     [SerializeField] private float maxHealth = 100f;
     [SerializeField] private float maxBlockMeter = 100f;
-    [Tooltip("Block meter points refilled per second while NOT blocking and NOT attacking")]
+
     [SerializeField] private float blockRegenPerSecond = 30f;
 
     [Header("Damage taken (health)")]
@@ -147,13 +147,11 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
     [SerializeField] private float ultimateDamage = 30f;
 
     [Header("Block meter cost of a blocked hit")]
-    [Tooltip("Ultimates are not listed here: they always drain the whole meter and connect anyway")]
     [SerializeField] private float lightBlockCost = 30f;
     [SerializeField] private float mediumBlockCost = 40f;
     [SerializeField] private float flingBlockCost = 70f;
 
     [Header("Animation names (must match the state names in the Animator window)")]
-    [Tooltip("The standing idle state. After an attack/hit the Animator restarts here and your bool transitions take over.")]
     [SerializeField] private string idleAnimation = "JeungIdle";
     [SerializeField] private string hurtLightAnimation = "JeungHurtLight";
     [SerializeField] private string hurtMediumAnimation = "JeungHurtMedium";
@@ -165,11 +163,13 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
     [SerializeField] private string winAnimation = "JeungWin";
 
     [Header("Facing")]
-    [Tooltip("Tick this if your sprite artwork faces right by default.")]
     [SerializeField] private bool spriteFacesRight = true;
 
+    [Header("Bars")]
+    [SerializeField] private Slider blockBar;
+    [SerializeField] private Slider blockAfterimage;
+
     [Header("Debug")]
-    [Tooltip("Just for watching in Play Mode. Don't change it by hand.")]
     [SerializeField] private State currentState = State.Idle;
     [SerializeField] private float health;
     [SerializeField] private float blockMeter;
@@ -225,6 +225,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
     private bool onGroundNow;
 
     // Fight state
+    private bool isWinner;
     private bool isDefeated;        // health reached 0: stays down for good
     private bool winPending;        // the opponent was defeated: play the win animation soon
     private Extra currentExtra = Extra.None;
@@ -241,14 +242,16 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
     private Rigidbody2D opponentRb;
     private IHittable opponentHittable;
     private IWinner opponentWinner;
+    private IDefeat opponentDefeat;
     private const float OpponentSkin = 0.02f; // small gap kept between the fighters
 
     [SerializeField]private Animator animator;
 
-    void Awake()
+    void Start()
     {
+        opponent = gameObject.tag == "Player1" ? GameObject.FindGameObjectWithTag("Player2").transform : GameObject.FindGameObjectWithTag("Player1").transform;
         // get Rigidbody2D
-        if (rb == null) rb = GetComponent<Rigidbody2D>();
+        rb = GetComponent<Rigidbody2D>();
         rb.gravityScale = gravityScale;
 
         if (groundCheck == null)
@@ -291,6 +294,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
 
         // health, block meter and the white glow when hit
         health = maxHealth;
+
         blockMeter = maxBlockMeter;
         hitFlash = GetComponent<HitFlash>();
         if (hitFlash == null) hitFlash = gameObject.AddComponent<HitFlash>();
@@ -311,11 +315,24 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
         }
 
         SetFacing(startFacingRight);
+
+        GetComponent<HealthInfo>().health = health;
+        GetComponent<HealthInfo>().maxHealth = maxHealth;
+    }
+    
+    IEnumerator afterimageUpdate(float newValue)
+    {
+        for (int i = 0; i < blockAfterimage.value - newValue; i++)
+        {
+            yield return new WaitForSeconds(0.1f);
+            blockAfterimage.value -= 0.5f;      
+        }  
     }
 
     // Update is called once per frame -> only for reading input
     void Update()
     {
+        if(!isWinner && !winPending)
         ReadHorizontalInput();
         ReadJumpInput();
         ReadCrouchInput();
@@ -332,44 +349,52 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
         animator.SetBool("isBlocking", currentState == State.Block);
         animator.SetFloat("xVelocity", rb.linearVelocity.x * (isFacingRight ? 1 : -1));
         animator.SetFloat("yVelocity", rb.linearVelocity.y);
+
+        blockBar.value = blockMeter;
+        float delta = 1f - Mathf.Exp(-3 * Time.deltaTime);
+        blockAfterimage.value = Mathf.Lerp(blockAfterimage.value, blockBar.value, delta);
+
+        GetComponent<HealthInfo>().health = health;
     }
 
     // physics goes here
     void FixedUpdate()
     {
-        bool grounded = IsOnGround();
-        UpdateFacing(grounded);
 
-        // Only touch the axes we want to control, never overwrite the whole vector.
-        Vector2 velocity = rb.linearVelocity;
-        bool onGround = grounded && velocity.y <= 0.1f;
-        onGroundNow = onGround;
+            bool grounded = IsOnGround();
+            UpdateFacing(grounded);
 
-        // start dash cooldown
-        if (currentState != State.Dash)
-        {
-            dashCooldownTimer -= Time.fixedDeltaTime;
-            dashAttackTimer -= Time.fixedDeltaTime;
-        }
+            // Only touch the axes we want to control, never overwrite the whole vector.
+            Vector2 velocity = rb.linearVelocity;
+            bool onGround = grounded && velocity.y <= 0.1f;
+            onGroundNow = onGround;
 
-        // The block meter refills while we are neither blocking nor attacking
-        if (currentState != State.Block && currentState != State.Attack)
-            blockMeter = Mathf.Min(maxBlockMeter, blockMeter + blockRegenPerSecond * Time.fixedDeltaTime);
+            // start dash cooldown
+            if (currentState != State.Dash)
+            {
+                dashCooldownTimer -= Time.fixedDeltaTime;
+                dashAttackTimer -= Time.fixedDeltaTime;
+            }
 
-        // STEP 1: should we switch to a different state?
-        UpdateState(ref velocity, onGround);
+            // The block meter refills while we are neither blocking nor attacking
+            if (currentState != State.Block && currentState != State.Attack)
+                blockMeter = Mathf.Min(maxBlockMeter, blockMeter + blockRegenPerSecond * Time.fixedDeltaTime);
 
-        // STEP 2: do what the (possibly new) state does
-        ApplyState(ref velocity);
+            // STEP 1: should we switch to a different state?
+            UpdateState(ref velocity, onGround);
 
-        // Stop at the opponent instead of pushing them (applies to walking and dashing)
-        BlockMovementIntoOpponent(ref velocity);
+            // STEP 2: do what the (possibly new) state does
+            ApplyState(ref velocity);
 
-        rb.linearVelocity = velocity;
+            // Stop at the opponent instead of pushing them (applies to walking and dashing)
+            BlockMovementIntoOpponent(ref velocity);
 
-        // These are one-time requests, so they are cleared after every physics step
-        jumpCutQueued = false;
-        dashRequestDirection = 0;
+            rb.linearVelocity = velocity;
+
+            // These are one-time requests, so they are cleared after every physics step
+            jumpCutQueued = false;
+            dashRequestDirection = 0;
+
     }
 
     // ---------------------------------------------------------------- Input
@@ -657,6 +682,10 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
     // the first rule that matches wins.
     private void ChooseNextState(ref Vector2 velocity, bool onGround)
     {
+        if (isWinner && !winPending)
+        {
+            return;
+        }
         // Won the round? Celebrate first (waits until we are standing on the ground)
         if (winPending && onGround)
         {
@@ -962,6 +991,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
                 float cost = BlockCostFor(hit.strength);
                 if (blockMeter - cost >= 0f)
                 {
+                    StartCoroutine(CameraController.Shake(0.08f, 0.2f));
                     // Blocked: no damage and no hit-stun, only the block meter goes down
                     blockMeter -= cost;
                     return;
@@ -1000,15 +1030,22 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
         switch (hurtType)
         {
             case HurtType.Light:
+                StartCoroutine(CameraController.Shake(0.08f, 0.2f));
+                break;
             case HurtType.Air:
                 knockbackVelocityX = hit.pushDirection * lightKnockback;
+                StartCoroutine(CameraController.Shake(0.17f, 0.2f));
                 break;
             case HurtType.Medium:
+                StartCoroutine(CameraController.Shake(0.12f, 0.3f));
+                break;
             case HurtType.BlockBreak:
+                StartCoroutine(CameraController.Shake(0.06f, 0.2f));
                 knockbackVelocityX = hit.pushDirection * mediumKnockback;
                 break;
             case HurtType.Fling:
                 knockbackVelocityX = hit.pushDirection * flingKnockback;
+                StartCoroutine(CameraController.Shake(0.2f, 0.2f));
                 pendingLaunchSpeed = flingLaunchSpeed;
                 break;
         }
@@ -1048,8 +1085,9 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
     }
 
     // Health reached 0: this fighter stays down for good, and the opponent wins.
-    private void Defeat()
+    public void Defeat()
     {
+        health = 0;
         isDefeated = true;
         if (opponentWinner != null)
             opponentWinner.Win();
@@ -1060,6 +1098,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner
     public void Win()
     {
         if (isDefeated) return;
+        isWinner = true;
         winPending = true;
     }
 

@@ -1,0 +1,1061 @@
+fileFormatVersion: 2
+guid: c97c8308cb511ae4591b6f7e8c65704f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6801342469083658497
+    second: Smoke VFX 2 - Copy_0
+  - first:
+      213: -998040646124135196
+    second: Smoke VFX 2 - Copy_1
+  - first:
+      213: 4563759769904045210
+    second: Smoke VFX 2 - Copy_2
+  - first:
+      213: 2819590502248690265
+    second: Smoke VFX 2 - Copy_3
+  - first:
+      213: 431135658430780433
+    second: Smoke VFX 2 - Copy_4
+  - first:
+      213: 256579415192502722
+    second: Smoke VFX 2 - Copy_5
+  - first:
+      213: 3471500325573831285
+    second: Smoke VFX 2 - Copy_6
+  - first:
+      213: -5553917646763942878
+    second: Smoke VFX 2 - Copy_7
+  - first:
+      213: -5090048585486137880
+    second: Smoke VFX 2 - Copy_8
+  - first:
+      213: 5743912759593862772
+    second: Smoke VFX 2 - Copy_9
+  - first:
+      213: 5947561093073957448
+    second: Smoke VFX 2 - Copy_10
+  - first:
+      213: 7863888893203443142
+    second: Smoke VFX 2 - Copy_11
+  - first:
+      213: 6820845311192899808
+    second: Smoke VFX 2 - Copy_12
+  - first:
+      213: 808075966923498705
+    second: Smoke VFX 2 - Copy_13
+  - first:
+      213: -1040013147639621388
+    second: Smoke VFX 2 - Copy_14
+  - first:
+      213: 5922883823923843800
+    second: Smoke VFX 2 - Copy_15
+  - first:
+      213: 2283559807461409013
+    second: Smoke VFX 2 - Copy_16
+  - first:
+      213: 3616718649548583451
+    second: Smoke VFX 2 - Copy_17
+  - first:
+      213: 707420876650882441
+    second: Smoke VFX 2 - Copy_18
+  - first:
+      213: -6574483298546161036
+    second: Smoke VFX 2 - Copy_19
+  - first:
+      213: -443575958375141438
+    second: Smoke VFX 2 - Copy_20
+  - first:
+      213: 2645841061353547762
+    second: Smoke VFX 2 - Copy_21
+  - first:
+      213: -3198501003224202925
+    second: Smoke VFX 2 - Copy_22
+  - first:
+      213: -2059819439799390950
+    second: Smoke VFX 2 - Copy_23
+  - first:
+      213: -2316166709126086833
+    second: Smoke VFX 2 - Copy_24
+  - first:
+      213: -3343623762607793114
+    second: Smoke VFX 2 - Copy_25
+  - first:
+      213: -5599544212867574285
+    second: Smoke VFX 2 - Copy_26
+  - first:
+      213: -6007571099186332335
+    second: Smoke VFX 2 - Copy_27
+  - first:
+      213: -9031305535831267383
+    second: Smoke VFX 2 - Copy_28
+  - first:
+      213: -2720064712241951476
+    second: Smoke VFX 2 - Copy_29
+  - first:
+      213: 3510376858519532118
+    second: Smoke VFX 2 - Copy_30
+  - first:
+      213: 4415614117952212379
+    second: Smoke VFX 2 - Copy_31
+  - first:
+      213: 6095221448951627581
+    second: Smoke VFX 2 - Copy_32
+  - first:
+      213: 8715312139984098031
+    second: Smoke VFX 2 - Copy_33
+  - first:
+      213: -2597783558419511442
+    second: Smoke VFX 2 - Copy_34
+  - first:
+      213: 3489743091735771618
+    second: Smoke VFX 2 - Copy_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 24
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1097289c0f8336e50800000000000000
+      internalID: 6801342469083658497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 16
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec9e58f15f3622f0800000000000000
+      internalID: -998040646124135196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 11
+        width: 49
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c5955b45bb55f30800000000000000
+      internalID: 4563759769904045210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_3
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 10
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952399a7f92312720800000000000000
+      internalID: 2819590502248690265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_4
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 27
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11455cad893bbf500800000000000000
+      internalID: 431135658430780433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_5
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 19
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c10a336e9d8f8300800000000000000
+      internalID: 256579415192502722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_6
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 10
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a2b7f372f3d2030800000000000000
+      internalID: 3471500325573831285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_7
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 30
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c9cd083558ce2b0800000000000000
+      internalID: -5553917646763942878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_8
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 48
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e58e9c97c38c59b0800000000000000
+      internalID: -5090048585486137880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_9
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 51
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4760d68e83a76bf40800000000000000
+      internalID: 5743912759593862772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_10
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 44
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8427b987d4bf98250800000000000000
+      internalID: 5947561093073957448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_11
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 28
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cde780a845222d60800000000000000
+      internalID: 7863888893203443142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_12
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 43
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0aa811ca288ae50800000000000000
+      internalID: 6820845311192899808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_13
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 47
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d461008fccd63b00800000000000000
+      internalID: 808075966923498705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_14
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 48
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8543d6d812191f0800000000000000
+      internalID: -1040013147639621388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_15
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 28
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d253e2057f423250800000000000000
+      internalID: 5922883823923843800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_16
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 43
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0c81bcb85d0bf10800000000000000
+      internalID: 2283559807461409013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_17
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 47
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12bfd6137a213230800000000000000
+      internalID: 3616718649548583451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_18
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 9
+        width: 206
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985a87b0a8341d900800000000000000
+      internalID: 707420876650882441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_19
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 22
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47aea68e54eb2c4a0800000000000000
+      internalID: -6574483298546161036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_20
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 30
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf652a140a18d9f0800000000000000
+      internalID: -443575958375141438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_21
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 21
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7ee125d6ae7b420800000000000000
+      internalID: 2645841061353547762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_22
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 33
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3514711b844ac93d0800000000000000
+      internalID: -3198501003224202925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_23
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 27
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d2055022d0a63e0800000000000000
+      internalID: -2059819439799390950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_24
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 31
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f34fd46a25bdfd0800000000000000
+      internalID: -2316166709126086833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_25
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 32
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62c153737ef0991d0800000000000000
+      internalID: -3343623762607793114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_26
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 27
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f51fefb43c6a42b0800000000000000
+      internalID: -5599544212867574285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_27
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 19
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d781e2ae1d0aca0800000000000000
+      internalID: -6007571099186332335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_28
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 10
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c722ce077b5aa280800000000000000
+      internalID: -9031305535831267383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_29
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 12
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d4eb44e83604ad0800000000000000
+      internalID: -2720064712241951476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_30
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 19
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652fecf672d57b030800000000000000
+      internalID: 3510376858519532118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_31
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 9
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9dcdb535a9674d30800000000000000
+      internalID: 4415614117952212379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_32
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 12
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f7a1c2d93969450800000000000000
+      internalID: 6095221448951627581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_33
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 19
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2d662373203f870800000000000000
+      internalID: 8715312139984098031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_34
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 9
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e670e050e91d2fbd0800000000000000
+      internalID: -2597783558419511442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoke VFX 2 - Copy_35
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 12
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9b84c3ade0e6030800000000000000
+      internalID: 3489743091735771618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Smoke VFX 2 - Copy_0: 6801342469083658497
+      Smoke VFX 2 - Copy_1: -998040646124135196
+      Smoke VFX 2 - Copy_10: 5947561093073957448
+      Smoke VFX 2 - Copy_11: 7863888893203443142
+      Smoke VFX 2 - Copy_12: 6820845311192899808
+      Smoke VFX 2 - Copy_13: 808075966923498705
+      Smoke VFX 2 - Copy_14: -1040013147639621388
+      Smoke VFX 2 - Copy_15: 5922883823923843800
+      Smoke VFX 2 - Copy_16: 2283559807461409013
+      Smoke VFX 2 - Copy_17: 3616718649548583451
+      Smoke VFX 2 - Copy_18: 707420876650882441
+      Smoke VFX 2 - Copy_19: -6574483298546161036
+      Smoke VFX 2 - Copy_2: 4563759769904045210
+      Smoke VFX 2 - Copy_20: -443575958375141438
+      Smoke VFX 2 - Copy_21: 2645841061353547762
+      Smoke VFX 2 - Copy_22: -3198501003224202925
+      Smoke VFX 2 - Copy_23: -2059819439799390950
+      Smoke VFX 2 - Copy_24: -2316166709126086833
+      Smoke VFX 2 - Copy_25: -3343623762607793114
+      Smoke VFX 2 - Copy_26: -5599544212867574285
+      Smoke VFX 2 - Copy_27: -6007571099186332335
+      Smoke VFX 2 - Copy_28: -9031305535831267383
+      Smoke VFX 2 - Copy_29: -2720064712241951476
+      Smoke VFX 2 - Copy_3: 2819590502248690265
+      Smoke VFX 2 - Copy_30: 3510376858519532118
+      Smoke VFX 2 - Copy_31: 4415614117952212379
+      Smoke VFX 2 - Copy_32: 6095221448951627581
+      Smoke VFX 2 - Copy_33: 8715312139984098031
+      Smoke VFX 2 - Copy_34: -2597783558419511442
+      Smoke VFX 2 - Copy_35: 3489743091735771618
+      Smoke VFX 2 - Copy_4: 431135658430780433
+      Smoke VFX 2 - Copy_5: 256579415192502722
+      Smoke VFX 2 - Copy_6: 3471500325573831285
+      Smoke VFX 2 - Copy_7: -5553917646763942878
+      Smoke VFX 2 - Copy_8: -5090048585486137880
+      Smoke VFX 2 - Copy_9: 5743912759593862772
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
+  blockCollection:
+    blocks: []
+  references:
+    version: 2
+    RefIds: []
