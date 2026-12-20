@@ -84,6 +84,18 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     public float speed = 5f;
     [SerializeField] private float gravityScale = 4.5f;
 
+    [Header("Controls")]
+    [SerializeField] private Key leftKey = Key.A;
+    [SerializeField] private Key rightKey = Key.D;
+    [SerializeField] private Key jumpKey = Key.W;
+    [SerializeField] private Key crouchKey = Key.S;
+    [SerializeField] private Key blockKey = Key.Q;
+    [SerializeField] private Key lightKey = Key.E;
+    [SerializeField] private Key heavyKey = Key.R;
+    [SerializeField] private Key specialKey = Key.F;
+    [SerializeField] private Key ultimateKey = Key.X;
+    [SerializeField] private Key tauntKey = Key.Z;
+
     [Header("Jump")]
     public float jumpPower = 10f;
     [Tooltip("How long a jump press is remembered while still in the air")]
@@ -404,8 +416,8 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     private void ReadHorizontalInput()
     {
-        bool left = IsKeyDown(Key.A);
-        bool right = IsKeyDown(Key.D);
+        bool left = IsKeyDown(leftKey);
+        bool right = IsKeyDown(rightKey);
 
         if (left && !right) moveInput = -1f;
         else if (right && !left) moveInput = 1f;
@@ -417,32 +429,32 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         // Count the buffer down, then refresh it if W was just pressed.
         jumpBufferTimer -= Time.deltaTime;
 
-        if (IsKeyPressed(Key.W))
+        if (IsKeyPressed(jumpKey))
             jumpBufferTimer = jumpBufferTime;
 
-        if (IsKeyReleased(Key.W))
+        if (IsKeyReleased(jumpKey))
             jumpCutQueued = true;
     }
 
     private void ReadCrouchInput()
     {
-        crouchHeld = IsKeyDown(Key.S);
+        crouchHeld = IsKeyDown(crouchKey);
     }
 
     private void ReadBlockInput()
     {
-        blockHeld = IsKeyDown(Key.Q);
+        blockHeld = IsKeyDown(blockKey);
     }
 
     private void ReadTauntInput()
     {
-        if (IsKeyPressed(Key.Z)) tauntRequested = true;
+        if (IsKeyPressed(tauntKey)) tauntRequested = true;
     }
 
     private void ReadDashInput()
     {
-        if (IsKeyPressed(Key.A)) RegisterTap(Key.A, -1);
-        if (IsKeyPressed(Key.D)) RegisterTap(Key.D, 1);
+        if (IsKeyPressed(leftKey)) RegisterTap(leftKey, -1);
+        if (IsKeyPressed(rightKey)) RegisterTap(rightKey, 1);
     }
 
     private void ReadAttackInput()
@@ -451,10 +463,10 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         // would be lost whenever no physics step happens in the exact frame you press the key.
         attackBufferTimer -= Time.deltaTime;
 
-        if (IsKeyPressed(Key.E)) BufferAttack(AttackButton.Light);
-        if (IsKeyPressed(Key.R)) BufferAttack(AttackButton.Heavy);
-        if (IsKeyPressed(Key.F)) BufferAttack(AttackButton.Special);
-        if (IsKeyPressed(Key.X)) BufferAttack(AttackButton.Ultimate);
+        if (IsKeyPressed(lightKey)) BufferAttack(AttackButton.Light);
+        if (IsKeyPressed(heavyKey)) BufferAttack(AttackButton.Heavy);
+        if (IsKeyPressed(specialKey)) BufferAttack(AttackButton.Special);
+        if (IsKeyPressed(ultimateKey)) BufferAttack(AttackButton.Ultimate);
     }
 
     private void BufferAttack(AttackButton button)

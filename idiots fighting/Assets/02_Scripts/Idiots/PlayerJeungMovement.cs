@@ -84,12 +84,13 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     [SerializeField] private Key rightKey = Key.RightArrow;
     [SerializeField] private Key jumpKey = Key.UpArrow;
     [SerializeField] private Key crouchKey = Key.DownArrow;
-    [SerializeField] private Key lightKey = Key.RightCtrl;
-    [SerializeField] private Key heavyKey = Key.RightAlt;      // = the Alt Gr key
+    [SerializeField] private Key lightKey = Key.K;
+    [SerializeField] private Key heavyKey = Key.J;      
 
-    [SerializeField] private Key specialKey = Key.Enter;       // NOT in your list, see chat
-    [SerializeField] private Key ultimateKey = Key.Slash;      // NOT in your list, see chat
-    [SerializeField] private Key blockKey = Key.RightShift;    // NOT in your list, see chat
+    [SerializeField] private Key specialKey = Key.M;       
+    [SerializeField] private Key ultimateKey = Key.RightCtrl;     
+    [SerializeField] private Key blockKey = Key.RightShift;   
+    [SerializeField] private Key tauntKey = Key.N; 
 
     [Header("Movement")]
     public float speed = 5f;
@@ -437,7 +438,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     private void ReadTauntInput()
     {
-        if (IsKeyPressed(Key.N)) tauntRequested = true;
+        if (IsKeyPressed(tauntKey)) tauntRequested = true;
     }
 
     private void ReadDashInput()
