@@ -161,6 +161,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     [SerializeField] private string recoverAnimation = "JeungRecover";
     [SerializeField] private string blockBreakAnimation = "JeungHurtBlock";
     [SerializeField] private string winAnimation = "JeungWin";
+    [SerializeField] private string tauntAnimation = "JeungTaunt";
 
     [Header("Facing")]
     [SerializeField] private bool spriteFacesRight = true;
@@ -185,6 +186,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     private int dashRequestDirection; // -1 = left, 1 = right, 0 = nobody asked for a dash
 
     private bool blockHeld;
+    private bool tauntRequested;   // one-time request, cleared every physics step
 
     private AttackButton bufferedButton = AttackButton.None;
     private float attackBufferTimer;
@@ -339,6 +341,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         ReadDashInput();
         ReadBlockInput();
         ReadAttackInput();
+        ReadTauntInput();
 
         //animator.SetBool("isAble", true);
 
@@ -394,6 +397,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             // These are one-time requests, so they are cleared after every physics step
             jumpCutQueued = false;
             dashRequestDirection = 0;
+            tauntRequested = false;
 
     }
 
@@ -429,6 +433,11 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     private void ReadBlockInput()
     {
         blockHeld = IsKeyDown(blockKey);
+    }
+
+    private void ReadTauntInput()
+    {
+        if (IsKeyPressed(Key.N)) tauntRequested = true;
     }
 
     private void ReadDashInput()
@@ -691,6 +700,14 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         {
             winPending = false;
             currentExtra = Extra.Win;
+            ChangeState(State.Extra, true);
+            return;
+        }
+
+        // Taunt (only while standing or walking on the ground)
+        if (tauntRequested && onGround && (currentState == State.Idle || currentState == State.Walk))
+        {
+            currentExtra = Extra.Taunt;
             ChangeState(State.Extra, true);
             return;
         }
@@ -1136,6 +1153,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         switch (currentExtra)
         {
             case Extra.Win: animationName = winAnimation; break;
+            case Extra.Taunt: animationName = tauntAnimation; break;
         }
 
         if (animationName == null)
