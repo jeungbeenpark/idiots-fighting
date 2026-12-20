@@ -6,6 +6,8 @@ using UnityEngine.EventSystems;
 
 public class ButtonRegister : MonoBehaviour, IPointerClickHandler, IPointerEnterHandler, IPointerExitHandler
 {
+    [SerializeField] private bool indicator = true;
+
     public void OnPointerClick(PointerEventData eventData)
     {
         StartCoroutine(CameraController.Shake(0.06f, 0.2f));
@@ -14,11 +16,13 @@ public class ButtonRegister : MonoBehaviour, IPointerClickHandler, IPointerEnter
     
     public void OnPointerEnter(PointerEventData eventData)
     {
+        if(indicator)
         ButtonController.activeButton = transform;
     }
 
     public void OnPointerExit(PointerEventData eventData)
     {
+        if(indicator)
         ButtonController.activeButton = null;
     }
 }
