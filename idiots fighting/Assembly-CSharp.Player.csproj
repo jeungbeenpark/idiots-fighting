@@ -66,6 +66,7 @@
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonRegister.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\TrainingDummyScript.cs" />
     <Compile Include="Assets\02_Scripts\Camera\CameraTrackPlayers.cs" />
+    <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonQuit.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonOpenURL.cs" />
     <Compile Include="Assets\02_Scripts\Sounds\AudioFade.cs" />
     <Compile Include="Assets\02_Scripts\UI\BackgroundParallax.cs" />
@@ -73,7 +74,9 @@
     <Compile Include="Assets\02_Scripts\Scene\Entrypoint.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\HealthInfo.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\HitFlash.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\Luka\Knives.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonChangeFighter.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\Jeung\MySummerAutomobile.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\PlayerSpawner.cs" />
     <Compile Include="Assets\02_Scripts\UI\Endscreen.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\PlayerJeungMovement.cs" />
@@ -87,6 +90,7 @@
     <Compile Include="Assets\02_Scripts\Camera\CameraPanWithMouse.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\Luka\FallingChessPiece.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\SimpleShadow.cs" />
+    <Compile Include="Assets\02_Scripts\UI\Buttons\OpenLink.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\crt-hdr.hlsl" />

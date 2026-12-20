@@ -58,9 +58,10 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         public float forwardSpeed;    // how fast Jeung slides forward during the attack
         public bool inAir;            // true = jump attack: keeps air momentum and ends on landing
         public bool spawnsChessPiece; // true = drops a chess piece on the opponent (Luka's special attack)
+        public bool spawnsKnives;
 
         public AttackData(string animationName, string hitboxName, HitStrength strength,
-                          float hitStart, float hitEnd, float forwardSpeed = 0f, bool inAir = false, bool spawnsChessPiece = false)
+                          float hitStart, float hitEnd, float forwardSpeed = 0f, bool inAir = false, bool spawnsChessPiece = false, bool spawnsKnives = false)
         {
             this.animationName = animationName;
             this.hitboxName = hitboxName;
@@ -70,6 +71,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             this.forwardSpeed = forwardSpeed;
             this.inAir = inAir;
             this.spawnsChessPiece = spawnsChessPiece;
+            this.spawnsKnives = spawnsKnives;
         }
     }
 
@@ -181,11 +183,16 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     [Header("Facing")]
     [Tooltip("Tick this if your sprite artwork faces right by default.")]
+    private bool shouldFaceRight;
     [SerializeField] private bool spriteFacesRight = true;
 
     [Header("Bars")]
     [SerializeField] private Slider blockBar;
     [SerializeField] private Slider blockAfterimage;
+
+    [Header("Prefabs")]
+    [SerializeField] private Knives knifePrefab;
+    [SerializeField] private GameObject rangedAttack;
     
     [Header("Debug")]
     [Tooltip("Just for watching in Play Mode. Don't change it by hand.")]
@@ -231,6 +238,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     private bool hitboxIsActive;
     private bool attackHasHit;
     private bool chessPieceSpawned;
+    private bool knivesSpawned;
     private Dictionary<Attacks, AttackData> attackTable;
     private Dictionary<Attacks, Collider2D> hitboxes = new Dictionary<Attacks, Collider2D>();
     private List<Collider2D> overlapResults = new List<Collider2D>();
@@ -367,6 +375,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         animator.SetFloat("xVelocity", rb.linearVelocity.x * (isFacingRight ? 1 : -1));
         animator.SetFloat("yVelocity", rb.linearVelocity.y);
 
+        blockBar.value = blockMeter;
         float delta = 1f - Mathf.Exp(-3 * Time.deltaTime);
         blockAfterimage.value = Mathf.Lerp(blockAfterimage.value, blockBar.value, delta);
 
@@ -886,7 +895,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             // Special has no melee hitbox (name = null): it drops a chess piece instead, see SpawnChessPiece().
             { Attacks.Ranged,      new AttackData("LukaAttackRangedIdle",  "LukaAttackRangedHB",      HitStrength.Medium, 0.30f, 0.60f) },
             { Attacks.Special,     new AttackData("LukaAttackSpecial",     null,                      HitStrength.Launch, 0.30f, 0.60f, 0f, false, true) },
-            { Attacks.Ultimate,    new AttackData("LukaAttackUlt",         "LukaAttackUltimateHB",    HitStrength.Ultimate, 0.40f, 0.70f) },
+            { Attacks.Ultimate,    new AttackData("LukaAttackUlt",         null,    HitStrength.Ultimate, 0.40f, 0.70f, 0f, false, false, true) },
         };
     }
 
@@ -944,6 +953,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         hitboxIsActive = false;
         attackHasHit = false;
         chessPieceSpawned = false;
+        knivesSpawned = false;
 
         attackDuration = Mathf.Max(0.05f, GetClipLength(currentAttackData.animationName, 0.5f));
         attackTimer = attackDuration;
@@ -960,6 +970,12 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         // The hitbox is only ON during the "active" part of the animation
         bool shouldBeActive = progress >= currentAttackData.hitStart && progress < currentAttackData.hitEnd;
         SetHitboxActive(shouldBeActive);
+
+        if (currentAttackData.spawnsKnives && !knivesSpawned && progress >= currentAttackData.hitStart)
+        {
+            knivesSpawned = true;
+            SpawnKnives();
+        }
 
         // Special attack: the chess piece is dropped when the "active" part of the animation starts
         if (currentAttackData.spawnsChessPiece && !chessPieceSpawned && progress >= currentAttackData.hitStart)
@@ -984,6 +1000,15 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
         currentHitbox.gameObject.SetActive(active);
         hitboxIsActive = active;
+    }
+    
+    private void SpawnKnives()
+    {
+        for(int i = 0; i < 5; i++)
+        {
+            Knives spawnedKnife = Instantiate(knifePrefab, new Vector3(transform.position.x + (shouldFaceRight == spriteFacesRight ? -2 : 2) + Random.Range(-1f, 1f), transform.position.y + Random.Range(-2f, 2f), 0), Quaternion.identity);
+            spawnedKnife.Launch(transform, shouldFaceRight == spriteFacesRight);
+        }
     }
 
     // Spawns a random chess piece directly above the opponent, above the top edge of the screen.
@@ -1069,7 +1094,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 float cost = BlockCostFor(hit.strength);
                 if (blockMeter - cost >= 0f)
                 {
-                    StartCoroutine(CameraController.Shake(0.08f, 0.2f));
+                    StartCoroutine(CameraController.Shake(0.1f, 0.2f));
                     // Blocked: no damage and no hit-stun, only the block meter goes down
                     blockMeter -= cost;
                     return;
@@ -1112,18 +1137,18 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 break;
             case HurtType.Air:
                 knockbackVelocityX = hit.pushDirection * lightKnockback;
-                StartCoroutine(CameraController.Shake(0.17f, 0.3f));
+                StartCoroutine(CameraController.Shake(0.17f, 0.2f));
                 break;
             case HurtType.Medium:
-                StartCoroutine(CameraController.Shake(0.12f, 0.2f));
+                StartCoroutine(CameraController.Shake(0.12f, 0.3f));
                 break;
             case HurtType.BlockBreak:
-                StartCoroutine(CameraController.Shake(0.06f, 0.2f));
+                StartCoroutine(CameraController.Shake(0.2f, 0.2f));
                 knockbackVelocityX = hit.pushDirection * mediumKnockback;
                 break;
             case HurtType.Fling:
                 knockbackVelocityX = hit.pushDirection * flingKnockback;
-                StartCoroutine(CameraController.Shake(0.2f, 0.2f));
+                StartCoroutine(CameraController.Shake(0.2f, 0.3f));
                 pendingLaunchSpeed = flingLaunchSpeed;
                 break;
         }
@@ -1315,7 +1340,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         // (also no turning in the middle of an attack or while being hit)
         if (currentState == State.Attack || currentState == State.Hurt || currentState == State.Down) return;
 
-        bool shouldFaceRight;
         if (opponent != null)
         {
             float dx = opponent.position.x - transform.position.x;

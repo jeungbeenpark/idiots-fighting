@@ -1,5 +1,6 @@
-/idiots fighting/library/
-/idiots fighting/Temp/
-/idiots fighting/Logs/
+idiots fighting/library/
+idiots fighting/Temp/
+idiots fighting/Logs/
 .*
 !.gitignore
+idiots fighting/Logs/Editor-prev.log

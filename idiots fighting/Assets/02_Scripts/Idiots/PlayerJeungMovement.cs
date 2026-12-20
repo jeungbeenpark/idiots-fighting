@@ -58,9 +58,10 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         public float hitEnd;          // when the hitbox switches OFF
         public float forwardSpeed;    // how fast Jeung slides forward during the attack
         public bool inAir;            // true = jump attack: keeps air momentum and ends on landing
+        public bool spawnsCar;
 
         public AttackData(string animationName, string hitboxName, HitStrength strength,
-                          float hitStart, float hitEnd, float forwardSpeed = 0f, bool inAir = false)
+                          float hitStart, float hitEnd, float forwardSpeed = 0f, bool inAir = false, bool spawnsCar = false)
         {
             this.animationName = animationName;
             this.hitboxName = hitboxName;
@@ -69,6 +70,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             this.hitEnd = hitEnd;
             this.forwardSpeed = forwardSpeed;
             this.inAir = inAir;
+            this.spawnsCar = spawnsCar;
         }
     }
 
@@ -166,10 +168,15 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     [Header("Facing")]
     [SerializeField] private bool spriteFacesRight = true;
+    private bool shouldFaceRight;
 
     [Header("Bars")]
     [SerializeField] private Slider blockBar;
     [SerializeField] private Slider blockAfterimage;
+
+    [Header("Prefabs")]
+    [SerializeField] private MySummerAutomobile car;
+    [SerializeField] private GameObject rangedAttack;
 
     [Header("Debug")]
     [SerializeField] private State currentState = State.Idle;
@@ -213,6 +220,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     private float attackDuration = 0.5f;
     private bool hitboxIsActive;
     private bool attackHasHit;
+    private bool carSpawned;
     private Dictionary<Attacks, AttackData> attackTable;
     private Dictionary<Attacks, Collider2D> hitboxes = new Dictionary<Attacks, Collider2D>();
     private List<Collider2D> overlapResults = new List<Collider2D>();
@@ -873,8 +881,8 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             // These three have no hitbox object yet. They play their animation but can't hit anything.
             // Create a hitbox with exactly the name below and they start hitting.
             { Attacks.Ranged,      new AttackData("JeungAttackRangedIdle",  "JeungAttackRangedHB",      HitStrength.Medium, 0.30f, 0.60f) },
-            { Attacks.Special,     new AttackData("JeungAttackSpecial",     "JeungAttackSpecialHB",     HitStrength.Launch, 0.30f, 0.60f) },
-            { Attacks.Ultimate,    new AttackData("JeungAttackUlt",         "JeungAttackUltimateHB",    HitStrength.Ultimate, 0.40f, 0.70f) },
+            { Attacks.Special,     new AttackData("JeungAttackSpecial",     null,     HitStrength.Launch, 0.30f, 0.60f, 0f, false, true) },
+            { Attacks.Ultimate,    new AttackData("JeungAttackUlt",         "JeungAttackUltimateHB",    HitStrength.Ultimate, 0.60f, 0.90f) },
         };
     }
 
@@ -929,6 +937,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         hitboxes.TryGetValue(attack, out currentHitbox); // stays null if this attack has no hitbox (yet)
         hitboxIsActive = false;
         attackHasHit = false;
+        carSpawned = false;
 
         attackDuration = Mathf.Max(0.05f, GetClipLength(currentAttackData.animationName, 0.5f));
         attackTimer = attackDuration;
@@ -946,6 +955,12 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         bool shouldBeActive = progress >= currentAttackData.hitStart && progress < currentAttackData.hitEnd;
         SetHitboxActive(shouldBeActive);
 
+        if (currentAttackData.spawnsCar && !carSpawned && progress >= currentAttackData.hitStart)
+        {
+            carSpawned = true;
+            SpawnCar();
+        }
+        
         // One attack can only hit once
         if (hitboxIsActive && !attackHasHit)
             CheckForHit();
@@ -954,6 +969,12 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         bool landedAfterJumpAttack = currentAttackData.inAir && onGround;
         if (animationFinished || landedAfterJumpAttack)
             ChooseNextState(ref velocity, onGround);
+    }
+
+    private void SpawnCar()
+    {
+        MySummerAutomobile spawnedCar = Instantiate(car, new Vector3(shouldFaceRight == spriteFacesRight ? -70 : 70, -2.5f, 0), Quaternion.identity);
+        spawnedCar.Launch(transform, shouldFaceRight == spriteFacesRight);
     }
 
     private void SetHitboxActive(bool active)
@@ -1009,7 +1030,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 float cost = BlockCostFor(hit.strength);
                 if (blockMeter - cost >= 0f)
                 {
-                    StartCoroutine(CameraController.Shake(0.08f, 0.2f));
+                    StartCoroutine(CameraController.Shake(0.1f, 0.2f));
                     // Blocked: no damage and no hit-stun, only the block meter goes down
                     blockMeter -= cost;
                     return;
@@ -1058,12 +1079,12 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 StartCoroutine(CameraController.Shake(0.12f, 0.3f));
                 break;
             case HurtType.BlockBreak:
-                StartCoroutine(CameraController.Shake(0.06f, 0.2f));
+                StartCoroutine(CameraController.Shake(0.2f, 0.2f));
                 knockbackVelocityX = hit.pushDirection * mediumKnockback;
                 break;
             case HurtType.Fling:
                 knockbackVelocityX = hit.pushDirection * flingKnockback;
-                StartCoroutine(CameraController.Shake(0.2f, 0.2f));
+                StartCoroutine(CameraController.Shake(0.2f, 0.3f));
                 pendingLaunchSpeed = flingLaunchSpeed;
                 break;
         }
@@ -1105,6 +1126,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     // Health reached 0: this fighter stays down for good, and the opponent wins.
     public void Defeat()
     {
+        ChangeState(State.Down);ChangeState(State.Down);
         health = 0;
         isDefeated = true;
         if (opponentWinner != null)
@@ -1254,7 +1276,6 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         // (also no turning in the middle of an attack or while being hit)
         if (currentState == State.Attack || currentState == State.Hurt || currentState == State.Down) return;
 
-        bool shouldFaceRight;
         if (opponent != null)
         {
             float dx = opponent.position.x - transform.position.x;

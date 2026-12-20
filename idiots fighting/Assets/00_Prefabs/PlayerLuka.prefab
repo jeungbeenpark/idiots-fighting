@@ -373,6 +373,16 @@ MonoBehaviour:
   opponent: {fileID: 0}
   speed: 5
   gravityScale: 4.5
+  leftKey: 15
+  rightKey: 18
+  jumpKey: 37
+  crouchKey: 33
+  blockKey: 31
+  lightKey: 19
+  heavyKey: 32
+  specialKey: 20
+  ultimateKey: 38
+  tauntKey: 40
   jumpPower: 22
   jumpBufferTime: 0.03
   jumpCutMultiplier: 0.5
@@ -401,7 +411,7 @@ MonoBehaviour:
   maxHealth: 130
   maxBlockMeter: 100
   blockRegenPerSecond: 30
-  lightDamage: 70
+  lightDamage: 7
   mediumDamage: 12
   flingDamage: 15
   ultimateDamage: 30
@@ -417,9 +427,12 @@ MonoBehaviour:
   recoverAnimation: LukaRecover
   blockBreakAnimation: LukaHurtBlock
   winAnimation: LukaWin
+  tauntAnimation: LukaTaunt
   spriteFacesRight: 1
   blockBar: {fileID: 6527948273693376229}
   blockAfterimage: {fileID: 335881144778277893}
+  knifePrefab: {fileID: 7166292722495871525, guid: 981bd4a7adf7e424eb7797036609885a, type: 3}
+  rangedAttack: {fileID: 0}
   currentState: 0
   health: 0
   blockMeter: 0
