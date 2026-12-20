@@ -75,6 +75,7 @@
     <Compile Include="Assets\02_Scripts\Idiots\HitFlash.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonChangeFighter.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\PlayerSpawner.cs" />
+    <Compile Include="Assets\02_Scripts\UI\Endscreen.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\PlayerJeungMovement.cs" />
     <Compile Include="Assets\02_Scripts\Scene\MusicClass.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\PlayerLukaMovement.cs" />

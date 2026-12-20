@@ -5,7 +5,7 @@ using TMPro;
 
 public class Timer : MonoBehaviour
 {
-    private int ticker = 90;
+    [SerializeField] private int ticker = 90;
     [SerializeField] private TMP_Text timerDisplay;
 
     void Start()
@@ -15,15 +15,19 @@ public class Timer : MonoBehaviour
 
     IEnumerator WindDown()
     {
-        for (int i = ticker; i < 0; i--)
+        timerDisplay.text = ticker.ToString();
+        yield return new WaitUntil(() => GameObject.FindGameObjectWithTag("Player1") != null);
+
+        for (int i = ticker; i >= 0; i--)
         {
-            yield return new WaitForSeconds(1);
             timerDisplay.text = i.ToString();
+            yield return new WaitForSeconds(1);
         }
 
         float player1HP = GameObject.FindGameObjectWithTag("Player1").GetComponent<HealthInfo>().health;
         float player2HP = GameObject.FindGameObjectWithTag("Player2").GetComponent<HealthInfo>().health;
 
+        timerDisplay.text = "";
         GameObject.FindGameObjectWithTag(player1HP >= player2HP ? "Player2" : "Player1").GetComponent<IDefeat>().Defeat();
     }
 }

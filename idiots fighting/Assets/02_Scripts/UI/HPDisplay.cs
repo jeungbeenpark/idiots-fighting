@@ -1,8 +1,8 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-using Unity.ProjectAuditor.Editor.Core;
 using System.Collections.Generic;
+using UnityEngine.SceneManagement;
 
 public class HPDisplay : MonoBehaviour
 {
@@ -22,6 +22,8 @@ public class HPDisplay : MonoBehaviour
     [SerializeField] private List<Sprite> neutralSprites;
     [SerializeField] private List<Sprite> gloatSprites;
 
+    [SerializeField] private Sprite skull;
+
     void Start()
     {
         transform.SetParent(Camera.main.transform);
@@ -36,6 +38,10 @@ public class HPDisplay : MonoBehaviour
 
     void Update()
     {
+        if(SceneManager.GetSceneAt(SceneManager.loadedSceneCount - 1).name != "Stage")
+        {
+            Destroy(gameObject);
+        }
         GameObject player1 = GameObject.FindGameObjectWithTag("Player1");
         GameObject player2 = GameObject.FindGameObjectWithTag("Player2");
 
@@ -82,7 +88,7 @@ public class HPDisplay : MonoBehaviour
             {
                 endscreen.SetActive(true);
             }
-            
+
             player1HPAfterimage.value = Mathf.Lerp(player1HPAfterimage.value, player1HPBar.value, delta);
             player2HPAfterimage.value = Mathf.Lerp(player2HPAfterimage.value, player2HPBar.value, delta);
 
@@ -99,6 +105,16 @@ public class HPDisplay : MonoBehaviour
                 var difference when difference < -70 => criticalSprites[FighterController.currentPlayer2],
                 _                                    => neutralSprites[FighterController.currentPlayer2]
             };
+
+            if(currentPlayer1HP <= 0)
+            {
+                player1Portrait.sprite = skull;
+            }
+
+            if(currentPlayer2HP <= 0)
+            {
+                player2Portrait.sprite = skull;
+            }
         }
     }
 }

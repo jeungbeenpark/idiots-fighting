@@ -451,6 +451,11 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         if (IsKeyPressed(tauntKey)) tauntRequested = true;
     }
 
+    private void ReadTauntInput()
+    {
+        if (IsKeyPressed(Key.Z)) tauntRequested = true;
+    }
+
     private void ReadDashInput()
     {
         if (IsKeyPressed(leftKey)) RegisterTap(leftKey, -1);
@@ -1165,6 +1170,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     // Health reached 0: this fighter stays down for good, and the opponent wins.
     public void Defeat()
     {
+        ChangeState(State.Down);
         health = 0;
         isDefeated = true;
         if (opponentWinner != null)
