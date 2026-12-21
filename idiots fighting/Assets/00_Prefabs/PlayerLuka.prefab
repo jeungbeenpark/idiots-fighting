@@ -408,6 +408,10 @@ MonoBehaviour:
   viewCamera: {fileID: 0}
   spawnMarginAboveScreen: 20
   despawnMarginBelowScreen: 2
+  laserOffset: {x: 0.5, y: 1.68}
+  laserScreenFraction: 0.4
+  laserThickness: 0.15
+  laserColor: {r: 1, g: 0.1, b: 0.1, a: 1}
   maxHealth: 130
   maxBlockMeter: 100
   blockRegenPerSecond: 30

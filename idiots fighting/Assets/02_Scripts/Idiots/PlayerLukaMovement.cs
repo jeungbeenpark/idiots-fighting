@@ -150,6 +150,16 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     [Tooltip("The dead zone starts this far below the bottom edge of the screen. Pieces are removed there.")]
     [SerializeField] private float despawnMarginBelowScreen = 2f;
 
+    [Header("Ranged attack (laser eyes)")]
+    [Tooltip("Where the laser starts, relative to PlayerLuka: x = forward, y = eye height. Select PlayerLuka in the Scene view to see a red preview box.")]
+    [SerializeField] private Vector2 laserOffset = new Vector2(0.5f, 1.2f);
+    [Tooltip("Length of the laser as a fraction of the screen width (0.4 = two fifths)")]
+    [Range(0.1f, 1f)]
+    [SerializeField] private float laserScreenFraction = 0.4f;
+    [Tooltip("Thickness of the bright core of the laser, in world units")]
+    [SerializeField] private float laserThickness = 0.15f;
+    [SerializeField] private Color laserColor = new Color(1f, 0.1f, 0.1f, 1f);
+
     [Header("Health and block meter")]
     [SerializeField] private float maxHealth = 130f;
     [SerializeField] private float maxBlockMeter = 100f;
@@ -313,6 +323,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
         // attacks and their hitboxes
         BuildAttackTable();
+        CreateLaserBeam();
         SetUpHitboxes();
         hitFilter = new ContactFilter2D();
         hitFilter.NoFilter();
@@ -1408,6 +1419,76 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     private bool IsKeyReleased(Key key)
     {
         return Keyboard.current != null && Keyboard.current[key].wasReleasedThisFrame;
+    }
+
+// ------------------------------------------------------------ Laser eyes
+
+// How long the laser is in world units: a fraction of the width of the screen
+private float ComputeLaserLength()
+{
+    Camera cam = viewCamera != null ? viewCamera : Camera.main;
+    if (cam == null) return 8f;
+
+    float depth = Mathf.Abs(cam.transform.position.z - transform.position.z);
+    float left = cam.ViewportToWorldPoint(new Vector3(0f, 0.5f, depth)).x;
+    float right = cam.ViewportToWorldPoint(new Vector3(1f, 0.5f, depth)).x;
+    return Mathf.Abs(right - left) * laserScreenFraction;
+}
+
+    // Builds the laser once. It gets exactly the name the attack table looks for, so the normal
+    // attack code switches it on/off and checks the hit.
+    private void CreateLaserBeam()
+    {
+        // sizes are in world units, but the beam is a child of PlayerLuka, so convert to local units
+        float scaleX = Mathf.Max(0.0001f, Mathf.Abs(transform.lossyScale.x));
+        float scaleY = Mathf.Max(0.0001f, Mathf.Abs(transform.lossyScale.y));
+        float length = ComputeLaserLength() / scaleX;
+        float coreThickness = laserThickness / scaleY;
+        float glowThickness = coreThickness * 2.5f;
+        float dir = spriteFacesRight ? 1f : -1f; // which way "forward" points in local space
+
+        GameObject beam = new GameObject("LukaAttackRangedHB");
+        beam.transform.SetParent(transform, false);
+        beam.transform.localPosition = new Vector3(laserOffset.x * dir, laserOffset.y, 0f);
+
+        // the area that hits
+        BoxCollider2D box = beam.AddComponent<BoxCollider2D>();
+        box.isTrigger = true;
+        box.size = new Vector2(length, glowThickness);
+        box.offset = new Vector2(dir * length / 2f, 0f);
+
+        // the looks: a soft wide red glow with a brighter thin core on top
+        Texture2D texture = Texture2D.whiteTexture;
+        Sprite square = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), new Vector2(0f, 0.5f), texture.width);
+        SpriteRenderer reference = GetComponentInChildren<SpriteRenderer>();
+
+        Color glowColor = new Color(laserColor.r, laserColor.g, laserColor.b, 0.4f);
+        Color coreColor = Color.Lerp(laserColor, Color.white, 0.35f);
+        AddBeamSprite(beam.transform, square, "Glow", dir * length, glowThickness, glowColor, reference, 1);
+        AddBeamSprite(beam.transform, square, "Core", dir * length, coreThickness, coreColor, reference, 2);
+    }
+
+    private void AddBeamSprite(Transform parent, Sprite sprite, string objectName, float length, float thickness,
+                            Color color, SpriteRenderer reference, int orderOffset)
+    {
+        GameObject go = new GameObject(objectName);
+        go.transform.SetParent(parent, false);
+        go.transform.localScale = new Vector3(length, thickness, 1f);
+
+        SpriteRenderer sr = go.AddComponent<SpriteRenderer>();
+        sr.sprite = sprite;
+        sr.color = color;
+
+        // draw it in front of Luka (same sorting layer as his sprite)
+        if (reference != null)
+        {
+            sr.sortingLayerID = reference.sortingLayerID;
+            sr.sortingOrder = reference.sortingOrder + orderOffset;
+        }
+        else
+        {
+            sr.sortingOrder = 10 + orderOffset;
+        }
     }
 
     private void OnDrawGizmosSelected()
