@@ -58,6 +58,7 @@
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\7000.0.0a22\Editor\Data\DotNetSdk\packs\Microsoft.NETCore.App.Ref\10.0.11\analyzers\dotnet\cs\System.Text.RegularExpressions.Generator.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets\02_Scripts\UI\Buttons\DropdownAssignPref.cs" />
     <Compile Include="Assets\02_Scripts\Scene\SceneChange.cs" />
     <Compile Include="Assets\02_Scripts\Scene\FighterController.cs" />
     <Compile Include="Assets\02_Scripts\Misc\DestroyObjectOnLoad.cs" />
@@ -67,6 +68,7 @@
     <Compile Include="Assets\02_Scripts\Idiots\TrainingDummyScript.cs" />
     <Compile Include="Assets\02_Scripts\Camera\CameraTrackPlayers.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonQuit.cs" />
+    <Compile Include="Assets\02_Scripts\Sounds\DisableSourceWhenStopped.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonOpenURL.cs" />
     <Compile Include="Assets\02_Scripts\Sounds\AudioFade.cs" />
     <Compile Include="Assets\02_Scripts\UI\BackgroundParallax.cs" />
@@ -74,22 +76,28 @@
     <Compile Include="Assets\02_Scripts\Scene\Entrypoint.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\HealthInfo.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\HitFlash.cs" />
+    <Compile Include="Assets\02_Scripts\UI\Buttons\KeybindSwitcher.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\Luka\Knives.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonChangeFighter.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\Jeung\MySummerAutomobile.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\PlayerSpawner.cs" />
     <Compile Include="Assets\02_Scripts\UI\Endscreen.cs" />
+    <Compile Include="Assets\02_Scripts\UI\Buttons\KeybindDisplay.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\PlayerJeungMovement.cs" />
+    <Compile Include="Assets\02_Scripts\Camera\WorldCanvasFitter.cs" />
+    <Compile Include="Assets\02_Scripts\PlayerPrefs\AssignPrefs.cs" />
     <Compile Include="Assets\02_Scripts\Scene\MusicClass.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\PlayerLukaMovement.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonLoadScene.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonController.cs" />
     <Compile Include="Assets\02_Scripts\UI\HPDisplay.cs" />
     <Compile Include="Assets\02_Scripts\UI\MusicDisplay.cs" />
+    <Compile Include="Assets\02_Scripts\UI\PauseScreen.cs" />
     <Compile Include="Assets\02_Scripts\Camera\CameraController.cs" />
     <Compile Include="Assets\02_Scripts\Camera\CameraPanWithMouse.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\Luka\FallingChessPiece.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\SimpleShadow.cs" />
+    <Compile Include="Assets\02_Scripts\Idiots\Jeung\Arrow.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\OpenLink.cs" />
   </ItemGroup>
   <ItemGroup>

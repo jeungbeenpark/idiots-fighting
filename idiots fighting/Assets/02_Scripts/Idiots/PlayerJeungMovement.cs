@@ -59,9 +59,10 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         public float forwardSpeed;    // how fast Jeung slides forward during the attack
         public bool inAir;            // true = jump attack: keeps air momentum and ends on landing
         public bool spawnsCar;
+        public bool spawnsArrow;
 
         public AttackData(string animationName, string hitboxName, HitStrength strength,
-                          float hitStart, float hitEnd, float forwardSpeed = 0f, bool inAir = false, bool spawnsCar = false)
+                          float hitStart, float hitEnd, float forwardSpeed = 0f, bool inAir = false, bool spawnsCar = false, bool spawnsArrow = false)
         {
             this.animationName = animationName;
             this.hitboxName = hitboxName;
@@ -71,6 +72,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             this.forwardSpeed = forwardSpeed;
             this.inAir = inAir;
             this.spawnsCar = spawnsCar;
+            this.spawnsArrow = spawnsArrow;
         }
     }
 
@@ -82,17 +84,18 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     private Transform opponent;
 
     [Header("Controls")]
-    [SerializeField] private Key leftKey = Key.LeftArrow;
-    [SerializeField] private Key rightKey = Key.RightArrow;
-    [SerializeField] private Key jumpKey = Key.UpArrow;
-    [SerializeField] private Key crouchKey = Key.DownArrow;
-    [SerializeField] private Key lightKey = Key.K;
-    [SerializeField] private Key heavyKey = Key.J;      
 
-    [SerializeField] private Key specialKey = Key.M;       
-    [SerializeField] private Key ultimateKey = Key.RightCtrl;     
-    [SerializeField] private Key blockKey = Key.RightShift;   
-    [SerializeField] private Key tauntKey = Key.N; 
+    [SerializeField] private Key leftKey;
+    [SerializeField] private Key rightKey;
+    [SerializeField] private Key jumpKey;
+    [SerializeField] private Key crouchKey;
+    [SerializeField] private Key lightKey;
+    [SerializeField] private Key heavyKey;  
+
+    [SerializeField] private Key specialKey;   
+    [SerializeField] private Key ultimateKey;  
+    [SerializeField] private Key blockKey;
+    [SerializeField] private Key tauntKey;
 
     [Header("Movement")]
     public float speed = 5f;
@@ -175,8 +178,8 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     [SerializeField] private Slider blockAfterimage;
 
     [Header("Prefabs")]
-    [SerializeField] private MySummerAutomobile car;
-    [SerializeField] private GameObject rangedAttack;
+    [SerializeField] private MySummerAutomobile carPrefab;
+    [SerializeField] private Arrow arrowPrefab;
 
     [Header("Debug")]
     [SerializeField] private State currentState = State.Idle;
@@ -221,6 +224,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     private bool hitboxIsActive;
     private bool attackHasHit;
     private bool carSpawned;
+    private bool arrowSpawned;
     private Dictionary<Attacks, AttackData> attackTable;
     private Dictionary<Attacks, Collider2D> hitboxes = new Dictionary<Attacks, Collider2D>();
     private List<Collider2D> overlapResults = new List<Collider2D>();
@@ -260,6 +264,18 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     void Start()
     {
+        leftKey     = (Key)System.Enum.Parse(typeof(Key), PlayerPrefs.GetString(gameObject.tag + "KeyLeft"));
+        rightKey    = (Key)System.Enum.Parse(typeof(Key), PlayerPrefs.GetString(gameObject.tag + "KeyRight"));
+        jumpKey     = (Key)System.Enum.Parse(typeof(Key), PlayerPrefs.GetString(gameObject.tag + "KeyJump"));
+        crouchKey   = (Key)System.Enum.Parse(typeof(Key), PlayerPrefs.GetString(gameObject.tag + "KeyDuck"));
+        lightKey    = (Key)System.Enum.Parse(typeof(Key), PlayerPrefs.GetString(gameObject.tag + "KeyLight Attack"));
+        heavyKey    = (Key)System.Enum.Parse(typeof(Key), PlayerPrefs.GetString(gameObject.tag + "KeyHeavy Attack"));
+        specialKey  = (Key)System.Enum.Parse(typeof(Key), PlayerPrefs.GetString(gameObject.tag + "KeySpecial"));
+        ultimateKey = (Key)System.Enum.Parse(typeof(Key), PlayerPrefs.GetString(gameObject.tag + "KeyUltimate"));
+        blockKey    = (Key)System.Enum.Parse(typeof(Key), PlayerPrefs.GetString(gameObject.tag + "KeyBlock"));
+        tauntKey    = (Key)System.Enum.Parse(typeof(Key), PlayerPrefs.GetString(gameObject.tag + "KeyTaunt"));
+
+        
         opponent = gameObject.tag == "Player1" ? GameObject.FindGameObjectWithTag("Player2").transform : GameObject.FindGameObjectWithTag("Player1").transform;
         // get Rigidbody2D
         rb = GetComponent<Rigidbody2D>();
@@ -880,7 +896,7 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             { Attacks.DashHeavy,   new AttackData("JeungAttackDashHeavy",   "JeungAttackDashHeavyHB",   HitStrength.Launch, 0.30f, 0.60f, 5f) },
             // These three have no hitbox object yet. They play their animation but can't hit anything.
             // Create a hitbox with exactly the name below and they start hitting.
-            { Attacks.Ranged,      new AttackData("JeungAttackRangedIdle",  "JeungAttackRangedHB",      HitStrength.Medium, 0.30f, 0.60f) },
+            { Attacks.Ranged,      new AttackData("JeungAttackRanged",  null,      HitStrength.Medium, 0.30f, 0.60f, 0f, false, false, true) },
             { Attacks.Special,     new AttackData("JeungAttackSpecial",     null,     HitStrength.Launch, 0.30f, 0.60f, 0f, false, true) },
             { Attacks.Ultimate,    new AttackData("JeungAttackUlt",         "JeungAttackUltimateHB",    HitStrength.Ultimate, 0.60f, 0.90f) },
         };
@@ -938,7 +954,8 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         hitboxIsActive = false;
         attackHasHit = false;
         carSpawned = false;
-
+        arrowSpawned = false;
+        
         attackDuration = Mathf.Max(0.05f, GetClipLength(currentAttackData.animationName, 0.5f));
         attackTimer = attackDuration;
 
@@ -960,6 +977,12 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             carSpawned = true;
             SpawnCar();
         }
+
+        if (currentAttackData.spawnsArrow && !arrowSpawned && progress >= currentAttackData.hitStart)
+        {
+            arrowSpawned = true;
+            SpawnArrow();
+        }
         
         // One attack can only hit once
         if (hitboxIsActive && !attackHasHit)
@@ -973,8 +996,14 @@ public class PlayerJeungMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     private void SpawnCar()
     {
-        MySummerAutomobile spawnedCar = Instantiate(car, new Vector3(shouldFaceRight == spriteFacesRight ? -70 : 70, -2.5f, 0), Quaternion.identity);
+        MySummerAutomobile spawnedCar = Instantiate(carPrefab, new Vector3(shouldFaceRight == spriteFacesRight ? -70 : 70, -2.5f, 0), Quaternion.identity);
         spawnedCar.Launch(transform, shouldFaceRight == spriteFacesRight);
+    }
+
+    private void SpawnArrow()
+    {
+        Arrow spawnedArrow = Instantiate(arrowPrefab, transform.position + new Vector3(shouldFaceRight == spriteFacesRight ? 0.7f : -0.7f, 1.4f, 0), Quaternion.identity);
+        spawnedArrow.Launch(transform, shouldFaceRight == spriteFacesRight);
     }
 
     private void SetHitboxActive(bool active)

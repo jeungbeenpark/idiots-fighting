@@ -404,7 +404,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Menu
+  m_text: MENU
   m_TextDirection: 0
   m_fontAsset: {fileID: 11400000, guid: 4486a8efd3322474d854520f2565e798, type: 2}
   m_sharedMaterial: {fileID: -310666446542161258, guid: 4486a8efd3322474d854520f2565e798, type: 2}
@@ -864,7 +864,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -77455067, guid: d0bc3cbe51c483a4f82673d281f41cb3, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.8018867, g: 0.8018867, b: 0.8018867, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0

@@ -10,6 +10,7 @@ public class ButtonRegister : MonoBehaviour, IPointerClickHandler, IPointerEnter
 
     public void OnPointerClick(PointerEventData eventData)
     {
+        Time.timeScale = 1f;
         StartCoroutine(CameraController.Shake(0.06f, 0.2f));
         ButtonController.ButtonClick(gameObject.name);
     }

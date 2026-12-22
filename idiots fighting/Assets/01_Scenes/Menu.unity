@@ -941,7 +941,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 447755266}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1859950311}
+        m_TargetAssemblyTypeName: ButtonQuit, Assembly-CSharp
+        m_MethodName: QuitButton
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &447755266
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1047,6 +1059,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5db5961b16c5aa4a9465d55b1dc27b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonRegister
+  indicator: 1
 --- !u!222 &447755268
 CanvasRenderer:
   m_ObjectHideFlags: 0
@@ -2240,7 +2253,7 @@ SpriteRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -77455067, guid: d0bc3cbe51c483a4f82673d281f41cb3, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.8849056, g: 0.8849056, b: 0.8849056, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -3233,6 +3246,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5db5961b16c5aa4a9465d55b1dc27b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonRegister
+  indicator: 1
 --- !u!114 &1694420926
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3441,6 +3455,7 @@ GameObject:
   - component: {fileID: 1859950308}
   - component: {fileID: 1859950309}
   - component: {fileID: 1859950310}
+  - component: {fileID: 1859950311}
   m_Layer: 0
   m_Name: UI
   m_TagString: Untagged
@@ -3497,6 +3512,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MusicDisplay
   musicDisplay: {fileID: 356166129}
+--- !u!114 &1859950311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1859950307}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eb57388d747262a4099e8160c8f84198, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ButtonQuit
 --- !u!1 &1862922443
 GameObject:
   m_ObjectHideFlags: 0
@@ -3918,6 +3945,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d5db5961b16c5aa4a9465d55b1dc27b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonRegister
+  indicator: 1
 --- !u!222 &2046643014
 CanvasRenderer:
   m_ObjectHideFlags: 0

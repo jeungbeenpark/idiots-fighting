@@ -13,10 +13,10 @@ EditorBuildSettings:
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/01_Scenes/Settings.unity
-    guid: f1281bfd09b29f44e9e5d294ec4401a8
+    guid: 3948b288515b51140898d7235da890fe
   - enabled: 1
     path: Assets/01_Scenes/Lobby.unity
-    guid: 3948b288515b51140898d7235da890fe
+    guid: fb7e3bb82c4c46a4eae68070fe6a0e78
   - enabled: 1
     path: Assets/01_Scenes/Stage.unity
     guid: a9c676dd2a0cc064dac2273c0d15ca33
