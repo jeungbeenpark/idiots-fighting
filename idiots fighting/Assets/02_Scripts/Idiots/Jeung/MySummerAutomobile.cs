@@ -32,17 +32,16 @@ public class MySummerAutomobile : MonoBehaviour
             Destroy(gameObject);
     }
 
-    //copied directly from the big claude
     void OnTriggerEnter2D(Collider2D other)
     {
         if (hasHit) return;
-        if (other.isTrigger) return;                                    // only bodies, not hitboxes
-        if (owner != null && other.transform.IsChildOf(owner)) return;  // not the one who dropped it
+        if (other.isTrigger) return;
+        if (owner != null && other.transform.IsChildOf(owner)) return;
 
         IHittable target = other.GetComponentInParent<IHittable>();
-        if (target == null) return;                                     // the floor, walls...
+        if (target == null) return;
 
-        hasHit = true; // one hit only, but the piece keeps falling
+        hasHit = true;
 
         int pushDirection = (owner != null && other.transform.position.x < owner.position.x) ? -1 : 1;
         target.ReceiveHit(new HitInfo(strength, pushDirection));

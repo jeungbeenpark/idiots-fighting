@@ -19,44 +19,6 @@ Initialising UDS system complete:
   - Command buffer size: 8192
   - Hashmap size: 4194304
 Starting Unity Data Store Application
-[Error] Failed to remove data for hash 5c019db5601f264a9734df3486362f1a. Failure received from service
-0x00007ff622ee9a25 (Unity.DataStore) 
-0x00007ff622f03f7d (Unity.DataStore) uds_cleanup
-0x00007ff622ef4e1a (Unity.DataStore) 
-0x00007ff622ef6009 (Unity.DataStore) 
-0x00007ff622ec713b (Unity.DataStore) 
-0x00007ff622ec6748 (Unity.DataStore) 
-0x00007ff622ec6a20 (Unity.DataStore) 
-0x00007ff622ec2f9c (Unity.DataStore) 
-0x00007ff622f49e5f (Unity.DataStore) uds_wait_handle_complete
-0x00007ffe6bb6dda7 (KERNEL32) BaseThreadInitThunk
-0x00007ffe6de19c5c (ntdll) RtlUserThreadStart
-
-[Error] Failed to remove data for hash 2830f4b14aae91b05e01040c32f459e9. Failure received from service
-0x00007ff622ee9a25 (Unity.DataStore) 
-0x00007ff622f03f7d (Unity.DataStore) uds_cleanup
-0x00007ff622ef4e1a (Unity.DataStore) 
-0x00007ff622ef6009 (Unity.DataStore) 
-0x00007ff622ec713b (Unity.DataStore) 
-0x00007ff622ec6748 (Unity.DataStore) 
-0x00007ff622ec6a20 (Unity.DataStore) 
-0x00007ff622ec2f9c (Unity.DataStore) 
-0x00007ff622f49e5f (Unity.DataStore) uds_wait_handle_complete
-0x00007ffe6bb6dda7 (KERNEL32) BaseThreadInitThunk
-0x00007ffe6de19c5c (ntdll) RtlUserThreadStart
-
-[Error] Failed to remove data for hash 2830f4b14aae91b05e01040c32f459e9. Failure received from service
-0x00007ff622ee9a25 (Unity.DataStore) 
-0x00007ff622f03f7d (Unity.DataStore) uds_cleanup
-0x00007ff622ef4e1a (Unity.DataStore) 
-0x00007ff622ef6009 (Unity.DataStore) 
-0x00007ff622ec713b (Unity.DataStore) 
-0x00007ff622ec6748 (Unity.DataStore) 
-0x00007ff622ec6a20 (Unity.DataStore) 
-0x00007ff622ec2f9c (Unity.DataStore) 
-0x00007ff622f49e5f (Unity.DataStore) uds_wait_handle_complete
-0x00007ffe6bb6dda7 (KERNEL32) BaseThreadInitThunk
-0x00007ffe6de19c5c (ntdll) RtlUserThreadStart
-
 Unity Data Store Application Complete
+[Warning] Shutting down service while there are still connected clients, client count = 3
 Shut down UDS service system complete

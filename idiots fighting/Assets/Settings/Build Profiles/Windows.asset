@@ -28,9 +28,6 @@ MonoBehaviour:
     m_path: Assets/01_Scenes/Menu.unity
     m_guid: 8c9cfa26abfee488c85f1582747f6a02
   - m_enabled: 1
-    m_path: Assets/01_Scenes/Settings.unity
-    m_guid: f1281bfd09b29f44e9e5d294ec4401a8
-  - m_enabled: 1
     m_path: Assets/01_Scenes/Stage.unity
     m_guid: a9c676dd2a0cc064dac2273c0d15ca33
   m_HasScriptingDefines: 0

@@ -1,5 +1,3 @@
-// Draws a sprite as a flat white silhouette (keeps the sprite's shape and transparency).
-// Used by HitFlash.cs. Put this file anywhere in your Assets folder, no material needed.
 Shader "Custom/SpriteWhiteFlash"
 {
     Properties

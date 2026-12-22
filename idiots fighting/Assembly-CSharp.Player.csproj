@@ -65,7 +65,6 @@
     <Compile Include="Assets\02_Scripts\Idiots\Timer.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\HitInfo.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonRegister.cs" />
-    <Compile Include="Assets\02_Scripts\Idiots\TrainingDummyScript.cs" />
     <Compile Include="Assets\02_Scripts\Camera\CameraTrackPlayers.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\ButtonQuit.cs" />
     <Compile Include="Assets\02_Scripts\Sounds\DisableSourceWhenStopped.cs" />
@@ -84,7 +83,6 @@
     <Compile Include="Assets\02_Scripts\UI\Endscreen.cs" />
     <Compile Include="Assets\02_Scripts\UI\Buttons\KeybindDisplay.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\PlayerJeungMovement.cs" />
-    <Compile Include="Assets\02_Scripts\Camera\WorldCanvasFitter.cs" />
     <Compile Include="Assets\02_Scripts\PlayerPrefs\AssignPrefs.cs" />
     <Compile Include="Assets\02_Scripts\Scene\MusicClass.cs" />
     <Compile Include="Assets\02_Scripts\Idiots\PlayerLukaMovement.cs" />
@@ -103,17 +101,14 @@
   <ItemGroup>
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\crt-hdr.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\lola-retro-params.hlsl" />
-    <None Include="Assets\04_Textures\Effects\pixel-burst-vfx-free\LICENSE.txt" />
     <None Include="Assets\SpriteWhiteFlash.shader" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\glow-v.hlsl" />
-    <None Include="Assets\04_Textures\Effects\Pixel Art VFX Impacts - FREE Version\Thank you!.txt" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\show-lines.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\lola-retro-source.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Resources\LolaRetro.shader" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\lola-retro-unity.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\crt.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\glow-h.hlsl" />
-    <None Include="Assets\04_Textures\Effects\pixel-burst-vfx-free\README.txt" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\lola-retro-output-hdr.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\decode.hlsl" />
     <None Include="Assets\07_Shaders\Lola Retro\Shaders\Passes\encode.hlsl" />

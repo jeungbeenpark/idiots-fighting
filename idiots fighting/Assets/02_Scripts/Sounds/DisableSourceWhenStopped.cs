@@ -6,7 +6,7 @@ public class DisableSourceWhenStopped : MonoBehaviour
 {
     private AudioSource source;
     [SerializeField] Animator anim;
-    [SerializeField] float holdSeconds = 0.1f;   // how long "done" must stay true
+    [SerializeField] float holdSeconds = 0.1f;
 
     int lastHash;
     float lastTime;
@@ -31,8 +31,7 @@ public class DisableSourceWhenStopped : MonoBehaviour
 
         while (doneFor < holdSeconds)
         {
-            // AnimationDone() must run every frame (no && short-circuit) so the tracking stays current
-            bool animDone = AnimationDone();
+            bool animDone = isAnimationDone();
             bool done = animDone && !source.isPlaying;
 
             doneFor = done ? doneFor + Time.deltaTime : 0f;
@@ -42,13 +41,12 @@ public class DisableSourceWhenStopped : MonoBehaviour
         gameObject.SetActive(false);
     }
 
-    bool AnimationDone()
+    bool isAnimationDone()
     {
         if (anim == null) return true;
 
         AnimatorStateInfo info = anim.GetCurrentAnimatorStateInfo(0);
 
-        // different state, or the same state that jumped back toward 0 -> it restarted
         bool restarted = info.shortNameHash != lastHash || info.normalizedTime < lastTime;
         lastHash = info.shortNameHash;
         lastTime = info.normalizedTime;

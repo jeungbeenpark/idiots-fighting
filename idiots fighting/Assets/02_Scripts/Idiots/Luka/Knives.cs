@@ -8,6 +8,7 @@ public class Knives : MonoBehaviour
     [SerializeField] private HitStrength strength = HitStrength.Ultimate;
 
     private Rigidbody2D rb;
+    private Collider2D collider;
     private Animator anim;
     private Transform owner;
     
@@ -19,6 +20,8 @@ public class Knives : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
+        collider = GetComponent<Collider2D>();
+        collider.enabled = false;
         anim.speed = Random.Range(0.6f, 1.2f);
     }
 
@@ -31,9 +34,10 @@ public class Knives : MonoBehaviour
 
     IEnumerator WaitThenLaunch()
     {
-        yield return new WaitForSeconds(Random.Range(1f, 1.5f));
+        yield return new WaitForSeconds(Random.Range(1.5f, 2f));
 
         rb.linearVelocity = new Vector2(speed * (facingLeft ? 1 : -1), 0);
+        collider.enabled = true;
     }
 
     void Update()
@@ -43,17 +47,16 @@ public class Knives : MonoBehaviour
             Destroy(gameObject);
     }
 
-    //copied directly from the big claude
     void OnTriggerEnter2D(Collider2D other)
     {
         if (hasHit) return;
-        if (other.isTrigger) return;                                    // only bodies, not hitboxes
-        if (owner != null && other.transform.IsChildOf(owner)) return;  // not the one who dropped it
+        if (other.isTrigger) return;
+        if (owner != null && other.transform.IsChildOf(owner)) return;
 
         IHittable target = other.GetComponentInParent<IHittable>();
-        if (target == null) return;                                     // the floor, walls...
+        if (target == null) return;
 
-        hasHit = true; // one hit only, but the piece keeps falling
+        hasHit = true;
 
         int pushDirection = (owner != null && other.transform.position.x < owner.position.x) ? -1 : 1;
         target.ReceiveHit(new HitInfo(strength, pushDirection));

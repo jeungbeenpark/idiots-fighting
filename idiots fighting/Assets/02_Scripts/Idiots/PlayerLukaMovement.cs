@@ -6,7 +6,6 @@ using UnityEngine.UI;
 
 public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 {
-    // all states -> is always in one of these
     private enum State
     {
         Idle,
@@ -40,24 +39,18 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         Win,
         Enter
     }
-
-    // the four attack buttons (E, R, F, X)
     private enum AttackButton { None, Light, Heavy, Special, Ultimate }
-
-    // which reaction is playing while we are in the Hurt state
     private enum HurtType { Light, Medium, Air, Fling, BlockBreak }
-
-    // Everything we need to know about ONE attack. The numbers live in BuildAttackTable().
     private class AttackData
     {
-        public string animationName;  // name of the state in the Animator window (= name of the clip)
-        public string hitboxName;     // name of the hitbox GameObject under Luka
-        public HitStrength strength;  // how hard it hits (decides the reaction of the opponent)
-        public float hitStart;        // when the hitbox switches ON  (0 = start of the animation, 1 = end)
-        public float hitEnd;          // when the hitbox switches OFF
-        public float forwardSpeed;    // how fast Jeung slides forward during the attack
-        public bool inAir;            // true = jump attack: keeps air momentum and ends on landing
-        public bool spawnsChessPiece; // true = drops a chess piece on the opponent (Luka's special attack)
+        public string animationName;  //name of the state in the Animator window (= name of the clip)
+        public string hitboxName;     //name of the hitbox GameObject under Luka
+        public HitStrength strength;  //how hard it hits (decides the reaction of the opponent)
+        public float hitStart;        //when the hitbox switches ON  (0 = start of the animation, 1 = end)
+        public float hitEnd;          //when the hitbox switches OFF
+        public float forwardSpeed;    //how fast Jeung slides forward during the attack
+        public bool inAir;            //true = jump attack: keeps air momentum and ends on landing
+        public bool spawnsChessPiece; //true = drops a chess piece on the opponent (Luka's special attack)
         public bool spawnsKnives;
 
         public AttackData(string animationName, string hitboxName, HitStrength strength,
@@ -77,9 +70,8 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     [Header("References")]
     [SerializeField] private Rigidbody2D rb;
-    [SerializeField] private Transform groundCheck; // used to determine when Jeung can jump
-    [SerializeField] private LayerMask groundLayer; // used to define ground as the ground
-    [Tooltip("Used to determine what way Jeung is facing")]
+    [SerializeField] private Transform groundCheck; //used to determine when can jump
+    [SerializeField] private LayerMask groundLayer; //used to define ground as the ground
     [SerializeField] private Transform opponent;
 
     [Header("Movement")]
@@ -102,32 +94,24 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     [Header("Jump")]
     public float jumpPower = 10f;
-    [Tooltip("How long a jump press is remembered while still in the air")]
-    [SerializeField] private float jumpBufferTime = 0.15f; // used to remember input
-    [Tooltip("Upward velocity is multiplied by this when W is released early -> short jump")]
-    [SerializeField] private float jumpCutMultiplier = 0.5f; // used to cut jumps
+    [SerializeField] private float jumpBufferTime = 0.15f; //used to remember input
+    [SerializeField] private float jumpCutMultiplier = 0.5f; //used to cut jumps
     [SerializeField] private float groundCheckRadius = 0.2f;
 
     [Header("Dash")]
-    [Tooltip("Max time between the two taps of a movement key")]
     [SerializeField] private float doubleTapWindow = 0.25f;
     [SerializeField] private float forwardDashSpeed = 14f;
     [SerializeField] private float forwardDashDuration = 0.22f;
     [SerializeField] private float backDashSpeed = 11f;
     [SerializeField] private float backDashDuration = 0.18f;
-    [Tooltip("Pause after a dash ends before another one can start.")]
     [SerializeField] private float dashCooldown = 0.1f;
     [SerializeField] private bool canAirDash = false;
 
     [Header("Crouch")]
-    [Tooltip("Height while crouching as a fraction of the standing height (0.6 = 60%)")]
-    [Range(0.2f, 1f)]
     [SerializeField] private float crouchHeightMultiplier = 0.6f;
 
     [Header("Attack")]
-    [Tooltip("How long an attack press is remembered (same idea as the jump buffer)")]
     [SerializeField] private float attackBufferTime = 0.12f;
-    [Tooltip("After a FORWARD dash ends, how long you can still press attack to get a dash attack")]
     [SerializeField] private float dashAttackWindow = 0.2f;
 
     [Header("Getting hit")]
@@ -135,43 +119,32 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     [SerializeField] private float mediumKnockback = 5f;
     [SerializeField] private float flingKnockback = 8f;
     [SerializeField] private float flingLaunchSpeed = 12f;
-    [Tooltip("Minimum time a fling lasts, so it isn't ended while we still touch the ground")]
     [SerializeField] private float flingMinAirTime = 0.2f;
-    [Tooltip("How fast the knockback slows down on the ground")]
     [SerializeField] private float knockbackDecay = 20f;
-    [Tooltip("How long Jeung lies on the ground before getting up")]
     [SerializeField] private float downTime = 0.6f;
 
-    [Header("Special attack (chess piece)")]
-    [Tooltip("The chess piece prefab (a GameObject with the FallingChessPiece script)")]
-    [SerializeField] private FallingChessPiece chessPiecePrefab;
-    [Tooltip("The camera the game is actually shown with (Main Camera or Game Camera). Used to find the top and bottom of the screen.")]
+    [Header("Special attack")]
     [SerializeField] private Camera viewCamera;
-    [Tooltip("How far above the top edge of the screen the piece appears")]
     [SerializeField] private float spawnMarginAboveScreen = 2f;
-    [Tooltip("The dead zone starts this far below the bottom edge of the screen. Pieces are removed there.")]
     [SerializeField] private float despawnMarginBelowScreen = 2f;
 
     [Header("Health and block meter")]
     [SerializeField] private float maxHealth = 130f;
     [SerializeField] private float maxBlockMeter = 100f;
-    [Tooltip("Block meter points refilled per second while NOT blocking and NOT attacking")]
     [SerializeField] private float blockRegenPerSecond = 30f;
 
-    [Header("Damage taken (health)")]
+    [Header("Damage taken")]
     [SerializeField] private float lightDamage = 7f;
     [SerializeField] private float mediumDamage = 12f;
     [SerializeField] private float flingDamage = 15f;
     [SerializeField] private float ultimateDamage = 30f;
 
-    [Header("Block meter cost of a blocked hit")]
-    [Tooltip("Ultimates are not listed here: they always drain the whole meter and connect anyway")]
+    [Header("Block meter cost")]
     [SerializeField] private float lightBlockCost = 30f;
     [SerializeField] private float mediumBlockCost = 40f;
     [SerializeField] private float flingBlockCost = 70f;
 
-    [Header("Animation names (must match the state names in the Animator window)")]
-    [Tooltip("The standing idle state. After an attack/hit the Animator restarts here and your bool transitions take over.")]
+    [Header("Animation names")]
     [SerializeField] private string idleAnimation = "LukaIdle";
     [SerializeField] private string hurtLightAnimation = "LukaHurtLight";
     [SerializeField] private string hurtMediumAnimation = "LukaHurtMedium";
@@ -184,7 +157,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     [SerializeField] private string tauntAnimation = "LukaTaunt";
 
     [Header("Facing")]
-    [Tooltip("Tick this if your sprite artwork faces right by default.")]
     private bool shouldFaceRight;
     [SerializeField] private bool spriteFacesRight = true;
 
@@ -194,31 +166,30 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     [Header("Prefabs")]
     [SerializeField] private Knives knifePrefab;
+    [SerializeField] private FallingChessPiece chessPiecePrefab;
     [SerializeField] private GameObject rangedAttack;
     
     [Header("Debug")]
-    [Tooltip("Just for watching in Play Mode. Don't change it by hand.")]
     [SerializeField] private State currentState = State.Idle;
     [SerializeField] private float health;
     [SerializeField] private float blockMeter;
 
-    // Facing
+    //Facing
     private bool isFacingRight = true;
 
-    // Input state (written in Update, consumed in FixedUpdate)
-    private float moveInput;        // -1, 0 or 1
+    private float moveInput;
     private float jumpBufferTimer;
     private bool jumpCutQueued;
     private bool crouchHeld;
-    private int dashRequestDirection; // -1 = left, 1 = right, 0 = nobody asked for a dash
+    private int dashRequestDirection;
 
     private bool blockHeld;
-    private bool tauntRequested;   // one-time request, cleared every physics step
+    private bool tauntRequested;
 
     private AttackButton bufferedButton = AttackButton.None;
     private float attackBufferTimer;
 
-    // Dash state
+    //Dash state
     private float dashTimer;
     private float dashVelocityX;
     private float dashCooldownTimer;
@@ -227,10 +198,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     private Key lastTapKey = Key.None;
     private float lastTapTime = float.NegativeInfinity;
 
-    // Crouch state
-    private float standingScaleY;
-
-    // Attack state
+    //Attack state
     private Attacks pendingAttack = Attacks.None;
     private Attacks currentAttack = Attacks.None;
     private AttackData currentAttackData;
@@ -246,7 +214,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     private List<Collider2D> overlapResults = new List<Collider2D>();
     private ContactFilter2D hitFilter;
 
-    // Hurt state
+    //Hurt state
     private HurtType hurtType;
     private float hurtTimer;
     private float knockbackVelocityX;
@@ -255,26 +223,26 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     private bool gettingUp;
     private bool onGroundNow;
 
-    // Fight state
+    //Fight state
     private bool isWinner;
-    private bool isDefeated;        // health reached 0: stays down for good
-    private bool winPending;        // the opponent was defeated: play the win animation soon
+    private bool isDefeated;        //health reached 0
+    private bool winPending;
     private Extra currentExtra = Extra.None;
     private float extraTimer;
     private HitFlash hitFlash;
 
-    // Animation
-    private bool animatedByCode; // true while an animation that CODE started is playing (attack, hurt...)
+    //Animation
+    private bool animatedByCode;
     private Dictionary<string, float> clipLengths = new Dictionary<string, float>();
 
-    // Opponent collision (we never push the opponent, and they never push us)
+    //Opponent collision
     [SerializeField]private Collider2D myCollider;
     private Collider2D opponentCollider;
     private Rigidbody2D opponentRb;
     private IHittable opponentHittable;
     private IWinner opponentWinner;
     private IDefeat opponentDefeat;
-    private const float OpponentSkin = 0.02f; // small gap kept between the fighters
+    private const float OpponentSkin = 0.02f;
 
     [SerializeField]private Animator animator;
 
@@ -293,51 +261,31 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
         
         opponent = gameObject.tag == "Player1" ? GameObject.FindGameObjectWithTag("Player2").transform : GameObject.FindGameObjectWithTag("Player1").transform;
-        // get Rigidbody2D
-        if (rb == null) rb = GetComponent<Rigidbody2D>();
+        //get Rigidbody2D
+
         rb.gravityScale = gravityScale;
 
-        if (groundCheck == null)
-            Debug.LogError($"{name}: groundCheck is not assigned, jumping will not work.", this);
+        //get opponent's collider and rigidbody
+        opponentCollider = FindBodyCollider(opponent);
+        opponentRb = opponent.GetComponent<Rigidbody2D>();
+        opponentHittable = opponent.GetComponent<IHittable>();
+        opponentWinner = opponent.GetComponent<IWinner>();
 
-        // used for crouch
-        standingScaleY = transform.localScale.y;
+        foreach (AnimationClip clip in animator.runtimeAnimatorController.animationClips)
+            clipLengths[clip.name] = clip.length;
 
-        // get opponent's collider and rigidbody
-        if (opponent != null)
-        {
-            opponentCollider = FindBodyCollider(opponent);
-            opponentRb = opponent.GetComponent<Rigidbody2D>();
-            opponentHittable = opponent.GetComponent<IHittable>();
-            opponentWinner = opponent.GetComponent<IWinner>();
-
-            if (opponentCollider == null || myCollider == null)
-                Debug.LogWarning($"{name}: both fighters need a Collider2D on the same object as this script's Rigidbody2D, otherwise the no-pushing check is skipped.", this);
-
-            if (opponentHittable == null)
-                Debug.LogWarning($"{name}: the opponent has no script that can be hit (add TrainingDummy to it), so attacks will not hurt it.", this);
-        }
-
-        // remember how long every animation clip is (used for attack and hurt durations)
-        if (animator != null && animator.runtimeAnimatorController != null)
-        {
-            foreach (AnimationClip clip in animator.runtimeAnimatorController.animationClips)
-                clipLengths[clip.name] = clip.length;
-        }
-
-        // attacks and their hitboxes
+        //attacks and their hitboxes
         BuildAttackTable();
         SetUpHitboxes();
         hitFilter = new ContactFilter2D();
         hitFilter.NoFilter();
 
-        // health, block meter and the white glow when hit
+        //health, block meter and the white glow when hit
         health = maxHealth;
         blockMeter = maxBlockMeter;
         hitFlash = GetComponent<HitFlash>();
-        if (hitFlash == null) hitFlash = gameObject.AddComponent<HitFlash>();
 
-        // Start out facing the opponent if there is one
+        //Start out facing the opponent if there is one
         bool startFacingRight = isFacingRight;
         if (opponent != null)
         {
@@ -366,8 +314,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             blockAfterimage.value -= 0.5f;      
         }  
     }
-    
-    // Update is called once per frame -> only for reading input
+
     void Update()
     {
         if(!isWinner && !winPending)
@@ -378,8 +325,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         ReadBlockInput();
         ReadAttackInput();
         ReadTauntInput();
-
-        //animator.SetBool("isAble", true);
 
         animator.SetBool("isWalking", currentState == State.Walk);
         animator.SetBool("isDashing", currentState == State.Dash);
@@ -396,46 +341,40 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         GetComponent<HealthInfo>().health = health;
     }
 
-    // physics goes here
     void FixedUpdate()
     {
         bool grounded = IsOnGround();
         UpdateFacing(grounded);
 
-        // Only touch the axes we want to control, never overwrite the whole vector.
         Vector2 velocity = rb.linearVelocity;
         bool onGround = grounded && velocity.y <= 0.1f;
         onGroundNow = onGround;
 
-        // start dash cooldown
         if (currentState != State.Dash)
         {
             dashCooldownTimer -= Time.fixedDeltaTime;
             dashAttackTimer -= Time.fixedDeltaTime;
         }
 
-        // The block meter refills while we are neither blocking nor attacking
         if (currentState != State.Block && currentState != State.Attack)
             blockMeter = Mathf.Min(maxBlockMeter, blockMeter + blockRegenPerSecond * Time.fixedDeltaTime);
 
-        // STEP 1: should we switch to a different state?
         UpdateState(ref velocity, onGround);
 
-        // STEP 2: do what the (possibly new) state does
         ApplyState(ref velocity);
 
-        // Stop at the opponent instead of pushing them (applies to walking and dashing)
         BlockMovementIntoOpponent(ref velocity);
 
         rb.linearVelocity = velocity;
 
-        // These are one-time requests, so they are cleared after every physics step
+
         jumpCutQueued = false;
         dashRequestDirection = 0;
         tauntRequested = false;
     }
 
-    // ---------------------------------------------------------------- Input
+
+
 
     private void ReadHorizontalInput()
     {
@@ -449,7 +388,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     private void ReadJumpInput()
     {
-        // Count the buffer down, then refresh it if W was just pressed.
+
         jumpBufferTimer -= Time.deltaTime;
 
         if (IsKeyPressed(jumpKey))
@@ -482,8 +421,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     private void ReadAttackInput()
     {
-        // A press is remembered for a short moment (like the jump buffer). Without this a press
-        // would be lost whenever no physics step happens in the exact frame you press the key.
         attackBufferTimer -= Time.deltaTime;
 
         if (IsKeyPressed(lightKey)) BufferAttack(AttackButton.Light);
@@ -504,9 +441,9 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
         if (isDoubleTap)
         {
-            // We only ASK for a dash here. The state machine decides if a dash is allowed right now.
+
             dashRequestDirection = direction;
-            lastTapKey = Key.None; // a third tap must not instantly start another dash
+            lastTapKey = Key.None; //a third tap must not instantly start another dash
         }
         else
         {
@@ -515,10 +452,9 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         }
     }
 
-    // --------------------------------------------------------- State machine
 
-    // Switches to a new state and runs the "leaving" and "entering" code.
-    // restart = true: enter the state again even if we are already in it (attack after attack, hit after hit).
+
+
     private void ChangeState(State newState, bool restart = false)
     {
         if (newState == currentState && !restart) return;
@@ -528,11 +464,9 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         EnterState(newState);
     }
 
-    // Runs ONCE when we enter a state. Later, this is where animations get started.
+    //this is where animations get started
     private void EnterState(State state)
     {
-        // Coming back from an animation that CODE started (attack, getting hit...)?
-        // Then hand control back to the Animator panel: restart at Idle and your bool transitions take over.
         bool isMovementState = state == State.Idle || state == State.Walk || state == State.Crouch
                             || state == State.Jump || state == State.Dash || state == State.Block;
         if (animatedByCode && isMovementState)
@@ -564,11 +498,9 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 break;
         }
 
-        // Later, once we have animations:
-        // animator.Play(state.ToString());
+        //animator.Play(state.ToString());
     }
 
-    // Runs ONCE when we leave a state. Used to undo things Enter did.
     private void ExitState(State state)
     {
         switch (state)
@@ -578,7 +510,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 break;
 
             case State.Attack:
-                SetHitboxActive(false); // never leave a hitbox switched on
+                SetHitboxActive(false);
                 currentAttack = Attacks.None;
                 currentAttackData = null;
                 currentHitbox = null;
@@ -586,10 +518,8 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         }
     }
 
-    // Which attack does this button give us right now? (None = this button does nothing here)
     private Attacks PickAttack(AttackButton button, bool onGround)
     {
-        // No attacking out of block, hit-stun, knockdown...
         switch (currentState)
         {
             case State.Idle:
@@ -597,13 +527,12 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             case State.Crouch:
             case State.Jump:
             case State.Dash:
-            case State.Attack: // = the attack is just ending and the next one was already buffered
+            case State.Attack:
                 break;
             default:
                 return Attacks.None;
         }
 
-        // In the air: only jump attacks
         if (!onGround)
         {
             switch (button)
@@ -614,7 +543,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             }
         }
 
-        // Dash attack: right after a FORWARD dash (or when it ends while the button is already buffered)
         bool afterForwardDash = dashWasForward && (currentState == State.Dash || dashAttackTimer > 0f);
         if (afterForwardDash)
         {
@@ -622,7 +550,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             if (button == AttackButton.Heavy) return Attacks.DashHeavy;
         }
 
-        // On the ground while holding S: crouch attacks (F = ranged attack)
         if (crouchHeld)
         {
             switch (button)
@@ -635,7 +562,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             }
         }
 
-        // Standing on the ground
         switch (button)
         {
             case AttackButton.Light: return Attacks.Light;
@@ -646,7 +572,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         }
     }
 
-    // STEP 1: decides if we should leave the current state.
     private void UpdateState(ref Vector2 velocity, bool onGround)
     {
         switch (currentState)
@@ -660,7 +585,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 break;
 
             case State.Dash:
-                // A dash can't be interrupted. We only leave it when its timer runs out.
+  
                 dashTimer -= Time.fixedDeltaTime;
                 if (dashTimer <= 0f)
                 {
@@ -678,7 +603,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 hurtTimer -= Time.fixedDeltaTime;
                 if (hurtType == HurtType.Fling || isDefeated)
                 {
-                    // Flying (or defeated): we are done when we land (after a short minimum time)
                     if (hurtTimer <= 0f && onGround)
                         ChangeState(State.Down);
                 }
@@ -689,7 +613,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 break;
 
             case State.Extra:
-                // e.g. the win animation: nothing else is possible until it is finished
                 extraTimer -= Time.fixedDeltaTime;
                 if (extraTimer <= 0f)
                 {
@@ -699,10 +622,8 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 break;
 
             case State.Down:
-                // A defeated fighter stays down for good
                 if (isDefeated) break;
 
-                // first lying on the ground, then getting up
                 downTimer -= Time.fixedDeltaTime;
                 if (downTimer <= 0f)
                 {
@@ -721,8 +642,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         }
     }
 
-    // The "rulebook" for leaving any non-dash state. The order is the priority:
-    // the first rule that matches wins.
     private void ChooseNextState(ref Vector2 velocity, bool onGround)
     {
         if (isWinner && !winPending)
@@ -730,7 +649,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             return;
         }
 
-        // Won the round? Celebrate first (waits until we are standing on the ground)
         if (winPending && onGround)
         {
             winPending = false;
@@ -739,7 +657,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             return;
         }
 
-        // Taunt (only while standing or walking on the ground)
         if (tauntRequested && onGround && (currentState == State.Idle || currentState == State.Walk))
         {
             currentExtra = Extra.Taunt;
@@ -747,7 +664,7 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             return;
         }
 
-        // Attack: checked before the movement rules, so jump attacks can start in the air and crouch attacks while crouching
+        //Attack: checked before the movement rules, so jump attacks can start in the air and crouch attacks while crouching
         if (attackBufferTimer > 0f)
         {
             Attacks attack = PickAttack(bufferedButton, onGround);
@@ -757,22 +674,16 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 return;
             }
         }
-
-        // 1. Dash (on the ground, or in the air if allowed) + no blocking
         if (dashRequestDirection != 0 && dashCooldownTimer <= 0f && (onGround || canAirDash) && !(currentState == State.Block) && !(currentState == State.Crouch))
         {
             StartDash(dashRequestDirection);
             return;
         }
-
-        // 2. In the air (what if is knocked down and is falling?)
         if (!onGround)
         {
             ChangeState(State.Jump);
             return;
         }
-
-        // 3. Crouch (this comes BEFORE jump, so you can't jump while crouching)
         if (crouchHeld)
         {
             ChangeState(State.Crouch);
@@ -784,24 +695,19 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             ChangeState(State.Block);
             return;
         }
-
-        // 4. Vertical: buffered jump / variable jump height
         if (jumpBufferTimer > 0f)
         {
             velocity.y = jumpPower;
             jumpBufferTimer = 0f;
-            jumpCutQueued = false; // a jump pressed before landing always gets full height
+            jumpCutQueued = false; //a jump pressed before landing always gets full height
             ChangeState(State.Jump);
             return;
         }
-
-        // 5. Otherwise we are walking or standing still
         ChangeState(moveInput != 0f ? State.Walk : State.Idle);
     }
 
     private void StartDash(int direction)
     {
-        // Forward = dashing toward the side we are facing (i.e. toward the opponent).
         bool isForward = (direction > 0) == isFacingRight;
         dashWasForward = isForward;
 
@@ -809,15 +715,10 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         dashTimer = isForward ? forwardDashDuration : backDashDuration;
 
         ChangeState(State.Dash);
-
-        // Hook for animations / sound effects:
-        // animator.SetTrigger(isForward ? "ForwardDash" : "BackDash");
     }
-
-    // STEP 2: what each state actually DOES to the movement.
+    
     private void ApplyState(ref Vector2 velocity)
     {
-        // Horizontal: dash overrides normal walking
         switch (currentState)
         {
             case State.Idle:
@@ -829,13 +730,13 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 break;
 
             case State.Crouch:
-                velocity.x = 0f;      // crouching = no walking
-                jumpBufferTimer = 0f; // a jump pressed while crouching is thrown away completely
+                velocity.x = 0f;      //crouching = no walking
+                jumpBufferTimer = 0f; //a jump pressed while crouching is thrown away completely
                 break;
 
             case State.Block:
-                velocity.x = 0f;      // crouching = no walking
-                jumpBufferTimer = 0f; // a jump pressed while crouching is thrown away completely
+                velocity.x = 0f;      //crouching = no walking
+                jumpBufferTimer = 0f; //a jump pressed while crouching is thrown away completely
                 break;
 
             case State.Jump:
@@ -849,22 +750,19 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 break;
 
             case State.Attack:
-                // Ground attacks plant Jeung (dash attacks slide forward a bit).
-                // Jump attacks keep the momentum we already had.
                 if (currentAttackData != null && !currentAttackData.inAir)
                     velocity.x = (isFacingRight ? 1f : -1f) * currentAttackData.forwardSpeed;
                 break;
 
             case State.Hurt:
-                // No attacking or jumping out of hit-stun: throw away everything that was pressed.
                 jumpBufferTimer = 0f;
                 attackBufferTimer = 0f;
 
                 velocity.x = knockbackVelocityX;
-                if (onGroundNow) // friction only on the ground, in the air we keep flying
+                if (onGroundNow) //friction only on the ground, in the air we keep flying
                     knockbackVelocityX = Mathf.MoveTowards(knockbackVelocityX, 0f, knockbackDecay * Time.fixedDeltaTime);
 
-                if (pendingLaunchSpeed > 0f) // fling: one upward kick
+                if (pendingLaunchSpeed > 0f) //fling: one upward kick
                 {
                     velocity.y = pendingLaunchSpeed;
                     pendingLaunchSpeed = 0f;
@@ -885,43 +783,31 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         }
     }
 
-    // --------------------------------------------------------------- Attack
-
-    // The numbers for every attack. Change them here to tune how the attacks feel.
-    //   hitStart / hitEnd = when the hitbox is ON, as a fraction of the animation (0 = start, 1 = end)
-    //   forwardSpeed      = how fast Jeung slides forward while attacking
-    //   inAir             = jump attack
     private void BuildAttackTable()
     {
         attackTable = new Dictionary<Attacks, AttackData>
         {
-            //                         animation (Animator state)  hitbox object name            strength             hitStart hitEnd  fwdSpeed inAir
-            { Attacks.Light,       new AttackData("LukaAttackLight",       "LukaAttackLightHB",       HitStrength.Light,  0.25f, 0.50f) },
-            { Attacks.Heavy,       new AttackData("LukaAttackHeavy",       "LukaAttackHeavyHB",       HitStrength.Medium, 0.35f, 0.60f) },
-            { Attacks.CrouchLight, new AttackData("LukaAttackCrouchLight", "LukaAttackCrouchLightHB", HitStrength.Light,  0.25f, 0.50f) },
-            { Attacks.CrouchHeavy, new AttackData("LukaAttackCrouchHeavy", "LukaAttackCrouchHeavyHB", HitStrength.Launch, 0.35f, 0.60f) },
-            { Attacks.JumpLight,   new AttackData("LukaAttackJumpLight",   "LukaAttackJumpLightHB",   HitStrength.Light,  0.20f, 0.70f, 0f, true) },
-            { Attacks.JumpHeavy,   new AttackData("LukaAttackJumpHeavy",   "LukaAttackJumpHeavyHB",   HitStrength.Medium, 0.30f, 0.75f, 0f, true) },
-            { Attacks.DashLight,   new AttackData("LukaAttackDashLight",   "LukaAttackDashLightHB",   HitStrength.Light,  0.20f, 0.50f, 6f) },
-            { Attacks.DashHeavy,   new AttackData("LukaAttackDashHeavy",   "LukaAttackDashHeavyHB",   HitStrength.Medium, 0.30f, 0.60f, 5f) },
-            // Ranged and Ultimate have no hitbox object yet. They play their animation but can't hit anything.
-            // Create a hitbox with exactly the name given here and they start hitting.
-            // Special has no melee hitbox (name = null): it drops a chess piece instead, see SpawnChessPiece().
-            { Attacks.Ranged,      new AttackData("LukaAttackRangedIdle",  "LukaAttackRangedHB",      HitStrength.Medium, 0.30f, 0.60f) },
-            { Attacks.Special,     new AttackData("LukaAttackSpecial",     null,                      HitStrength.Launch, 0.30f, 0.60f, 0f, false, true) },
-            { Attacks.Ultimate,    new AttackData("LukaAttackUlt",         null,    HitStrength.Ultimate, 0.40f, 0.70f, 0f, false, false, true) },
+            { Attacks.Light,       new AttackData("LukaAttackLight",       "LukaAttackLightHB",         HitStrength.Light,  0.25f, 0.50f) },
+            { Attacks.Heavy,       new AttackData("LukaAttackHeavy",       "LukaAttackHeavyHB",         HitStrength.Medium, 0.35f, 0.60f) },
+            { Attacks.CrouchLight, new AttackData("LukaAttackCrouchLight", "LukaAttackCrouchLightHB",   HitStrength.Light,  0.25f, 0.50f) },
+            { Attacks.CrouchHeavy, new AttackData("LukaAttackCrouchHeavy", "LukaAttackCrouchHeavyHB",   HitStrength.Launch, 0.35f, 0.60f) },
+            { Attacks.JumpLight,   new AttackData("LukaAttackJumpLight",   "LukaAttackJumpLightHB",     HitStrength.Light,  0.20f, 0.70f, 0f, true) },
+            { Attacks.JumpHeavy,   new AttackData("LukaAttackJumpHeavy",   "LukaAttackJumpHeavyHB",     HitStrength.Medium, 0.30f, 0.75f, 0f, true) },
+            { Attacks.DashLight,   new AttackData("LukaAttackDashLight",   "LukaAttackDashLightHB",     HitStrength.Light,  0.20f, 0.50f, 6f) },
+            { Attacks.DashHeavy,   new AttackData("LukaAttackDashHeavy",   "LukaAttackDashHeavyHB",     HitStrength.Medium, 0.30f, 0.60f, 5f) },
+            { Attacks.Ranged,      new AttackData("LukaAttackRangedIdle",  "LukaAttackRangedHB",        HitStrength.Medium, 0.30f, 0.60f) },
+            { Attacks.Special,     new AttackData("LukaAttackSpecial",     null,                        HitStrength.Launch, 0.30f, 0.60f, 0f, false, true) },
+            { Attacks.Ultimate,    new AttackData("LukaAttackUlt",         null,                        HitStrength.Ultimate, 0.40f, 0.70f, 0f, false, false, true) },
         };
     }
 
-    // Finds the hitbox objects by name and switches them all OFF.
-    // (A trigger collider that is enabled is active ALL the time, so we only switch it on while attacking.)
     private void SetUpHitboxes()
     {
-        Collider2D[] allColliders = GetComponentsInChildren<Collider2D>(true); // true = also inactive ones
+        Collider2D[] allColliders = GetComponentsInChildren<Collider2D>(true); //true = also inactive ones
 
         foreach (var pair in attackTable)
         {
-            if (string.IsNullOrEmpty(pair.Value.hitboxName)) continue; // this attack has no hitbox on purpose
+            if (string.IsNullOrEmpty(pair.Value.hitboxName)) continue; //this attack has no hitbox on purpose
 
             Collider2D found = null;
             foreach (Collider2D c in allColliders)
@@ -932,15 +818,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                     break;
                 }
             }
-
-            if (found == null)
-            {
-                Debug.Log($"{name}: no hitbox called '{pair.Value.hitboxName}' found, so {pair.Key} will play its animation but can't hit yet.");
-                continue;
-            }
-
-            if (!found.isTrigger)
-                Debug.LogWarning($"{name}: '{found.name}' should have 'Is Trigger' ticked.", found);
 
             hitboxes[pair.Key] = found;
             found.gameObject.SetActive(false);
@@ -953,17 +830,14 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         attackBufferTimer = 0f;
         bufferedButton = AttackButton.None;
         dashAttackTimer = 0f;
-
-        // restart = true, so it also works when one attack follows directly after another
         ChangeState(State.Attack, true);
     }
 
-    // Runs when we enter the Attack state
     private void BeginAttack(Attacks attack)
     {
         currentAttack = attack;
         currentAttackData = attackTable[attack];
-        hitboxes.TryGetValue(attack, out currentHitbox); // stays null if this attack has no hitbox (yet)
+        hitboxes.TryGetValue(attack, out currentHitbox); //stays null if this attack has no hitbox (yet)
         hitboxIsActive = false;
         attackHasHit = false;
         chessPieceSpawned = false;
@@ -975,13 +849,10 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         PlayOneShot(currentAttackData.animationName);
     }
 
-    // Runs every physics step while attacking
     private void UpdateAttack(ref Vector2 velocity, bool onGround)
     {
         attackTimer -= Time.fixedDeltaTime;
-        float progress = 1f - attackTimer / attackDuration; // 0 = animation just started, 1 = finished
-
-        // The hitbox is only ON during the "active" part of the animation
+        float progress = 1f - attackTimer / attackDuration; //0 = animation just started, 1 = finished
         bool shouldBeActive = progress >= currentAttackData.hitStart && progress < currentAttackData.hitEnd;
         SetHitboxActive(shouldBeActive);
 
@@ -990,15 +861,11 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             knivesSpawned = true;
             SpawnKnives();
         }
-
-        // Special attack: the chess piece is dropped when the "active" part of the animation starts
         if (currentAttackData.spawnsChessPiece && !chessPieceSpawned && progress >= currentAttackData.hitStart)
         {
             chessPieceSpawned = true;
             SpawnChessPiece();
         }
-
-        // One attack can only hit once
         if (hitboxIsActive && !attackHasHit)
             CheckForHit();
 
@@ -1020,27 +887,15 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
     {
         for(int i = 0; i < 5; i++)
         {
-            Knives spawnedKnife = Instantiate(knifePrefab, new Vector3(transform.position.x + (shouldFaceRight == spriteFacesRight ? -2 : 2) + Random.Range(-1f, 1f), transform.position.y + Random.Range(-2f, 2f), 0), Quaternion.identity);
+            Knives spawnedKnife = Instantiate(knifePrefab, new Vector3(transform.position.x + (shouldFaceRight == spriteFacesRight ? -2 : 2) + Random.Range(-1f, 1f), transform.position.y + Random.Range(-2f, 1f), 0), Quaternion.identity);
             spawnedKnife.Launch(transform, shouldFaceRight == spriteFacesRight);
         }
     }
 
-    // Spawns a random chess piece directly above the opponent, above the top edge of the screen.
-    // The piece falls by itself (see FallingChessPiece) and removes itself in the dead zone below the screen.
     private void SpawnChessPiece()
     {
-        if (opponent == null) return;
-
-        if (chessPiecePrefab == null)
-        {
-            Debug.LogWarning($"{name}: no chess piece prefab assigned (see 'Special attack' in the Inspector).", this);
-            return;
-        }
-
         float x = opponentCollider != null ? opponentCollider.bounds.center.x : opponent.position.x;
         float z = opponent.position.z;
-
-        // Top and bottom edge of what the camera shows
         float spawnY;
         float despawnY;
         Camera cam = viewCamera != null ? viewCamera : Camera.main;
@@ -1054,7 +909,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         }
         else
         {
-            Debug.LogWarning($"{name}: no camera found for the chess piece, using fixed heights. Assign 'View Camera'.", this);
             spawnY = opponent.position.y + 15f;
             despawnY = opponent.position.y - 15f;
         }
@@ -1063,7 +917,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         piece.Launch(transform, despawnY);
     }
 
-    // Asks the physics engine: is the (active) hitbox touching the opponent right now?
     private void CheckForHit()
     {
         if (opponentHittable == null || currentHitbox == null) return;
@@ -1073,8 +926,8 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
         foreach (Collider2D other in overlapResults)
         {
-            if (other.isTrigger) continue;                       // only bodies, not other hitboxes
-            if (!other.transform.IsChildOf(opponent)) continue;  // only the opponent, not the floor or ourselves
+            if (other.isTrigger) continue;                       //only bodies, not other hitboxes
+            if (!other.transform.IsChildOf(opponent)) continue;  //only the opponent, not the floor or ourselves
 
             int pushDirection = opponent.position.x >= transform.position.x ? 1 : -1;
             opponentHittable.ReceiveHit(new HitInfo(currentAttackData.strength, pushDirection));
@@ -1084,23 +937,16 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         }
     }
 
-    // ---------------------------------------------------------- Getting hit
-
-    // Called by the attacker (IHittable). Decides how Jeung reacts to the hit.
     public void ReceiveHit(HitInfo hit)
     {
-        // Can't be hit when already defeated, while lying on the ground, or while flying through the air
         if (isDefeated) return;
         if (currentState == State.Down) return;
         if (currentState == State.Hurt && hurtType == HurtType.Fling) return;
-
-        // Blocking
         bool guardBroken = false;
         if (currentState == State.Block)
         {
             if (hit.strength == HitStrength.Ultimate)
             {
-                // Ultimates drain the whole block meter and connect anyway (the code below handles the hit)
                 blockMeter = 0f;
             }
             else
@@ -1109,21 +955,15 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 if (blockMeter - cost >= 0f)
                 {
                     StartCoroutine(CameraController.Shake(0.1f, 0.2f));
-                    // Blocked: no damage and no hit-stun, only the block meter goes down
                     blockMeter -= cost;
                     return;
                 }
-
-                // The hit would push the meter below 0: block break
                 blockMeter = 0f;
                 guardBroken = true;
             }
         }
 
         bool inAir = !onGroundNow;
-
-        // Which reaction? (Light: Hurt Light / Hurt Air. Medium: Hurt Medium / Fling in the air.
-        // Launch and Ultimate: always Fling. A broken guard: Block Break.)
         if (guardBroken)
         {
             hurtType = HurtType.BlockBreak;
@@ -1166,8 +1006,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
                 pendingLaunchSpeed = flingLaunchSpeed;
                 break;
         }
-
-        // Health: a broken guard costs no health, every other hit that connects does
         if (!guardBroken)
             health = Mathf.Max(0f, health - DamageFor(hit.strength));
 
@@ -1178,7 +1016,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             Defeat();
     }
 
-    // How much health a hit takes (depends on the strength of the ATTACK)
     private float DamageFor(HitStrength strength)
     {
         switch (strength)
@@ -1190,18 +1027,16 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         }
     }
 
-    // How much block meter a blocked hit takes
     private float BlockCostFor(HitStrength strength)
     {
         switch (strength)
         {
             case HitStrength.Light: return lightBlockCost;
             case HitStrength.Medium: return mediumBlockCost;
-            default: return flingBlockCost; // Launch (ultimates never get here)
+            default: return flingBlockCost; //Launch (ultimates never get here)
         }
     }
 
-    // Health reached 0: this fighter stays down for good, and the opponent wins.
     public void Defeat()
     {
         ChangeState(State.Down);
@@ -1211,8 +1046,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             opponentWinner.Win();
     }
 
-    // Called by the opponent when he is defeated (IWinner). The win animation starts as soon as we are
-    // standing on the ground and not in the middle of something that can't be interrupted.
     public void Win()
     {
         if (isDefeated) return;
@@ -1220,7 +1053,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         winPending = true;
     }
 
-    // Runs when we enter the Hurt state
     private void BeginHurt()
     {
         string animationName;
@@ -1234,12 +1066,9 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         }
 
         PlayOneShot(animationName);
-
-        // A fling lasts until we land. The others last as long as their animation.
         hurtTimer = hurtType == HurtType.Fling ? flingMinAirTime : GetClipLength(animationName, 0.4f);
     }
 
-    // Runs when we enter the Down state
     private void BeginDown()
     {
         PlayOneShot(downAnimation);
@@ -1247,7 +1076,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         gettingUp = false;
     }
 
-    // Runs when we enter the Extra state (win animation, later taunt and so on)
     private void BeginExtra()
     {
         string animationName = null;
@@ -1267,9 +1095,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         extraTimer = GetClipLength(animationName, 2f);
     }
 
-    // ------------------------------------------------------------ Animation
-
-    // Starts an animation straight from code (used for attacks, getting hit, getting up).
     private void PlayOneShot(string animationName)
     {
         animatedByCode = true;
@@ -1278,16 +1103,9 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
 
     private void PlayAnimation(string animationName)
     {
-        if (animator == null) return;
-
         int hash = Animator.StringToHash(animationName);
-        if (!animator.HasState(0, hash))
-        {
-            Debug.LogWarning($"{name}: the Animator has no state called '{animationName}'. Drag that animation clip into the Animator window (or fix the name).", this);
-            return;
-        }
 
-        animator.Play(hash, 0, 0f); // 0f = always start from the beginning
+        animator.Play(hash, 0, 0f); //0f = always start from the beginning
     }
 
     private float GetClipLength(string clipName, float fallback)
@@ -1295,47 +1113,17 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         return clipLengths.TryGetValue(clipName, out float length) ? length : fallback;
     }
 
-    // --------------------------------------------------------------- Crouch
-
-    private void SetCrouchHeight(bool crouch)
-    {
-        // Placeholder until we have animations: squash the whole object vertically.
-        // The collider is squashed with it, so a crouching Jeung is also a smaller target.
-        Vector3 scale = transform.localScale;
-        float newScaleY = standingScaleY * (crouch ? crouchHeightMultiplier : 1f);
-        float ratio = newScaleY / scale.y;
-
-        // Scaling happens around the object's pivot. Without this correction the feet would
-        // move up (crouch) or sink into the floor (stand up) whenever the pivot isn't at the feet.
-        float pivotY = rb.position.y;
-        float feetY = myCollider != null ? myCollider.bounds.min.y : pivotY;
-        rb.position = new Vector2(rb.position.x, feetY - (feetY - pivotY) * ratio);
-
-        scale.y = newScaleY;
-        transform.localScale = scale;
-    }
-
-    // ------------------------------------------------------------- Opponent
-
     private void BlockMovementIntoOpponent(ref Vector2 velocity)
     {
         if (myCollider == null || opponentCollider == null || velocity.x == 0f) return;
 
         Bounds mine = myCollider.bounds;
         Bounds theirs = opponentCollider.bounds;
-
-        // Only block when we are at the same height, so jumping over the opponent still works.
         float verticalOverlap = Mathf.Min(mine.max.y, theirs.max.y) - Mathf.Max(mine.min.y, theirs.min.y);
         if (verticalOverlap <= OpponentSkin) return;
-
-        // Only block when we are moving TOWARD them (moving away is always allowed).
         float direction = Mathf.Sign(velocity.x);
         if (Mathf.Sign(theirs.center.x - mine.center.x) != direction) return;
-
-        // Free space between our leading edge and their closest edge.
         float gap = direction > 0f ? theirs.min.x - mine.max.x : mine.min.x - theirs.max.x;
-
-        // If they are walking toward us too, we only get our share of the gap so we don't overlap.
         float theirApproachSpeed = opponentRb != null ? Mathf.Max(0f, -direction * opponentRb.linearVelocity.x) : 0f;
         float myShare = Mathf.Abs(velocity.x) / (Mathf.Abs(velocity.x) + theirApproachSpeed);
 
@@ -1344,25 +1132,20 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
             velocity.x = direction * maxSpeed;
     }
 
-    // --------------------------------------------------------------- Facing
-
     private void UpdateFacing(bool grounded)
     {
-        // no turning mid-air
         if (!grounded || currentState == State.Dash) return;
-
-        // (also no turning in the middle of an attack or while being hit)
         if (currentState == State.Attack || currentState == State.Hurt || currentState == State.Down) return;
 
         if (opponent != null)
         {
             float dx = opponent.position.x - transform.position.x;
-            if (Mathf.Abs(dx) < 0.01f) return; // standing exactly on top of each other
+            if (Mathf.Abs(dx) < 0.01f) return; //standing exactly on top of each other
             shouldFaceRight = dx > 0f;
         }
         else if (moveInput != 0f)
         {
-            shouldFaceRight = moveInput > 0f; // no opponent: face where we walk
+            shouldFaceRight = moveInput > 0f; //no opponent: face where we walk
         }
         else
         {
@@ -1381,24 +1164,18 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         scale.x = Mathf.Abs(scale.x) * (faceRight == spriteFacesRight ? 1f : -1f);
         transform.localScale = scale;
     }
-
-    // -------------------------------------------------------------- Helpers
-
-    // For a health bar / block bar later
     public float Health => health;
     public float MaxHealth => maxHealth;
     public float BlockMeter => blockMeter;
     public float MaxBlockMeter => maxBlockMeter;
     public bool IsDefeated => isDefeated;
 
-    // Finds the "body" collider of a fighter: the first collider that is switched on and is not a trigger.
-    // (A fighter's root object can have a switched-off capsule while the real one sits on a child.)
     private Collider2D FindBodyCollider(Transform root)
     {
-        foreach (Collider2D c in root.GetComponentsInChildren<Collider2D>())
+        foreach (Collider2D other in root.GetComponentsInChildren<Collider2D>())
         {
-            if (c.enabled && !c.isTrigger)
-                return c;
+            if (other.enabled && !other.isTrigger)
+                return other;
         }
         return null;
     }
@@ -1424,7 +1201,6 @@ public class PlayerLukaMovement : MonoBehaviour, IHittable, IWinner, IDefeat
         return Keyboard.current != null && Keyboard.current[key].wasReleasedThisFrame;
     }
 
-// ------------------------------------------------------------ Laser eyes
 
     private void OnDrawGizmosSelected()
     {

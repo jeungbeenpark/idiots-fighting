@@ -425,6 +425,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 8098190303481030074}
+  - component: {fileID: 6593368404633934099}
   - component: {fileID: 5245413767487437826}
   - component: {fileID: 6009996678008975809}
   - component: {fileID: 8464667550132097227}
@@ -452,6 +453,20 @@ Transform:
   - {fileID: 4394195866985610880}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6593368404633934099
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2649486899950351713}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ac51e620bc600e4d801a643386bdd54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HitFlash
+  flashTime: 0.12
+  flashMaterial: {fileID: 2100000, guid: c62ffcff04ab147488742fc57ed22f98, type: 2}
 --- !u!50 &5245413767487437826
 Rigidbody2D:
   serializedVersion: 5
@@ -530,7 +545,6 @@ MonoBehaviour:
   flingMinAirTime: 0.2
   knockbackDecay: 20
   downTime: 0.6
-  chessPiecePrefab: {fileID: 2884750401872080444, guid: ec8206c3380842548a9e7503a0a9dd2b, type: 3}
   viewCamera: {fileID: 0}
   spawnMarginAboveScreen: 20
   despawnMarginBelowScreen: 2
@@ -558,6 +572,7 @@ MonoBehaviour:
   blockBar: {fileID: 6527948273693376229}
   blockAfterimage: {fileID: 335881144778277893}
   knifePrefab: {fileID: 7166292722495871525, guid: 981bd4a7adf7e424eb7797036609885a, type: 3}
+  chessPiecePrefab: {fileID: 2884750401872080444, guid: ec8206c3380842548a9e7503a0a9dd2b, type: 3}
   rangedAttack: {fileID: 0}
   currentState: 0
   health: 0
